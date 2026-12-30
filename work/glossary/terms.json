@@ -1,0 +1,2232 @@
+{
+  "ﾃﾞﾙﾀﾌｫｰｽ": {
+    "en": "Delta Force",
+    "ref": "A.BIN:5d3f0"
+  },
+  "ｲﾋﾞﾙｼｪｲｶｰ": {
+    "en": "Evil Shaker",
+    "ref": "A.BIN:5d404"
+  },
+  "ﾘﾌﾟﾙｽﾞﾒｲｽ": {
+    "en": "Ripple's Mace",
+    "ref": "A.BIN:5d418"
+  },
+  "ｿｰﾄﾞ": {
+    "en": "Sword",
+    "ref": "A.BIN:5d42c"
+  },
+  "ﾌﾞﾚｰﾄﾞｿｰﾄﾞ": {
+    "en": "Blade Sword",
+    "ref": "A.BIN:5d440"
+  },
+  "ｿﾆｯｸﾗﾝｽ": {
+    "en": "Sonic Lance",
+    "ref": "A.BIN:5d454"
+  },
+  "ﾊｲﾗﾝﾀﾞｰ": {
+    "en": "Highlander",
+    "ref": "A.BIN:5d468"
+  },
+  "ﾄﾞﾗｺﾞﾝｽﾚｲ": {
+    "en": "Dragon Slayer",
+    "ref": "A.BIN:5d47c"
+  },
+  "ｶﾀﾅ": {
+    "en": "Katana",
+    "ref": "A.BIN:5d490"
+  },
+  "ﾏｻﾑﾈ": {
+    "en": "Masamune",
+    "ref": "A.BIN:5d4a4"
+  },
+  "ｼｮｰﾄﾀﾞｶﾞｰ": {
+    "en": "Short Dagger",
+    "ref": "A.BIN:5d4b8"
+  },
+  "ｹﾞｯｺｳ": {
+    "en": "Moonlight",
+    "ref": "A.BIN:5d4cc"
+  },
+  "ﾄﾞﾗｺﾞﾝﾗﾝｽ": {
+    "en": "Dragon Lance",
+    "ref": "A.BIN:5d4e0"
+  },
+  "ﾛﾝｸﾞｿｰﾄﾞ": {
+    "en": "Long Sword",
+    "ref": "A.BIN:5d4f4"
+  },
+  "ｱｯｸｽ": {
+    "en": "Axe",
+    "ref": "A.BIN:5d508"
+  },
+  "ﾊﾞﾄﾙｱｯｸｽ": {
+    "en": "Battle Axe",
+    "ref": "A.BIN:5d51c"
+  },
+  "ﾊﾞﾙﾃﾞｨｯｼｭ": {
+    "en": "Bardiche",
+    "ref": "A.BIN:5d530"
+  },
+  "ｴﾅｼﾞｰﾎﾞｰﾙ": {
+    "en": "Energy Ball",
+    "ref": "A.BIN:5d544"
+  },
+  "ﾏｼﾞｯｸﾎﾞｰﾙ": {
+    "en": "Magic Ball",
+    "ref": "A.BIN:5d558"
+  },
+  "ｸﾘｽﾀﾙﾎﾞｰﾙ": {
+    "en": "Crystal Ball",
+    "ref": "A.BIN:5d56c"
+  },
+  "ｶｲｻﾞｰﾎﾞｰﾙ": {
+    "en": "Kaiser Ball",
+    "ref": "A.BIN:5d580"
+  },
+  "ﾃﾞｰﾓﾝﾘﾝｸﾞ": {
+    "en": "Demon Ring",
+    "ref": "A.BIN:5d594"
+  },
+  "ﾌﾚｲﾙ": {
+    "en": "Flail",
+    "ref": "A.BIN:5d5a8"
+  },
+  "ﾓｰﾆﾝｸﾞｽﾀｰ": {
+    "en": "Morning Star",
+    "ref": "A.BIN:5d5bc"
+  },
+  "ﾏｷｼﾏﾑｴﾝﾄﾞ": {
+    "en": "Maximum End",
+    "ref": "A.BIN:5d5d0"
+  },
+  "ｴｸｽｶﾘﾊﾞｰ": {
+    "en": "Excalibur",
+    "ref": "A.BIN:5d5e4"
+  },
+  "ｻﾝﾀﾞｰﾛｯﾄﾞ": {
+    "en": "Thunder Rod",
+    "ref": "A.BIN:5d5f8"
+  },
+  "ｱﾛｰ": {
+    "en": "Arrow",
+    "ref": "A.BIN:5d60c"
+  },
+  "ｽﾋﾟｱ": {
+    "en": "Spear",
+    "ref": "A.BIN:5d620"
+  },
+  "ﾌﾞﾚｲﾌﾞｿｰﾄﾞ": {
+    "en": "Brave Sword",
+    "ref": "A.BIN:5d634"
+  },
+  "ﾊﾞﾙｷﾘｰｽﾋﾟｱ": {
+    "en": "Valkyrie Spear",
+    "ref": "A.BIN:5d648"
+  },
+  "ﾛｯﾄﾞ": {
+    "en": "Rod",
+    "ref": "A.BIN:5d65c"
+  },
+  "ﾏｼﾞｯｸﾛｯﾄﾞ": {
+    "en": "Magic Rod",
+    "ref": "A.BIN:5d670"
+  },
+  "ｳｲｻﾞｰﾄﾞﾛｯﾄﾞ": {
+    "en": "Wizard Rod",
+    "ref": "A.BIN:5d684"
+  },
+  "ｸｲｰﾝﾛｯﾄﾞ": {
+    "en": "Queen's Rod",
+    "ref": "A.BIN:5d698"
+  },
+  "ﾜﾝﾄﾞ": {
+    "en": "Wand",
+    "ref": "A.BIN:5d6ac"
+  },
+  "ｼﾙﾊﾞｰﾜﾝﾄﾞ": {
+    "en": "Silver Wand",
+    "ref": "A.BIN:5d6c0"
+  },
+  "ﾎｰﾘｰﾜﾝﾄﾞ": {
+    "en": "Holy Wand",
+    "ref": "A.BIN:5d6d4"
+  },
+  "ｶﾏ": {
+    "en": "Scythe",
+    "ref": "A.BIN:5d6e8"
+  },
+  "ﾃﾞﾓﾝｽﾗｯｼｭ": {
+    "en": "Demon Slash",
+    "ref": "A.BIN:5d6fc"
+  },
+  "ﾃﾞﾋﾞﾙｽﾗｯｼｭ": {
+    "en": "Devil Slash",
+    "ref": "A.BIN:5d710"
+  },
+  "ﾍﾙｽﾞｽﾗｯｼｭ": {
+    "en": "Hell Slash",
+    "ref": "A.BIN:5d724"
+  },
+  "ｻﾀﾝｽﾗｯｼｭ": {
+    "en": "Satan Slash",
+    "ref": "A.BIN:5d738"
+  },
+  "ﾌﾞﾗｯｸﾈｲﾙ": {
+    "en": "Black Nail",
+    "ref": "A.BIN:5d74c"
+  },
+  "ﾁｬｰﾑ": {
+    "en": "Charm",
+    "ref": "A.BIN:5d760"
+  },
+  "ﾁｬｰﾐｰ": {
+    "en": "Charmy",
+    "ref": "A.BIN:5d774"
+  },
+  "ｳｲﾝｸﾞｽﾋﾟｱ": {
+    "en": "Wing Spear",
+    "ref": "A.BIN:5d788"
+  },
+  "ｺﾙｾｽｶ": {
+    "en": "Corsesca",
+    "ref": "A.BIN:5d79c"
+  },
+  "ｼｭｳﾞｧｲﾂｧｰ": {
+    "en": "Schweizer",
+    "ref": "A.BIN:5d7b0"
+  },
+  "ｺﾞｯﾄﾞﾌﾞﾚｰﾄﾞ": {
+    "en": "God Blade",
+    "ref": "A.BIN:5d7c4"
+  },
+  "ｴﾙﾌﾎﾞｳ": {
+    "en": "Elf Bow",
+    "ref": "A.BIN:5d7d8"
+  },
+  "ﾌﾟﾗﾁﾅﾎﾞｳ": {
+    "en": "Platinum Bow",
+    "ref": "A.BIN:5d7ec"
+  },
+  "ｸﾘｽﾀﾙﾎﾞｳ": {
+    "en": "Crystal Bow",
+    "ref": "A.BIN:5d800"
+  },
+  "ﾌﾞﾗｯｸﾎﾞｳ": {
+    "en": "Black Bow",
+    "ref": "A.BIN:5d814"
+  },
+  "ﾀﾞｰｸﾈｽﾎﾞｳ": {
+    "en": "Darkness Bow",
+    "ref": "A.BIN:5d828"
+  },
+  "ｸﾞﾗﾃﾞｨｳｽ": {
+    "en": "Gladius",
+    "ref": "A.BIN:5d83c"
+  },
+  "ｽﾀｰｽﾃｨｯｸ": {
+    "en": "Star Stick",
+    "ref": "A.BIN:5d850"
+  },
+  "ﾌｪｱﾘｰﾛｯﾄﾞ": {
+    "en": "Fairy Rod",
+    "ref": "A.BIN:5d864"
+  },
+  "ﾌｪｱﾘｰｸﾗﾌﾞ": {
+    "en": "Fairy Club",
+    "ref": "A.BIN:5d878"
+  },
+  "ﾌｪｱﾘｰｿｰﾄﾞ": {
+    "en": "Fairy Sword",
+    "ref": "A.BIN:5d88c"
+  },
+  "ﾌｪｱﾘｰﾗﾝｽ": {
+    "en": "Fairy Lance",
+    "ref": "A.BIN:5d8a0"
+  },
+  "ｺﾝﾎﾞｳ": {
+    "en": "Club",
+    "ref": "A.BIN:5d8b4"
+  },
+  "ｽﾄｰﾝｸﾗﾌﾞ": {
+    "en": "Stone Club",
+    "ref": "A.BIN:5d8c8"
+  },
+  "ｱｯｸｽｸﾗﾌﾞ": {
+    "en": "Axe Club",
+    "ref": "A.BIN:5d8dc"
+  },
+  "ｸﾗｯｼｭﾌﾞﾛｳ": {
+    "en": "Crushing Blow",
+    "ref": "A.BIN:5d8f0"
+  },
+  "ｱｲｱﾝｸﾗﾌﾞ": {
+    "en": "Iron Club",
+    "ref": "A.BIN:5d904"
+  },
+  "ｱﾄﾐｯｸﾌﾞﾛｳ": {
+    "en": "Atomic Blow",
+    "ref": "A.BIN:5d918"
+  },
+  "ﾎｰﾝ": {
+    "en": "Horn",
+    "ref": "A.BIN:5d92c"
+  },
+  "ﾎﾜｲﾄﾎｰﾝ": {
+    "en": "White Horn",
+    "ref": "A.BIN:5d940"
+  },
+  "ﾜｲﾙﾄﾞｸﾛｰ": {
+    "en": "Wild Claw",
+    "ref": "A.BIN:5d954"
+  },
+  "ﾃﾞｽｸﾛｰ": {
+    "en": "Death Claw",
+    "ref": "A.BIN:5d968"
+  },
+  "ｸﾛｰ": {
+    "en": "Claw",
+    "ref": "A.BIN:5d97c"
+  },
+  "ﾌｧｲｱｸﾛｰ": {
+    "en": "Fire Claw",
+    "ref": "A.BIN:5d990"
+  },
+  "ﾌﾚｲﾑｳｲﾝｸﾞ": {
+    "en": "Flame Wing",
+    "ref": "A.BIN:5d9a4"
+  },
+  "ｻﾝﾀﾞｰｸﾛｰ": {
+    "en": "Thunder Claw",
+    "ref": "A.BIN:5d9b8"
+  },
+  "ﾍﾙﾋﾟｯｸ": {
+    "en": "Hell Pick",
+    "ref": "A.BIN:5d9cc"
+  },
+  "ﾍﾙﾌｧﾝｸﾞ": {
+    "en": "Hell Fang",
+    "ref": "A.BIN:5d9e0"
+  },
+  "ﾀﾞﾌﾞﾙﾌｧﾝｸﾞ": {
+    "en": "Double Fang",
+    "ref": "A.BIN:5d9f4"
+  },
+  "ﾌﾞﾗｯﾄﾞﾌｧﾝｸﾞ": {
+    "en": "Blood Fang",
+    "ref": "A.BIN:5da08"
+  },
+  "ﾋﾞｰｽﾄｷｬﾉﾝ": {
+    "en": "Beast Cannon",
+    "ref": "A.BIN:5da1c"
+  },
+  "ｺﾞｰｽﾄﾊﾝﾄﾞ": {
+    "en": "Ghost Hand",
+    "ref": "A.BIN:5da30"
+  },
+  "ｼｬﾄﾞｳﾊﾝﾄﾞ": {
+    "en": "Shadow Hand",
+    "ref": "A.BIN:5da44"
+  },
+  "ﾌﾞﾗｯｸﾊﾝﾄﾞ": {
+    "en": "Black Hand",
+    "ref": "A.BIN:5da58"
+  },
+  "ﾌｧﾝﾄﾑﾊﾝﾄﾞ": {
+    "en": "Phantom Hand",
+    "ref": "A.BIN:5da6c"
+  },
+  "ｽﾍﾟｸﾄﾙﾊﾝﾄﾞ": {
+    "en": "Spectral Hand",
+    "ref": "A.BIN:5da80"
+  },
+  "ﾀﾞｰｸﾊﾝﾄﾞ": {
+    "en": "Dark Hand",
+    "ref": "A.BIN:5da94"
+  },
+  "ｴｸｽｸﾗｲﾑ": {
+    "en": "Exclimb",
+    "ref": "A.BIN:5daa8"
+  },
+  "ｷﾙｽｶｰﾚｯﾄ": {
+    "en": "Kill Scarlet",
+    "ref": "A.BIN:5dabc"
+  },
+  "ｴｸｽｸﾗｲﾏｰ": {
+    "en": "Exclimber",
+    "ref": "A.BIN:5dad0"
+  },
+  "ｶｾﾞﾉｺﾌﾞｼ": {
+    "en": "Wind Fist",
+    "ref": "A.BIN:5dae4"
+  },
+  "ﾎﾉｵﾉﾂﾙｷﾞ": {
+    "en": "Flame Sword",
+    "ref": "A.BIN:5daf8"
+  },
+  "ﾎﾞｰﾝｿｰﾄﾞ": {
+    "en": "Bone Sword",
+    "ref": "A.BIN:5db0c"
+  },
+  "ﾏｯﾄﾞｶｯﾀｰ": {
+    "en": "Mad Cutter",
+    "ref": "A.BIN:5db20"
+  },
+  "ﾏｯﾄﾞﾁｪﾝｿｰ": {
+    "en": "Mad Chainsaw",
+    "ref": "A.BIN:5db34"
+  },
+  "ﾄﾞﾗｺﾞﾝﾌｧﾝｸﾞ": {
+    "en": "Dragon Fang",
+    "ref": "A.BIN:5db48"
+  },
+  "ﾄﾞﾗｺﾞﾝｽﾋﾟｱ": {
+    "en": "Dragon Spear",
+    "ref": "A.BIN:5db5c"
+  },
+  "ﾄﾞﾗｺﾞﾝｸﾛｰ": {
+    "en": "Dragon Claw",
+    "ref": "A.BIN:5db70"
+  },
+  "ﾄﾞﾗｺﾞﾝﾊﾟﾙｽ": {
+    "en": "Dragon Pulse",
+    "ref": "A.BIN:5db84"
+  },
+  "ﾄﾞﾗｺﾞﾝｶｲｻﾞｰ": {
+    "en": "Dragon Kaiser",
+    "ref": "A.BIN:5db98"
+  },
+  "ｿﾆｯｸｳｲﾝｸﾞ": {
+    "en": "Sonic Wing",
+    "ref": "A.BIN:5dbac"
+  },
+  "ｽﾄｰﾑｳｲﾝｸﾞ": {
+    "en": "Storm Wing",
+    "ref": "A.BIN:5dbc0"
+  },
+  "ﾄﾞﾗｺﾞﾝｳｲﾝｸﾞ": {
+    "en": "Dragon Wing",
+    "ref": "A.BIN:5dbd4"
+  },
+  "ﾊﾞﾊﾑｰﾄｸﾛｰ": {
+    "en": "Bahamut Claw",
+    "ref": "A.BIN:5dbe8"
+  },
+  "ﾃﾞｯﾄﾞﾌﾞﾚｽ": {
+    "en": "Deadly Breath",
+    "ref": "A.BIN:5dbfc"
+  },
+  "ﾌｧｲｱｸﾗｳﾄﾞ": {
+    "en": "Fire Cloud",
+    "ref": "A.BIN:5dc10"
+  },
+  "ﾃﾝﾉｻﾊﾞｷ": {
+    "en": "Divine Judgment",
+    "ref": "A.BIN:5dc24"
+  },
+  "ｽﾈｰｸｿｰﾄﾞ": {
+    "en": "Snake Sword",
+    "ref": "A.BIN:5dc38"
+  },
+  "ｺﾞｰﾙﾃﾞﾝｺﾞｯﾄﾞ": {
+    "en": "Golden God",
+    "ref": "A.BIN:5dc4c"
+  },
+  "ｱｸｱｳｴｰﾌﾞ": {
+    "en": "Aqua Wave",
+    "ref": "A.BIN:5dc60"
+  },
+  "ｱｸｱｽﾌﾟﾚｯﾄﾞ": {
+    "en": "Aqua Spread",
+    "ref": "A.BIN:5dc74"
+  },
+  "ｻｲﾄﾞﾜｲﾝﾀﾞｰ": {
+    "en": "Sidewinder",
+    "ref": "A.BIN:5dc88"
+  },
+  "ｱｸｱｽﾊﾟｲﾗﾙ": {
+    "en": "Aqua Spiral",
+    "ref": "A.BIN:5dc9c"
+  },
+  "ﾃﾝﾁﾎｳｶｲ": {
+    "en": "World's End",
+    "ref": "A.BIN:5dcb0"
+  },
+  "ｵｸﾄｳｲｯﾌﾟ": {
+    "en": "Octo Whip",
+    "ref": "A.BIN:5dcc4"
+  },
+  "ﾃﾞﾋﾞﾙｳｲｯﾌﾟ": {
+    "en": "Devil Whip",
+    "ref": "A.BIN:5dcd8"
+  },
+  "ｵﾒｶﾞｳｲｯﾌﾟ": {
+    "en": "Omega Whip",
+    "ref": "A.BIN:5dcec"
+  },
+  "ｱﾌﾞｿｰﾊﾞｰ": {
+    "en": "Absorber",
+    "ref": "A.BIN:5dd00"
+  },
+  "ﾛﾝｸﾞｽﾋﾟｱ": {
+    "en": "Long Spear",
+    "ref": "A.BIN:5dd14"
+  },
+  "ﾄﾗｲﾃﾞﾝﾄ": {
+    "en": "Trident",
+    "ref": "A.BIN:5dd28"
+  },
+  "ﾊｰﾌﾟｰﾝ": {
+    "en": "Harpoon",
+    "ref": "A.BIN:5dd3c"
+  },
+  "ﾄﾙﾈｰﾄﾞﾌｯｸ": {
+    "en": "Tornado Hook",
+    "ref": "A.BIN:5dd50"
+  },
+  "ｼｬﾄﾞｳﾏﾝ": {
+    "en": "Shadow Man",
+    "ref": "A.BIN:5dd64"
+  },
+  "ﾋﾞｰｽﾄｸﾛｰ": {
+    "en": "Beast Claw",
+    "ref": "A.BIN:5dd78"
+  },
+  "ﾃﾞｯﾄﾞﾘｰｸﾛｰ": {
+    "en": "Deadly Claw",
+    "ref": "A.BIN:5dd8c"
+  },
+  "ﾌｧﾗｵﾊﾞﾙｶﾝ": {
+    "en": "Pharaoh Vulcan",
+    "ref": "A.BIN:5dda0"
+  },
+  "ｸﾞﾚｰﾄｱｯｸｽ": {
+    "en": "Great Axe",
+    "ref": "A.BIN:5ddb4"
+  },
+  "ｼｮｰﾄｿｰﾄﾞ": {
+    "en": "Short Sword",
+    "ref": "A.BIN:5ddc8"
+  },
+  "ｸﾗﾌﾞｿｰﾄﾞ": {
+    "en": "Crab Sword",
+    "ref": "A.BIN:5dddc"
+  },
+  "ｳｫｰﾊﾝﾏｰ": {
+    "en": "War Hammer",
+    "ref": "A.BIN:5ddf0"
+  },
+  "ﾔﾂｻﾞｷｷﾞﾘ": {
+    "en": "Rending Slash",
+    "ref": "A.BIN:5de04"
+  },
+  "ｷﾞｶﾞﾌﾟﾚｽ": {
+    "en": "Giga Press",
+    "ref": "A.BIN:5de18"
+  },
+  "ﾐﾅｺﾞﾛｼﾉｹﾝ": {
+    "en": "Sword of Ruin",
+    "ref": "A.BIN:5de2c"
+  },
+  "ｷﾞﾛﾁﾝｱｰﾑ": {
+    "en": "Guillotine Arm",
+    "ref": "A.BIN:5de40"
+  },
+  "ｱﾒｰﾊﾞｼｮｯｸ": {
+    "en": "Amoeba Shock",
+    "ref": "A.BIN:5de54"
+  },
+  "ﾌﾗｲﾝｸﾞﾌﾟﾚｽ": {
+    "en": "Flying Press",
+    "ref": "A.BIN:5de68"
+  },
+  "ｶｲｻﾞｰﾌﾞﾚｰﾄﾞ": {
+    "en": "Kaiser Blade",
+    "ref": "A.BIN:5de7c"
+  },
+  "ｺﾘｼｭﾏﾙﾄﾞ": {
+    "en": "Colichemarde",
+    "ref": "A.BIN:5de90"
+  },
+  "ﾌﾞﾚｲﾝﾄﾞﾗｲﾌﾞ": {
+    "en": "Brain Drive",
+    "ref": "A.BIN:5dea4"
+  },
+  "ｺｽﾓﾊﾞｽﾀｰﾄﾞ": {
+    "en": "Cosmo Bastard",
+    "ref": "A.BIN:5deb8"
+  },
+  "ﾎｰﾘｰﾗﾝｽ": {
+    "en": "Holy Lance",
+    "ref": "A.BIN:5decc"
+  },
+  "ﾎﾜｲﾄｳｲﾝﾄﾞ": {
+    "en": "White Wind",
+    "ref": "A.BIN:5dee0"
+  },
+  "ﾄﾞﾗｺﾞﾝﾊﾞｽﾀｰ": {
+    "en": "Dragon Buster",
+    "ref": "A.BIN:5def4"
+  },
+  "ｸﾅｲ": {
+    "en": "Kunai",
+    "ref": "A.BIN:5df08"
+  },
+  "ﾊﾞｰﾆﾝｸﾞﾌﾞﾚｽ": {
+    "en": "Burning Breath",
+    "ref": "A.BIN:5df1c"
+  },
+  "ﾎﾟｰﾙｱﾀｯｸ": {
+    "en": "Pole Attack",
+    "ref": "A.BIN:5df30"
+  },
+  "ｶｵｽﾌﾚｱ": {
+    "en": "Chaos Flare",
+    "ref": "A.BIN:5df44"
+  },
+  "ﾒｶﾞﾐﾉﾄｲｷ": {
+    "en": "Goddess's Breath",
+    "ref": "A.BIN:5df58"
+  },
+  "ｻﾝﾀﾞｰｱﾛｰ": {
+    "en": "Thunder Arrow",
+    "ref": "A.BIN:5df6c"
+  },
+  "ﾗｲﾄﾆﾝｸﾞ": {
+    "en": "Lightning",
+    "ref": "A.BIN:5df80"
+  },
+  "ﾌﾚｲﾑｱﾛｰ": {
+    "en": "Flame Arrow",
+    "ref": "A.BIN:5df94"
+  },
+  "ｱｲｽｸﾘｽﾀﾙ": {
+    "en": "Ice Crystal",
+    "ref": "A.BIN:5dfa8"
+  },
+  "ﾌﾘｰｽﾞｱｲ": {
+    "en": "Freeze Eye",
+    "ref": "A.BIN:5dfbc"
+  },
+  "ﾌﾘｰｽﾞﾛｱ": {
+    "en": "Freezing Roar",
+    "ref": "A.BIN:5dfd0"
+  },
+  "ﾌﾘｰｽﾞﾍﾙ": {
+    "en": "Frozen Hell",
+    "ref": "A.BIN:5dfe4"
+  },
+  "ﾌﾘｰｽﾞﾃﾞｽ": {
+    "en": "Frozen Death",
+    "ref": "A.BIN:5dff8"
+  },
+  "ｻﾝﾀﾞｰｳｴｰﾌﾞ": {
+    "en": "Thunder Wave",
+    "ref": "A.BIN:5e00c"
+  },
+  "ﾎｰﾘｰｻﾝﾀﾞｰ": {
+    "en": "Holy Thunder",
+    "ref": "A.BIN:5e020"
+  },
+  "ﾎｰﾘｰﾌﾟﾗｽﾞﾏ": {
+    "en": "Holy Plasma",
+    "ref": "A.BIN:5e034"
+  },
+  "ﾌｧｲｱｱﾛｰ": {
+    "en": "Fire Arrow",
+    "ref": "A.BIN:5e048"
+  },
+  "ｽﾗﾝｸﾞｼｮｯﾄ": {
+    "en": "Slingshot",
+    "ref": "A.BIN:5e05c"
+  },
+  "ｽﾊﾟｲｸﾊﾝﾏｰ": {
+    "en": "Spike Hammer",
+    "ref": "A.BIN:5e070"
+  },
+  "ﾌﾟﾗｽﾞﾏｸﾛｰ": {
+    "en": "Plasma Claw",
+    "ref": "A.BIN:5e084"
+  },
+  "ｷｮｶﾞﾝ": {
+    "en": "Boulder",
+    "ref": "A.BIN:5e098"
+  },
+  "ﾌｧｲｱｰﾎﾞｰﾙ": {
+    "en": "Fireball",
+    "ref": "A.BIN:5e0ac"
+  },
+  "ﾃﾞｽﾌｪﾆｯｸｽ": {
+    "en": "Death Phoenix",
+    "ref": "A.BIN:5e0c0"
+  },
+  "ﾌﾟﾗｽﾞﾏﾌｨｱｰ": {
+    "en": "Plasma Fear",
+    "ref": "A.BIN:5e0d4"
+  },
+  "ｽﾄｰﾝﾌﾞﾚｽ": {
+    "en": "Stone Breath",
+    "ref": "A.BIN:5e0e8"
+  },
+  "ﾅｷﾞﾊﾗｳｶｾﾞ": {
+    "en": "Sweeping Wind",
+    "ref": "A.BIN:5e0fc"
+  },
+  "ﾓｴｻｶﾙﾎﾉｵ": {
+    "en": "Raging Flames",
+    "ref": "A.BIN:5e110"
+  },
+  "ﾌﾞﾚｽ": {
+    "en": "Breath",
+    "ref": "A.BIN:5e124"
+  },
+  "ﾌｧｲｱﾌﾞﾚｽ": {
+    "en": "Fire Breath",
+    "ref": "A.BIN:5e138"
+  },
+  "ﾌﾚｲﾑﾌﾞﾚｽ": {
+    "en": "Flame Breath",
+    "ref": "A.BIN:5e14c"
+  },
+  "ﾃﾞｽｲﾝﾌｪﾙﾉ": {
+    "en": "Death Inferno",
+    "ref": "A.BIN:5e160"
+  },
+  "ｱｲｽﾌﾞﾚｽ": {
+    "en": "Ice Breath",
+    "ref": "A.BIN:5e174"
+  },
+  "ｺｰﾙﾄﾞﾌﾞﾚｽ": {
+    "en": "Cold Breath",
+    "ref": "A.BIN:5e188"
+  },
+  "ﾌﾞﾘｻﾞｰﾄﾞﾌﾞﾚｽ": {
+    "en": "Blizzard Breath",
+    "ref": "A.BIN:5e19c"
+  },
+  "ｼﾞｪﾉｻｲﾄﾞ": {
+    "en": "Genocide",
+    "ref": "A.BIN:5e1b0"
+  },
+  "ﾌｧｲﾅﾙﾌﾞﾚｽ": {
+    "en": "Final Breath",
+    "ref": "A.BIN:5e1c4"
+  },
+  "ｻﾝﾀﾞｰｼｬﾜｰ": {
+    "en": "Thunder Shower",
+    "ref": "A.BIN:5e1d8"
+  },
+  "ﾌﾟﾗｽﾞﾏｼｬﾜｰ": {
+    "en": "Plasma Shower",
+    "ref": "A.BIN:5e1ec"
+  },
+  "ｶﾐﾉｲｶﾘ": {
+    "en": "Wrath of God",
+    "ref": "A.BIN:5e200"
+  },
+  "ﾐﾘｵﾝｻﾝﾀﾞｰ": {
+    "en": "Million Thunder",
+    "ref": "A.BIN:5e214"
+  },
+  "ﾍﾙﾀﾞｲｱﾓﾝﾄﾞ": {
+    "en": "Hell Diamond",
+    "ref": "A.BIN:5e228"
+  },
+  "ｵｰﾛﾗﾌﾞﾚｽ": {
+    "en": "Aurora Breath",
+    "ref": "A.BIN:5e23c"
+  },
+  "-275ﾟC": {
+    "en": "-275 C",
+    "ref": "A.BIN:5e250"
+  },
+  "ｺﾞｯﾄﾞｴﾙﾌﾚｱ": {
+    "en": "God El Flare",
+    "ref": "A.BIN:5e264"
+  },
+  "ﾋﾞｯｸﾞｸﾞﾚｲｻﾞｰ": {
+    "en": "Big Grazer",
+    "ref": "A.BIN:5e278"
+  },
+  "ｼﾞｬｯｼﾞﾒﾝﾄ": {
+    "en": "Judgment",
+    "ref": "A.BIN:5e28c"
+  },
+  "ﾃﾞｽﾗｲﾄﾆﾝｸﾞ": {
+    "en": "Death Lightning",
+    "ref": "A.BIN:5e2a0"
+  },
+  "ﾌﾟﾗｽﾞﾏ ﾎﾞﾙﾄ": {
+    "en": "Plasma Bolt",
+    "ref": "A.BIN:5e2b4"
+  },
+  "ﾏｸﾞﾏﾌﾚｲﾑ": {
+    "en": "Magma Flame",
+    "ref": "A.BIN:5e2c8"
+  },
+  "ｶｴﾝｸﾞﾙﾏ": {
+    "en": "Wheel of Fire",
+    "ref": "A.BIN:5e2dc"
+  },
+  "ｱｲｽﾌﾞﾗｽﾄ": {
+    "en": "Ice Blast",
+    "ref": "A.BIN:5e2f0"
+  },
+  "ｱｲｽﾊﾞﾙｶﾝ": {
+    "en": "Ice Vulcan",
+    "ref": "A.BIN:5e304"
+  },
+  "ｺｰﾙﾄﾞ": {
+    "en": "Cold",
+    "ref": "A.BIN:5e318"
+  },
+  "ｱｲｽｽﾄｰﾑ": {
+    "en": "Ice Storm",
+    "ref": "A.BIN:5e32c"
+  },
+  "ｱｲｽﾆｰﾄﾞﾙ": {
+    "en": "Ice Needle",
+    "ref": "A.BIN:5e340"
+  },
+  "ﾃﾞｽﾌﾞﾘｻﾞｰﾄﾞ": {
+    "en": "Death Blizzard",
+    "ref": "A.BIN:5e354"
+  },
+  "ｱﾌﾞｿﾘｭｰﾄ0": {
+    "en": "Absolute Zero",
+    "ref": "A.BIN:5e368"
+  },
+  "ｱｰｽｼｪｲｶｰ": {
+    "en": "Earthshaker",
+    "ref": "A.BIN:5e37c"
+  },
+  "ｸﾞﾗﾋﾞﾄﾝ": {
+    "en": "Graviton",
+    "ref": "A.BIN:5e390"
+  },
+  "ｱｰｽｸｴｲｸ": {
+    "en": "Earthquake",
+    "ref": "A.BIN:5e3a4"
+  },
+  "ﾏｸﾞﾆﾃｭｰﾄﾞ9": {
+    "en": "Magnitude 9",
+    "ref": "A.BIN:5e3b8"
+  },
+  "ﾀﾞｲﾁﾉｲｶﾘ": {
+    "en": "Earth's Wrath",
+    "ref": "A.BIN:5e3cc"
+  },
+  "ｽﾀｰﾀﾞｽﾄ": {
+    "en": "Stardust",
+    "ref": "A.BIN:5e3e0"
+  },
+  "ﾒﾃｵ": {
+    "en": "Meteor",
+    "ref": "A.BIN:5e3f4"
+  },
+  "ﾌｧｲｱ": {
+    "en": "Fire",
+    "ref": "A.BIN:5e408"
+  },
+  "ﾌｧｲｱｽﾄｰﾑ": {
+    "en": "Firestorm",
+    "ref": "A.BIN:5e41c"
+  },
+  "ﾌｧｲｱﾌﾚｲﾑ": {
+    "en": "Fire Flame",
+    "ref": "A.BIN:5e430"
+  },
+  "ﾒﾙﾄﾀﾞｳﾝ": {
+    "en": "Meltdown",
+    "ref": "A.BIN:5e444"
+  },
+  "ｿﾆｯｸ": {
+    "en": "Sonic",
+    "ref": "A.BIN:5e458"
+  },
+  "ｿﾆｯｸｳｴｰﾌﾞ": {
+    "en": "Sonic Wave",
+    "ref": "A.BIN:5e46c"
+  },
+  "ｿﾆｯｸﾌﾞｰﾑ": {
+    "en": "Sonic Boom",
+    "ref": "A.BIN:5e480"
+  },
+  "ﾏｲﾝﾄﾞ": {
+    "en": "Mind",
+    "ref": "A.BIN:5e494"
+  },
+  "ﾏｲﾝﾄﾞｽﾄｰﾑ": {
+    "en": "Mind Storm",
+    "ref": "A.BIN:5e4a8"
+  },
+  "ﾏｲﾝﾄﾞﾌﾞﾚｲｸ": {
+    "en": "Mind Break",
+    "ref": "A.BIN:5e4bc"
+  },
+  "ﾏｲﾝﾄﾞﾐｷｻｰ": {
+    "en": "Mind Mixer",
+    "ref": "A.BIN:5e4d0"
+  },
+  "ﾏｲﾝﾄﾞﾌﾞﾘﾝｸ": {
+    "en": "Mind Blink",
+    "ref": "A.BIN:5e4e4"
+  },
+  "ﾏｲﾝﾄﾞﾋﾞｰﾑ": {
+    "en": "Mind Beam",
+    "ref": "A.BIN:5e4f8"
+  },
+  "ｿｳﾙｳﾞｨｼﾞｮﾝ": {
+    "en": "Soul Vision",
+    "ref": "A.BIN:5e50c"
+  },
+  "ｿｳﾙﾐﾗｰｼﾞｭ": {
+    "en": "Soul Mirage",
+    "ref": "A.BIN:5e520"
+  },
+  "Sｲﾘｭｰｼﾞｮﾝ": {
+    "en": "S. Illusion",
+    "ref": "A.BIN:5e534"
+  },
+  "Sﾃﾞｨﾒﾝｼｮﾝ": {
+    "en": "S. Dimension",
+    "ref": "A.BIN:5e548"
+  },
+  "Sｷﾞｬﾗｸｼｱﾝ": {
+    "en": "S. Galaxian",
+    "ref": "A.BIN:5e55c"
+  },
+  "ｿｳﾙｽﾄﾘｰﾑ": {
+    "en": "Soul Stream",
+    "ref": "A.BIN:5e570"
+  },
+  "ｼｮｯｸｳｴｰﾌﾞ": {
+    "en": "Shock Wave",
+    "ref": "A.BIN:5e584"
+  },
+  "ﾄﾙﾈｰﾄﾞﾃﾗｰ": {
+    "en": "Tornado Terror",
+    "ref": "A.BIN:5e598"
+  },
+  "ﾊﾘｹｰﾝﾃﾗｰ": {
+    "en": "Hurricane Terror",
+    "ref": "A.BIN:5e5ac"
+  },
+  "ｻｲｸﾛﾝﾃﾗｰ": {
+    "en": "Cyclone Terror",
+    "ref": "A.BIN:5e5c0"
+  },
+  "ﾏｼﾞｯｸﾐｻｲﾙ": {
+    "en": "Magic Missile",
+    "ref": "A.BIN:5e5d4"
+  },
+  "ｺﾛﾅ": {
+    "en": "Corona",
+    "ref": "A.BIN:5e5e8"
+  },
+  "ﾋﾞｯｸﾊﾞﾝ": {
+    "en": "Big Bang",
+    "ref": "A.BIN:5e5fc"
+  },
+  "ｻｲｺｳｴｰﾌﾞ": {
+    "en": "Psycho Wave",
+    "ref": "A.BIN:5e610"
+  },
+  "ｻｲｺｽﾄｰﾑ": {
+    "en": "Psycho Storm",
+    "ref": "A.BIN:5e624"
+  },
+  "ｻｲｺﾌﾞﾗｽﾄ": {
+    "en": "Psycho Blast",
+    "ref": "A.BIN:5e638"
+  },
+  "ｻｲｺﾌﾞﾚｲｸ": {
+    "en": "Psycho Break",
+    "ref": "A.BIN:5e64c"
+  },
+  "ｻｲｺﾊﾞｽﾀｰ": {
+    "en": "Psycho Buster",
+    "ref": "A.BIN:5e660"
+  },
+  "ｻｲｺﾐｷｻｰ": {
+    "en": "Psycho Mixer",
+    "ref": "A.BIN:5e674"
+  },
+  "ｴﾅｼﾞｰﾄﾞﾚｲﾝ": {
+    "en": "Energy Drain",
+    "ref": "A.BIN:5e688"
+  },
+  "ｴﾅｼﾞｰﾄﾞﾗｲﾌﾞ": {
+    "en": "Energy Drive",
+    "ref": "A.BIN:5e69c"
+  },
+  "ﾍﾙｽﾞﾌﾞﾚｲﾝ": {
+    "en": "Hell's Brain",
+    "ref": "A.BIN:5e6b0"
+  },
+  "ﾏｯﾄﾞﾌﾞﾚｲﾝ": {
+    "en": "Mad Brain",
+    "ref": "A.BIN:5e6c4"
+  },
+  "ﾌﾚｱ": {
+    "en": "Flare",
+    "ref": "A.BIN:5e6d8"
+  },
+  "ﾒｶﾞﾌﾚｱ": {
+    "en": "Mega Flare",
+    "ref": "A.BIN:5e6ec"
+  },
+  "ｺｽﾓﾈﾋﾞｭﾗ": {
+    "en": "Cosmic Nebula",
+    "ref": "A.BIN:5e700"
+  },
+  "ｼﾝﾌｫﾆｰ": {
+    "en": "Symphony",
+    "ref": "A.BIN:5e714"
+  },
+  "ｱｸｱｾﾚﾓﾆｰ": {
+    "en": "Aqua Ceremony",
+    "ref": "A.BIN:5e728"
+  },
+  "ﾉﾊﾞ": {
+    "en": "Nova",
+    "ref": "A.BIN:5e73c"
+  },
+  "ﾆｭｰｸﾘｱ": {
+    "en": "Nuclear",
+    "ref": "A.BIN:5e750"
+  },
+  "ｽｰﾊﾟｰﾉﾊﾞ": {
+    "en": "Supernova",
+    "ref": "A.BIN:5e764"
+  },
+  "ｼﾞｺﾞｸﾉｶｴﾝ": {
+    "en": "Hellfire",
+    "ref": "A.BIN:5e778"
+  },
+  "ﾓｴｻｶﾙｺﾞｳｶ": {
+    "en": "Raging Inferno",
+    "ref": "A.BIN:5e78c"
+  },
+  "ﾒﾃｵﾄﾞﾗｲﾊﾞｰ": {
+    "en": "Meteor Driver",
+    "ref": "A.BIN:5e7a0"
+  },
+  "ｾﾌﾞﾝｽﾌｫｰｽ": {
+    "en": "Seventh Force",
+    "ref": "A.BIN:5e7b4"
+  },
+  "ﾅｲﾄﾒｱ": {
+    "en": "Nightmare",
+    "ref": "A.BIN:5e7c8"
+  },
+  "ﾌﾟﾗﾈｯﾄﾊﾞｰﾝ": {
+    "en": "Planet Burn",
+    "ref": "A.BIN:5e7dc"
+  },
+  "ﾍｲﾙｽﾄｰﾑ": {
+    "en": "Hailstorm",
+    "ref": "A.BIN:5e7f0"
+  },
+  "ｻﾝﾀﾞｰ": {
+    "en": "Thunder",
+    "ref": "A.BIN:5e804"
+  },
+  "ｻﾝﾀﾞｰﾎﾞｰﾙ": {
+    "en": "Thunder Ball",
+    "ref": "A.BIN:5e818"
+  },
+  "ﾌﾟﾗｽﾞﾏ": {
+    "en": "Plasma",
+    "ref": "A.BIN:5e82c"
+  },
+  "ﾋﾞｯｸﾞﾊﾞﾝ": {
+    "en": "Big Bang",
+    "ref": "A.BIN:5e840"
+  },
+  "ﾃﾝﾍﾟｽﾄ": {
+    "en": "Tempest",
+    "ref": "A.BIN:5e854"
+  },
+  "ﾏｲﾝﾄﾞﾌｫｰｽ": {
+    "en": "Mind Force",
+    "ref": "A.BIN:5e868"
+  },
+  "ﾀﾞｰｸﾏｲﾝﾄﾞ": {
+    "en": "Dark Mind",
+    "ref": "A.BIN:5e87c"
+  },
+  "ﾏｲﾝﾄﾞﾌﾞﾗｽﾄ": {
+    "en": "Mind Blast",
+    "ref": "A.BIN:5e890"
+  },
+  "ﾏｲﾝﾄﾞﾊﾞｽﾀｰ": {
+    "en": "Mind Buster",
+    "ref": "A.BIN:5e8a4"
+  },
+  "ﾃﾞｽ": {
+    "en": "Death",
+    "ref": "A.BIN:5e8b8"
+  },
+  "ﾋｰﾙ": {
+    "en": "Heal",
+    "ref": "A.BIN:5e8cc"
+  },
+  "S.ﾋｰﾙ": {
+    "en": "S. Heal",
+    "ref": "A.BIN:5e8e0"
+  },
+  "M.ﾋｰﾙ": {
+    "en": "M. Heal",
+    "ref": "A.BIN:5e8f4"
+  },
+  "L.ﾋｰﾙ": {
+    "en": "L. Heal",
+    "ref": "A.BIN:5e908"
+  },
+  "ﾋｰﾙｵｰﾙ": {
+    "en": "Heal All",
+    "ref": "A.BIN:5e91c"
+  },
+  "S.ﾋｰﾙｵｰﾙ": {
+    "en": "S. Heal All",
+    "ref": "A.BIN:5e930"
+  },
+  "M.ﾋｰﾙｵｰﾙ": {
+    "en": "M. Heal All",
+    "ref": "A.BIN:5e944"
+  },
+  "ﾀﾜｰﾋｰﾙ": {
+    "en": "Tower Heal",
+    "ref": "A.BIN:5e958"
+  },
+  "M.ﾀﾜｰﾋｰﾙ": {
+    "en": "M. Tower Heal",
+    "ref": "A.BIN:5e96c"
+  },
+  "ﾁｬｰｼﾞ": {
+    "en": "Charge",
+    "ref": "A.BIN:5e980"
+  },
+  "S.ﾁｬｰｼﾞ": {
+    "en": "S. Charge",
+    "ref": "A.BIN:5e994"
+  },
+  "M.ﾁｬｰｼﾞ": {
+    "en": "M. Charge",
+    "ref": "A.BIN:5e9a8"
+  },
+  "ﾁｬｰｼﾞｵｰﾙ": {
+    "en": "Charge All",
+    "ref": "A.BIN:5e9bc"
+  },
+  "ｽﾘｰﾌﾟ": {
+    "en": "Sleep",
+    "ref": "A.BIN:5e9d0"
+  },
+  "ﾒｶﾞｽﾘｰﾌﾟ": {
+    "en": "Mega Sleep",
+    "ref": "A.BIN:5e9e4"
+  },
+  "ﾄｰﾈｲﾄﾞ": {
+    "en": "Tornado",
+    "ref": "A.BIN:5e9f8"
+  },
+  "ﾀﾞｰｸﾈｽ": {
+    "en": "Darkness",
+    "ref": "A.BIN:5ea0c"
+  },
+  "ｻﾝｼｬｲﾝ": {
+    "en": "Sunshine",
+    "ref": "A.BIN:5ea20"
+  },
+  "ｽﾋﾟｰﾄﾞ": {
+    "en": "Speed",
+    "ref": "A.BIN:5ea34"
+  },
+  "ｽﾛｰ": {
+    "en": "Slow",
+    "ref": "A.BIN:5ea48"
+  },
+  "ｸｲｯｸ": {
+    "en": "Quick",
+    "ref": "A.BIN:5ea5c"
+  },
+  "ﾀﾜｰﾜｰﾌﾟ": {
+    "en": "Tower Warp",
+    "ref": "A.BIN:5ea70"
+  },
+  "ｸﾘｱﾗﾝｽ": {
+    "en": "Clearance",
+    "ref": "A.BIN:5ea84"
+  },
+  "ｱｹﾞｲﾝ": {
+    "en": "Again",
+    "ref": "A.BIN:5ea98"
+  },
+  "ｼｰﾙﾄﾞ": {
+    "en": "Shield",
+    "ref": "A.BIN:5eaac"
+  },
+  "ﾊｲｼｰﾙﾄﾞ": {
+    "en": "High Shield",
+    "ref": "A.BIN:5eac0"
+  },
+  "ﾏｽﾀｰｼｰﾙﾄﾞ": {
+    "en": "Master Shield",
+    "ref": "A.BIN:5ead4"
+  },
+  "ﾏｽﾀｰｽﾞｱｲ": {
+    "en": "Master's Eye",
+    "ref": "A.BIN:5eae8"
+  },
+  "ｹﾝｼﾞｬﾉﾂｴ": {
+    "en": "Sage's Staff",
+    "ref": "A.BIN:5eafc"
+  },
+  "ｹﾝｼﾞｬﾉﾕﾋﾞﾜ": {
+    "en": "Sage's Ring",
+    "ref": "A.BIN:5eb10"
+  },
+  "ｹﾝｼﾞｬﾉｳﾃﾞﾜ": {
+    "en": "Sage's Bracelet",
+    "ref": "A.BIN:5eb24"
+  },
+  "ｹﾝｼﾞｬﾉｼﾙｼ": {
+    "en": "Sage's Seal",
+    "ref": "A.BIN:5eb38"
+  },
+  "ﾒﾙﾄ": {
+    "en": "Melt",
+    "ref": "A.BIN:5eb4c"
+  },
+  "ﾋﾞｯｸﾞｸｴｲｸ": {
+    "en": "Big Quake",
+    "ref": "A.BIN:5eb60"
+  },
+  "ﾌｫｸﾞ": {
+    "en": "Fog",
+    "ref": "A.BIN:5eb74"
+  },
+  "ﾌﾞﾗｯｸｸﾗｳﾄﾞ": {
+    "en": "Black Cloud",
+    "ref": "A.BIN:5eb88"
+  },
+  "ﾄﾞﾘｰﾏｰｽﾞｱｲ": {
+    "en": "Dreamer's Eye",
+    "ref": "A.BIN:5eb9c"
+  },
+  "ｷﾞｶﾞﾃﾞｽ": {
+    "en": "Giga Death",
+    "ref": "A.BIN:5ebb0"
+  },
+  "L.ﾋｰﾙｵｰﾙ": {
+    "en": "L. Heal All",
+    "ref": "A.BIN:5ebc4"
+  },
+  "E.ﾋｰﾙ": {
+    "en": "E. Heal",
+    "ref": "A.BIN:5ebd8"
+  },
+  "E.ﾁｬｰｼﾞ": {
+    "en": "E. Charge",
+    "ref": "A.BIN:5ebec"
+  },
+  "ﾜｰﾌﾟｽﾄｰﾝ": {
+    "en": "Warp Stone",
+    "ref": "A.BIN:5ec00"
+  },
+  "ﾏｽﾀｰｽﾞﾊﾝﾄﾞ": {
+    "en": "Master's Hand",
+    "ref": "A.BIN:5ec14"
+  },
+  "ﾐﾗｸﾙｽﾄｰﾝ": {
+    "en": "Miracle Stone",
+    "ref": "A.BIN:5ec28"
+  },
+  "ｶﾞｲｱｽﾄｰﾝ": {
+    "en": "Gaia Stone",
+    "ref": "A.BIN:5ec3c"
+  },
+  "ﾌﾞﾛﾝｽﾞｱﾝｸ": {
+    "en": "Bronze Ankh",
+    "ref": "A.BIN:5ec50"
+  },
+  "ｼﾙﾊﾞｰｱﾝｸ": {
+    "en": "Silver Ankh",
+    "ref": "A.BIN:5ec64"
+  },
+  "ｺﾞｰﾙﾄﾞｱﾝｸ": {
+    "en": "Gold Ankh",
+    "ref": "A.BIN:5ec78"
+  },
+  "ﾌﾟﾗﾁﾅｱﾝｸ": {
+    "en": "Platinum Ankh",
+    "ref": "A.BIN:5ec8c"
+  },
+  "ﾁｴﾉﾐ": {
+    "en": "Wisdom Seed",
+    "ref": "A.BIN:5eca0"
+  },
+  "ﾁｴﾉｶｼﾞﾂ": {
+    "en": "Wisdom Fruit",
+    "ref": "A.BIN:5ecb4"
+  },
+  "ｲﾉﾁﾉｸｻ": {
+    "en": "Life Herb",
+    "ref": "A.BIN:5ecc8"
+  },
+  "ｲﾉﾁﾉﾐ": {
+    "en": "Life Seed",
+    "ref": "A.BIN:5ecdc"
+  },
+  "ｲﾉﾁﾉﾐｽﾞ": {
+    "en": "Life Water",
+    "ref": "A.BIN:5ecf0"
+  },
+  "ｲﾉﾁﾉｶｼﾞﾂ": {
+    "en": "Life Fruit",
+    "ref": "A.BIN:5ed04"
+  },
+  "ﾏｼﾞｯｸﾘﾝｸﾞ": {
+    "en": "Magic Ring",
+    "ref": "A.BIN:5ed18"
+  },
+  "ｽﾀｰﾘﾝｸﾞ": {
+    "en": "Star Ring",
+    "ref": "A.BIN:5ed2c"
+  },
+  "ｼｬｲﾆﾝｸﾞﾘﾝｸﾞ": {
+    "en": "Shining Ring",
+    "ref": "A.BIN:5ed40"
+  },
+  "ｶｾﾞﾉﾐ": {
+    "en": "Wind Seed",
+    "ref": "A.BIN:5ed54"
+  },
+  "ｼﾙﾊﾞｰｿｰﾄﾞ": {
+    "en": "Silver Sword",
+    "ref": "A.BIN:5ed68"
+  },
+  "ｺﾞｰﾙﾄﾞｿｰﾄﾞ": {
+    "en": "Gold Sword",
+    "ref": "A.BIN:5ed7c"
+  },
+  "ﾌﾟﾗﾁﾅｿｰﾄﾞ": {
+    "en": "Platinum Sword",
+    "ref": "A.BIN:5ed90"
+  },
+  "ﾏｽﾀｰｿｰﾄﾞ": {
+    "en": "Master Sword",
+    "ref": "A.BIN:5eda4"
+  },
+  "ｿｰﾄﾞｵﾌﾞｶﾞｲｱ": {
+    "en": "Sword of Gaia",
+    "ref": "A.BIN:5edb8"
+  },
+  "ｽﾀｰﾎﾞｳ": {
+    "en": "Star Bow",
+    "ref": "A.BIN:5edcc"
+  },
+  "ｼﾞｭｴﾙﾎﾞｳ": {
+    "en": "Jewel Bow",
+    "ref": "A.BIN:5ede0"
+  },
+  "ﾏｽﾀｰﾎﾞｳ": {
+    "en": "Master Bow",
+    "ref": "A.BIN:5edf4"
+  },
+  "ｽﾀｰﾜﾝﾄﾞ": {
+    "en": "Star Wand",
+    "ref": "A.BIN:5ee08"
+  },
+  "ﾏｼﾞｯｸﾜﾝﾄﾞ": {
+    "en": "Magic Wand",
+    "ref": "A.BIN:5ee1c"
+  },
+  "ﾏｽﾀｰﾜﾝﾄﾞ": {
+    "en": "Master Wand",
+    "ref": "A.BIN:5ee30"
+  },
+  "ｽﾄﾛﾝｸﾞｱｰﾑ": {
+    "en": "Strong Arm",
+    "ref": "A.BIN:5ee44"
+  },
+  "ｲﾝﾊﾟｸﾄｱｰﾑ": {
+    "en": "Impact Arm",
+    "ref": "A.BIN:5ee58"
+  },
+  "ﾚｲﾝﾎﾞｳｱｰﾑ": {
+    "en": "Rainbow Arm",
+    "ref": "A.BIN:5ee6c"
+  },
+  "ﾏｽﾀｰｱｰﾑ": {
+    "en": "Master Arm",
+    "ref": "A.BIN:5ee80"
+  },
+  "ｽﾋﾟｰﾄﾞﾌﾞｰﾂ": {
+    "en": "Speed Boots",
+    "ref": "A.BIN:5ee94"
+  },
+  "ﾜｰﾌﾟﾘﾝｸﾞ": {
+    "en": "Warp Ring",
+    "ref": "A.BIN:5eea8"
+  },
+  "ｳｲﾝｸﾞﾘﾝｸﾞ": {
+    "en": "Wing Ring",
+    "ref": "A.BIN:5eebc"
+  },
+  "ウォーロック": {
+    "en": "Warlock",
+    "ref": "A.BIN:5eeec",
+    "context": "Young male mage. Amnesiac and searching for his identity."
+  },
+  "ネクロマンサー": {
+    "en": "Necromancer",
+    "ref": "A.BIN:5ef00",
+    "context": "Male apprentice of Gaia. Defiant and drawn to battle."
+  },
+  "サモナー": {
+    "en": "Summoner",
+    "ref": "A.BIN:5ef14",
+    "context": "Female mage raised by Gaia. Compassionate and conflicted."
+  },
+  "ソルジャー": {
+    "en": "Soldier",
+    "ref": "A.BIN:5ef28"
+  },
+  "ファイター": {
+    "en": "Fighter",
+    "ref": "A.BIN:5ef3c"
+  },
+  "ナイト": {
+    "en": "Knight",
+    "ref": "A.BIN:5ef50"
+  },
+  "パラディン": {
+    "en": "Paladin",
+    "ref": "A.BIN:5ef64"
+  },
+  "ドラゴンスレイ": {
+    "en": "Dragon Slayer",
+    "ref": "A.BIN:5ef78"
+  },
+  "ソードマン": {
+    "en": "Swordsman",
+    "ref": "A.BIN:5ef8c"
+  },
+  "サムライ": {
+    "en": "Samurai",
+    "ref": "A.BIN:5efa0"
+  },
+  "シーフ": {
+    "en": "Thief",
+    "ref": "A.BIN:5efb4"
+  },
+  "ニンジャ": {
+    "en": "Ninja",
+    "ref": "A.BIN:5efc8"
+  },
+  "ドラゴンナイト": {
+    "en": "Dragon Knight",
+    "ref": "A.BIN:5efdc"
+  },
+  "バーバリアン": {
+    "en": "Barbarian",
+    "ref": "A.BIN:5eff0"
+  },
+  "バーサーカー": {
+    "en": "Berserker",
+    "ref": "A.BIN:5f004"
+  },
+  "デスナイト": {
+    "en": "Death Knight",
+    "ref": "A.BIN:5f018"
+  },
+  "デストロイヤー": {
+    "en": "Destroyer",
+    "ref": "A.BIN:5f02c"
+  },
+  "マジシャン": {
+    "en": "Magician",
+    "ref": "A.BIN:5f040"
+  },
+  "シャーマン": {
+    "en": "Shaman",
+    "ref": "A.BIN:5f054"
+  },
+  "ウィザード": {
+    "en": "Wizard",
+    "ref": "A.BIN:5f068"
+  },
+  "ハイウイザード": {
+    "en": "High Wizard",
+    "ref": "A.BIN:5f07c"
+  },
+  "リッチー": {
+    "en": "Lich",
+    "ref": "A.BIN:5f090"
+  },
+  "エニシェント": {
+    "en": "Ancient",
+    "ref": "A.BIN:5f0a4"
+  },
+  "プリースト": {
+    "en": "Priest",
+    "ref": "A.BIN:5f0b8"
+  },
+  "モンク": {
+    "en": "Monk",
+    "ref": "A.BIN:5f0cc"
+  },
+  "ロード": {
+    "en": "Lord",
+    "ref": "A.BIN:5f0e0"
+  },
+  "ソーサラー": {
+    "en": "Sorcerer",
+    "ref": "A.BIN:5f0f4"
+  },
+  "アマゾネス": {
+    "en": "Amazon",
+    "ref": "A.BIN:5f108"
+  },
+  "レディーナイト": {
+    "en": "Lady Knight",
+    "ref": "A.BIN:5f11c"
+  },
+  "ワルキューレ": {
+    "en": "Valkyrie",
+    "ref": "A.BIN:5f130"
+  },
+  "フレイア": {
+    "en": "Freya",
+    "ref": "A.BIN:5f144"
+  },
+  "ウイッチ": {
+    "en": "Witch",
+    "ref": "A.BIN:5f158"
+  },
+  "メイジ": {
+    "en": "Mage",
+    "ref": "A.BIN:5f16c"
+  },
+  "ミスティック": {
+    "en": "Mystic",
+    "ref": "A.BIN:5f180"
+  },
+  "ビショップ": {
+    "en": "Bishop",
+    "ref": "A.BIN:5f194"
+  },
+  "シスター": {
+    "en": "Sister",
+    "ref": "A.BIN:5f1a8"
+  },
+  "プリーステス": {
+    "en": "Priestess",
+    "ref": "A.BIN:5f1bc"
+  },
+  "クレリック": {
+    "en": "Cleric",
+    "ref": "A.BIN:5f1d0"
+  },
+  "グレムリン": {
+    "en": "Gremlin",
+    "ref": "A.BIN:5f1e4"
+  },
+  "デーモン": {
+    "en": "Demon",
+    "ref": "A.BIN:5f1f8"
+  },
+  "レッサーデーモン": {
+    "en": "Lesser Demon",
+    "ref": "A.BIN:5f20c"
+  },
+  "グレートデーモン": {
+    "en": "Greater Demon",
+    "ref": "A.BIN:5f220"
+  },
+  "ルシフェル": {
+    "en": "Lucifer",
+    "ref": "A.BIN:5f234"
+  },
+  "ガーゴイル": {
+    "en": "Gargoyle",
+    "ref": "A.BIN:5f248"
+  },
+  "エンジェル": {
+    "en": "Angel",
+    "ref": "A.BIN:5f25c"
+  },
+  "アークエンジェル": {
+    "en": "Archangel",
+    "ref": "A.BIN:5f270"
+  },
+  "ケルビム": {
+    "en": "Cherub",
+    "ref": "A.BIN:5f284"
+  },
+  "セラフィム": {
+    "en": "Seraph",
+    "ref": "A.BIN:5f298"
+  },
+  "ミカエル": {
+    "en": "Michael",
+    "ref": "A.BIN:5f2ac"
+  },
+  "エンジェルナイト": {
+    "en": "Angel Knight",
+    "ref": "A.BIN:5f2c0"
+  },
+  "エルフ": {
+    "en": "Elf",
+    "ref": "A.BIN:5f2d4"
+  },
+  "ハイエルフ": {
+    "en": "High Elf",
+    "ref": "A.BIN:5f2e8"
+  },
+  "マスターエルフ": {
+    "en": "Master Elf",
+    "ref": "A.BIN:5f2fc"
+  },
+  "ダークエルフ": {
+    "en": "Dark Elf",
+    "ref": "A.BIN:5f310"
+  },
+  "デスダークエルフ": {
+    "en": "Death Dark Elf",
+    "ref": "A.BIN:5f324"
+  },
+  "エルフロード": {
+    "en": "Elf Lord",
+    "ref": "A.BIN:5f338"
+  },
+  "フェアリー": {
+    "en": "Fairy",
+    "ref": "A.BIN:5f34c"
+  },
+  "ピクシー": {
+    "en": "Pixie",
+    "ref": "A.BIN:5f360"
+  },
+  "シルフ": {
+    "en": "Sylph",
+    "ref": "A.BIN:5f374"
+  },
+  "シルファー": {
+    "en": "Sylpher",
+    "ref": "A.BIN:5f388"
+  },
+  "スプライト": {
+    "en": "Sprite",
+    "ref": "A.BIN:5f39c"
+  },
+  "トロール": {
+    "en": "Troll",
+    "ref": "A.BIN:5f3b0"
+  },
+  "ジャイアント": {
+    "en": "Giant",
+    "ref": "A.BIN:5f3c4"
+  },
+  "サイクロプス": {
+    "en": "Cyclops",
+    "ref": "A.BIN:5f3d8"
+  },
+  "コロサス": {
+    "en": "Colossus",
+    "ref": "A.BIN:5f3ec"
+  },
+  "フロストギガース": {
+    "en": "Frost Gigas",
+    "ref": "A.BIN:5f400"
+  },
+  "アイスコロサス": {
+    "en": "Ice Colossus",
+    "ref": "A.BIN:5f414"
+  },
+  "ユニコーン": {
+    "en": "Unicorn",
+    "ref": "A.BIN:5f428"
+  },
+  "ペガサス": {
+    "en": "Pegasus",
+    "ref": "A.BIN:5f43c"
+  },
+  "グリフォン": {
+    "en": "Griffin",
+    "ref": "A.BIN:5f450"
+  },
+  "ヒポグリフォン": {
+    "en": "Hippogriff",
+    "ref": "A.BIN:5f464"
+  },
+  "ロック": {
+    "en": "Roc",
+    "ref": "A.BIN:5f478"
+  },
+  "ファイアーバード": {
+    "en": "Firebird",
+    "ref": "A.BIN:5f48c"
+  },
+  "フェニックス": {
+    "en": "Phoenix",
+    "ref": "A.BIN:5f4a0"
+  },
+  "サンダーバード": {
+    "en": "Thunderbird",
+    "ref": "A.BIN:5f4b4"
+  },
+  "コカトリス": {
+    "en": "Cockatrice",
+    "ref": "A.BIN:5f4c8"
+  },
+  "ヘルハウンド": {
+    "en": "Hellhound",
+    "ref": "A.BIN:5f4dc"
+  },
+  "バージェスト": {
+    "en": "Barghest",
+    "ref": "A.BIN:5f4f0"
+  },
+  "ケルベロス": {
+    "en": "Cerberus",
+    "ref": "A.BIN:5f504"
+  },
+  "ワーウルフ": {
+    "en": "Werewolf",
+    "ref": "A.BIN:5f518"
+  },
+  "ゴースト": {
+    "en": "Ghost",
+    "ref": "A.BIN:5f52c"
+  },
+  "シャドウ": {
+    "en": "Shadow",
+    "ref": "A.BIN:5f540"
+  },
+  "レイス": {
+    "en": "Wraith",
+    "ref": "A.BIN:5f554"
+  },
+  "ファントム": {
+    "en": "Phantom",
+    "ref": "A.BIN:5f568"
+  },
+  "スペクター": {
+    "en": "Specter",
+    "ref": "A.BIN:5f57c"
+  },
+  "ダークレイス": {
+    "en": "Dark Wraith",
+    "ref": "A.BIN:5f590"
+  },
+  "バンシー": {
+    "en": "Banshee",
+    "ref": "A.BIN:5f5a4"
+  },
+  "ヴァンパイア": {
+    "en": "Vampire",
+    "ref": "A.BIN:5f5b8"
+  },
+  "サキュバス": {
+    "en": "Succubus",
+    "ref": "A.BIN:5f5cc"
+  },
+  "ジン": {
+    "en": "Djinn",
+    "ref": "A.BIN:5f5e0"
+  },
+  "イフリート": {
+    "en": "Ifrit",
+    "ref": "A.BIN:5f5f4"
+  },
+  "スケルトン": {
+    "en": "Skeleton",
+    "ref": "A.BIN:5f608"
+  },
+  "ゾンビ": {
+    "en": "Zombie",
+    "ref": "A.BIN:5f61c"
+  },
+  "マミー": {
+    "en": "Mummy",
+    "ref": "A.BIN:5f630"
+  },
+  "ドラゴネア": {
+    "en": "Dragoneer",
+    "ref": "A.BIN:5f644"
+  },
+  "サラマンダー": {
+    "en": "Salamander",
+    "ref": "A.BIN:5f658"
+  },
+  "ファイアドラゴン": {
+    "en": "Fire Dragon",
+    "ref": "A.BIN:5f66c"
+  },
+  "デスドラゴン": {
+    "en": "Death Dragon",
+    "ref": "A.BIN:5f680"
+  },
+  "ティアマット": {
+    "en": "Tiamat",
+    "ref": "A.BIN:5f694"
+  },
+  "ワイアーム": {
+    "en": "Wyrm",
+    "ref": "A.BIN:5f6a8"
+  },
+  "ワイバーン": {
+    "en": "Wyvern",
+    "ref": "A.BIN:5f6bc"
+  },
+  "リンドブルム": {
+    "en": "Lindworm",
+    "ref": "A.BIN:5f6d0"
+  },
+  "バハムート": {
+    "en": "Bahamut",
+    "ref": "A.BIN:5f6e4"
+  },
+  "ナーガ": {
+    "en": "Naga",
+    "ref": "A.BIN:5f6f8"
+  },
+  "キリン": {
+    "en": "Kirin",
+    "ref": "A.BIN:5f70c"
+  },
+  "ティェンロン": {
+    "en": "Tianlong",
+    "ref": "A.BIN:5f720"
+  },
+  "リザードマン": {
+    "en": "Lizardman",
+    "ref": "A.BIN:5f734"
+  },
+  "キングドラゴン": {
+    "en": "King Dragon",
+    "ref": "A.BIN:5f748"
+  },
+  "サーペント": {
+    "en": "Serpent",
+    "ref": "A.BIN:5f75c"
+  },
+  "シードラゴン": {
+    "en": "Sea Dragon",
+    "ref": "A.BIN:5f770"
+  },
+  "ヒドラ": {
+    "en": "Hydra",
+    "ref": "A.BIN:5f784"
+  },
+  "リバイアサン": {
+    "en": "Leviathan",
+    "ref": "A.BIN:5f798"
+  },
+  "ヤマタノオロチ": {
+    "en": "Yamata no Orochi",
+    "ref": "A.BIN:5f7ac"
+  },
+  "オクトパス": {
+    "en": "Octopus",
+    "ref": "A.BIN:5f7c0"
+  },
+  "テンタクルス": {
+    "en": "Tentacles",
+    "ref": "A.BIN:5f7d4"
+  },
+  "ルスカ": {
+    "en": "Lusca",
+    "ref": "A.BIN:5f7e8"
+  },
+  "クラーケン": {
+    "en": "Kraken",
+    "ref": "A.BIN:5f7fc"
+  },
+  "マーメイド": {
+    "en": "Mermaid",
+    "ref": "A.BIN:5f810"
+  },
+  "ネレイド": {
+    "en": "Nereid",
+    "ref": "A.BIN:5f824"
+  },
+  "セイレーン": {
+    "en": "Siren",
+    "ref": "A.BIN:5f838"
+  },
+  "ハーピー": {
+    "en": "Harpy",
+    "ref": "A.BIN:5f84c"
+  },
+  "ペリュトン": {
+    "en": "Peryton",
+    "ref": "A.BIN:5f860"
+  },
+  "キメラ": {
+    "en": "Chimera",
+    "ref": "A.BIN:5f874"
+  },
+  "マンティコア": {
+    "en": "Manticore",
+    "ref": "A.BIN:5f888"
+  },
+  "スフィンクス": {
+    "en": "Sphinx",
+    "ref": "A.BIN:5f89c"
+  },
+  "ミノタウロス": {
+    "en": "Minotaur",
+    "ref": "A.BIN:5f8b0"
+  },
+  "コボルト": {
+    "en": "Kobold",
+    "ref": "A.BIN:5f8c4"
+  },
+  "ゴブリン": {
+    "en": "Goblin",
+    "ref": "A.BIN:5f8d8"
+  },
+  "オーク": {
+    "en": "Orc",
+    "ref": "A.BIN:5f8ec"
+  },
+  "ヤシャ": {
+    "en": "Yasha",
+    "ref": "A.BIN:5f900"
+  },
+  "ゴーレム": {
+    "en": "Golem",
+    "ref": "A.BIN:5f914"
+  },
+  "アシュラ": {
+    "en": "Asura",
+    "ref": "A.BIN:5f928"
+  },
+  "バスタークラブ": {
+    "en": "Buster Crab",
+    "ref": "A.BIN:5f93c"
+  },
+  "メガロドン": {
+    "en": "Megalodon",
+    "ref": "A.BIN:5f950"
+  },
+  "スライム": {
+    "en": "Slime",
+    "ref": "A.BIN:5f964"
+  },
+  "マンタ": {
+    "en": "Manta",
+    "ref": "A.BIN:5f978"
+  },
+  "ジャスティス": {
+    "en": "Justice",
+    "ref": "A.BIN:5f98c",
+    "context": "Male knight. Devoted to the late princess."
+  },
+  "シャドウマスター": {
+    "en": "Shadow Master",
+    "ref": "A.BIN:5f9a0",
+    "context": "Cursed mask controlling a male host. Arrogant and destructive."
+  },
+  "フォーチュナー": {
+    "en": "Fortuner",
+    "ref": "A.BIN:5f9b4",
+    "context": "Female sage known as Snoi. See her name entry."
+  },
+  "ガイア": {
+    "en": "Gaia",
+    "ref": "A.BIN:5f9c8",
+    "context": "Male ruler and teacher. Father of the Warlock. Authoritative, fearful of rivals."
+  },
+  "モンスター": {
+    "en": "Monster",
+    "ref": "A.BIN:5f9dc"
+  },
+  "マスターズアイ": {
+    "en": "Master's Eye",
+    "ref": "A.BIN:5cf54"
+  },
+  "けんじゃのつえ": {
+    "en": "Sage's Staff",
+    "ref": "A.BIN:5cf68"
+  },
+  "けんじゃのゆびわ": {
+    "en": "Sage's Ring",
+    "ref": "A.BIN:5cf7c"
+  },
+  "けんじゃのうでわ": {
+    "en": "Sage's Bracelet",
+    "ref": "A.BIN:5cf90"
+  },
+  "けんじゃのしるし": {
+    "en": "Sage's Seal",
+    "ref": "A.BIN:5cfa4"
+  },
+  "メルト": {
+    "en": "Melt",
+    "ref": "A.BIN:5cfb8"
+  },
+  "メルトダウン": {
+    "en": "Meltdown",
+    "ref": "A.BIN:5cfcc"
+  },
+  "ビッグクエイク": {
+    "en": "Big Quake",
+    "ref": "A.BIN:5cfe0"
+  },
+  "マインドストーム": {
+    "en": "Mind Storm",
+    "ref": "A.BIN:5cff4"
+  },
+  "フォグ": {
+    "en": "Fog",
+    "ref": "A.BIN:5d008"
+  },
+  "ブラッククラウド": {
+    "en": "Black Cloud",
+    "ref": "A.BIN:5d01c"
+  },
+  "ドリーマーズアイ": {
+    "en": "Dreamer's Eye",
+    "ref": "A.BIN:5d030"
+  },
+  "ギガデス": {
+    "en": "Giga Death",
+    "ref": "A.BIN:5d044"
+  },
+  "Ｌ．ヒールオール": {
+    "en": "L. Heal All",
+    "ref": "A.BIN:5d058"
+  },
+  "Ｅ．ヒール": {
+    "en": "E. Heal",
+    "ref": "A.BIN:5d06c"
+  },
+  "Ｅ．チャージ": {
+    "en": "E. Charge",
+    "ref": "A.BIN:5d080"
+  },
+  "ワープストーン": {
+    "en": "Warp Stone",
+    "ref": "A.BIN:5d094"
+  },
+  "シャドウハンド": {
+    "en": "Shadow Hand",
+    "ref": "A.BIN:5d0a8"
+  },
+  "マスターズハンド": {
+    "en": "Master's Hand",
+    "ref": "A.BIN:5d0bc"
+  },
+  "ミラクルストーン": {
+    "en": "Miracle Stone",
+    "ref": "A.BIN:5d0d0"
+  },
+  "ガイアストーン": {
+    "en": "Gaia Stone",
+    "ref": "A.BIN:5d0e4"
+  },
+  "ブロンズアンク": {
+    "en": "Bronze Ankh",
+    "ref": "A.BIN:5d0f8"
+  },
+  "シルバーアンク": {
+    "en": "Silver Ankh",
+    "ref": "A.BIN:5d10c"
+  },
+  "ゴールドアンク": {
+    "en": "Gold Ankh",
+    "ref": "A.BIN:5d120"
+  },
+  "プラチナアンク": {
+    "en": "Platinum Ankh",
+    "ref": "A.BIN:5d134"
+  },
+  "ちえのみ": {
+    "en": "Wisdom Seed",
+    "ref": "A.BIN:5d148"
+  },
+  "ちえのかじつ": {
+    "en": "Wisdom Fruit",
+    "ref": "A.BIN:5d15c"
+  },
+  "いのちのくさ": {
+    "en": "Life Herb",
+    "ref": "A.BIN:5d170"
+  },
+  "いのちのみ": {
+    "en": "Life Seed",
+    "ref": "A.BIN:5d184"
+  },
+  "いのちのみず": {
+    "en": "Life Water",
+    "ref": "A.BIN:5d198"
+  },
+  "いのちのかじつ": {
+    "en": "Life Fruit",
+    "ref": "A.BIN:5d1ac"
+  },
+  "マジックリング": {
+    "en": "Magic Ring",
+    "ref": "A.BIN:5d1c0"
+  },
+  "スターリング": {
+    "en": "Star Ring",
+    "ref": "A.BIN:5d1d4"
+  },
+  "シャインリング": {
+    "en": "Shining Ring",
+    "ref": "A.BIN:5d1e8"
+  },
+  "かぜのみ": {
+    "en": "Wind Seed",
+    "ref": "A.BIN:5d1fc"
+  },
+  "シルバーソード": {
+    "en": "Silver Sword",
+    "ref": "A.BIN:5d210"
+  },
+  "ゴールドソード": {
+    "en": "Gold Sword",
+    "ref": "A.BIN:5d224"
+  },
+  "プラチナソード": {
+    "en": "Platinum Sword",
+    "ref": "A.BIN:5d238"
+  },
+  "マスターソード": {
+    "en": "Master Sword",
+    "ref": "A.BIN:5d24c"
+  },
+  "ソードオブガイア": {
+    "en": "Sword of Gaia",
+    "ref": "A.BIN:5d260"
+  },
+  "スターボウ": {
+    "en": "Star Bow",
+    "ref": "A.BIN:5d274"
+  },
+  "ジュエルボウ": {
+    "en": "Jewel Bow",
+    "ref": "A.BIN:5d288"
+  },
+  "マスターボウ": {
+    "en": "Master Bow",
+    "ref": "A.BIN:5d29c"
+  },
+  "スターワンド": {
+    "en": "Star Wand",
+    "ref": "A.BIN:5d2b0"
+  },
+  "マジックワンド": {
+    "en": "Magic Wand",
+    "ref": "A.BIN:5d2c4"
+  },
+  "マスターワンド": {
+    "en": "Master Wand",
+    "ref": "A.BIN:5d2d8"
+  },
+  "シールド": {
+    "en": "Shield",
+    "ref": "A.BIN:5d2ec"
+  },
+  "ハイシールド": {
+    "en": "High Shield",
+    "ref": "A.BIN:5d300"
+  },
+  "マスターシールド": {
+    "en": "Master Shield",
+    "ref": "A.BIN:5d314"
+  },
+  "ストロングアーム": {
+    "en": "Strong Arm",
+    "ref": "A.BIN:5d328"
+  },
+  "インパクトアーム": {
+    "en": "Impact Arm",
+    "ref": "A.BIN:5d33c"
+  },
+  "レインボウアーム": {
+    "en": "Rainbow Arm",
+    "ref": "A.BIN:5d350"
+  },
+  "マスターアーム": {
+    "en": "Master Arm",
+    "ref": "A.BIN:5d364"
+  },
+  "スピードブーツ": {
+    "en": "Speed Boots",
+    "ref": "A.BIN:5d378"
+  },
+  "ワープリング": {
+    "en": "Warp Ring",
+    "ref": "A.BIN:5d38c"
+  },
+  "ウイングリング": {
+    "en": "Wing Ring",
+    "ref": "A.BIN:5d3a0"
+  },
+  "アイテム": {
+    "en": "Items",
+    "ref": "A.BIN:5d3b4"
+  },
+  "スノイ": {
+    "en": "Snoi",
+    "context": "Fortuner, female sage and seer. Wry and resigned. Romanization provisional.",
+    "ref": "OPEN.MES:0077f"
+  },
+  "運命の女神": {
+    "en": "Goddess of Fate",
+    "context": "Title of Fortuner",
+    "ref": "OPEN.MES:00808"
+  },
+  "転生の門": {
+    "en": "Gate of Rebirth",
+    "context": "Used by the Summoner to observe the world",
+    "ref": "OPEN.MES:0068a"
+  },
+  "７ｔｈＰｏｏｒ": {
+    "en": "7th Poor",
+    "context": "Shop outside a nameless village. English name in source.",
+    "ref": "OPEN.MES:0077f"
+  },
+  "召還": {
+    "en": "Summon",
+    "context": "Call a monster at a tower",
+    "ref": "A.BIN:5ca78"
+  },
+  "配置": {
+    "en": "Deploy",
+    "context": "Place a unit from the squad",
+    "ref": "A.BIN:5cbe0"
+  },
+  "大魔法": {
+    "en": "High Magic",
+    "context": "Master spells",
+    "ref": "A.BIN:5fe4c"
+  },
+  "融合": {
+    "en": "Fusion",
+    "context": "Combine units",
+    "ref": "A.BIN:5c914"
+  },
+  "進化": {
+    "en": "Evolution",
+    "context": "Advance a monster",
+    "ref": "A.BIN:5ca20"
+  },
+  "部隊": {
+    "en": "Squad",
+    "context": "Roster of units",
+    "ref": "A.BIN:5fea4"
+  },
+  "支配力": {
+    "en": "Control",
+    "context": "Summoning resource",
+    "ref": "A.BIN:5ca54"
+  }
+}

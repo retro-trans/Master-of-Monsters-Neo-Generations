@@ -1,0 +1,4886 @@
+{
+  "A.BIN:5d3f0": {
+    "en": "Delta Force",
+    "sha": "9e7e3df7e28f9773935873ae996b447887e268295e5e00dd7097fb8db4ea3369",
+    "short": "DForce"
+  },
+  "A.BIN:5d404": {
+    "en": "Evil Shaker",
+    "sha": "0445c32864fe0fb2c0d995242eacaead44e9068ca29df938878cefc4b5cd98e8",
+    "short": "EShaker"
+  },
+  "A.BIN:5d418": {
+    "en": "Ripple's Mace",
+    "sha": "e97714aaea2a325fed867e9747bfa0f46d3d810fb43589bd047df9563c9db65d",
+    "short": "RPLMACE"
+  },
+  "A.BIN:5d42c": {
+    "en": "Sword",
+    "sha": "80ed1afa86344441363a1e6f3d3f667832cbcb2b3867024a5aab648a67c84850"
+  },
+  "A.BIN:5d440": {
+    "en": "Blade Sword",
+    "sha": "ed724919a81b7fe588d8b4438e873c40946baaf56f473e866f13cc04308bca1e",
+    "short": "Blade"
+  },
+  "A.BIN:5d454": {
+    "en": "Sonic Lance",
+    "sha": "fd1e322d7882a857b0c3d5642a89a8ebbb7201accb1a060071ef42d7c7e95743",
+    "short": "SLance"
+  },
+  "A.BIN:5d468": {
+    "en": "Highlander",
+    "sha": "f0499d849fa0d299c1770242224adf31027cc5b48c7a03417f5e3e2c2f0eebea",
+    "short": "Highland"
+  },
+  "A.BIN:5d47c": {
+    "en": "Dragon Slayer",
+    "sha": "3a4ed78aeab4d43e8f87920e2099010f356225cbadfa68c1f5ad259d195c3aab",
+    "short": "DSlayer"
+  },
+  "A.BIN:5d490": {
+    "en": "Katana",
+    "sha": "ae28342c3ec072e4c54f596e87a73bbb56e8e8f0f29c9d172c1f4f9506a743b0"
+  },
+  "A.BIN:5d4a4": {
+    "en": "Masamune",
+    "sha": "bde2a57621ea5bb771b70170efb7b94cc4250ffa965374510de523ff804c105e"
+  },
+  "A.BIN:5d4b8": {
+    "en": "Short Dagger",
+    "sha": "b6e998bcaf10ffb9098c9999d38f8646541d82806f309ed19dc956bc4d8e3fae",
+    "short": "Dagger"
+  },
+  "A.BIN:5d4cc": {
+    "en": "Moonlight",
+    "sha": "887e29adbb576b1e35920e008d62f15f5f21e2abf03ca1b149b247bb0086ba75",
+    "short": "Moonbeam"
+  },
+  "A.BIN:5d4e0": {
+    "en": "Dragon Lance",
+    "sha": "de421815c63c81f93da4ef54e64ad7b9b8d8fdd426d602b35869e9df7630e7c8",
+    "short": "DLance"
+  },
+  "A.BIN:5d4f4": {
+    "en": "Long Sword",
+    "sha": "eca543e29c9aa0370ce4a1eb83e63cb51cf9171f4fd9aa85e783efb8c3961482",
+    "short": "Longswd"
+  },
+  "A.BIN:5d508": {
+    "en": "Axe",
+    "sha": "6b8ab4f9ef0a90d34f376281b227e0d8b826af558575a55e0ff322b47007468f"
+  },
+  "A.BIN:5d51c": {
+    "en": "Battle Axe",
+    "sha": "3ac1645ee874c9e0f17efc594de9d45a75e4fc079b36c54f861a079aa2432b15",
+    "short": "WarAxe"
+  },
+  "A.BIN:5d530": {
+    "en": "Bardiche",
+    "sha": "ba91c6ca66e41cf57efbc5419f42f0eb13bb95a90d119fa97fd91fb82b21af7e"
+  },
+  "A.BIN:5d544": {
+    "en": "Energy Ball",
+    "sha": "566af514e9dbc475e24d3c2a9a6a6c0946deaa72b7a1b9b1780000e31477b7b4",
+    "short": "EBall"
+  },
+  "A.BIN:5d558": {
+    "en": "Magic Ball",
+    "sha": "05b89d67ebf04c6ae053411eae5c88a97a800ef93f147b22ba708e15ea1b131c",
+    "short": "MBall"
+  },
+  "A.BIN:5d56c": {
+    "en": "Crystal Ball",
+    "sha": "1d855aa933fa4c4c2537fa8e894c501867631a1d2d6c7a80b08925a925d751f6",
+    "short": "CBall"
+  },
+  "A.BIN:5d580": {
+    "en": "Kaiser Ball",
+    "sha": "ae6251cfb6ad534919dca09b9d52631d072aaa0fff04674792d35d606bd69d66",
+    "short": "KBall"
+  },
+  "A.BIN:5d594": {
+    "en": "Demon Ring",
+    "sha": "2931daabbecbc56e63a1c10220b8c2f3cd6349ec38bf97ada76f56fa480dbcfa",
+    "short": "DmnRing"
+  },
+  "A.BIN:5d5a8": {
+    "en": "Flail",
+    "sha": "fe95a9c30aad9f808563f936cd924d1f3c05be951a9e506d5685949f5cc675d0"
+  },
+  "A.BIN:5d5bc": {
+    "en": "Morning Star",
+    "sha": "72d755dc75c7461dafde173608879e60111dc6e487f27b49ed93fb0e854936f3",
+    "short": "MStar"
+  },
+  "A.BIN:5d5d0": {
+    "en": "Maximum End",
+    "sha": "8edfefcc924318c6ab09ccfa43cde4527a68bc175e5c61497b044141d286c9c7",
+    "short": "MaxEnd"
+  },
+  "A.BIN:5d5e4": {
+    "en": "Excalibur",
+    "sha": "b062771148e83aedc18bc1b57360ac2c78d4ca30a1aa56abce59845ff9c8469c",
+    "short": "Excalibr"
+  },
+  "A.BIN:5d5f8": {
+    "en": "Thunder Rod",
+    "sha": "76eb0686507f2c196549f82cf25d2289e880886051f633d670d0823f7b9ad107",
+    "short": "BoltRod"
+  },
+  "A.BIN:5d60c": {
+    "en": "Arrow",
+    "sha": "5a38498e3378cb9a7fa1b4cc695acb047ff49993e04a6d051de75914b75e574a"
+  },
+  "A.BIN:5d620": {
+    "en": "Spear",
+    "sha": "4a60ec82e243c3479e330ffc40c146e3b1271bcc1e99a3de382cd4b8fa1604da"
+  },
+  "A.BIN:5d634": {
+    "en": "Brave Sword",
+    "sha": "17076e105cb0facf3a875fc1593250fb2afd577f02e52e032b0a00b6b8b495cd",
+    "short": "BraveSw"
+  },
+  "A.BIN:5d648": {
+    "en": "Valkyrie Spear",
+    "sha": "60d9a5ffd1766820b0ab31ea2b951f8e648beff89014f9dd8666f38b55c644e1",
+    "short": "VSpear"
+  },
+  "A.BIN:5d65c": {
+    "en": "Rod",
+    "sha": "81977e3f27e11b48b70ff77055861418e41b53cb17a137c0aadf8c76a22de8f8"
+  },
+  "A.BIN:5d670": {
+    "en": "Magic Rod",
+    "sha": "2f0774fe75762b98f4846479ea3a3177a0c78cd97e7d79e80287118a2ed5f914",
+    "short": "MagicRod"
+  },
+  "A.BIN:5d684": {
+    "en": "Wizard Rod",
+    "sha": "6e281395c02674fd99a44334ea57f94fdc3d10492691c895075bbe27686c1f95",
+    "short": "WizRod"
+  },
+  "A.BIN:5d698": {
+    "en": "Queen's Rod",
+    "sha": "0ad4010f6377c359d58115aaf502fe97551cc78a376ef7899310cf98aa0b72cc",
+    "short": "QnRod"
+  },
+  "A.BIN:5d6ac": {
+    "en": "Wand",
+    "sha": "25fa1f762ad70fcd4d3e0e913775e51c58dbf4c62572a7d69c5346f7a81be13e"
+  },
+  "A.BIN:5d6c0": {
+    "en": "Silver Wand",
+    "sha": "4cd0a9a88b04172b1febde14d0a31a4e2e575955735473ff10cedb155ea545ef",
+    "short": "SlvWand"
+  },
+  "A.BIN:5d6d4": {
+    "en": "Holy Wand",
+    "sha": "4b65bea49012395a5fce6b2f1a3a300b7bcacf008b2da2a3a14a89170df4936b",
+    "short": "HolyWand"
+  },
+  "A.BIN:5d6e8": {
+    "en": "Scythe",
+    "sha": "2e85bf6718ccf4b9e43311eb5c9ed7c2b14c3f710fe7d99e85ac0d22498df93f"
+  },
+  "A.BIN:5d6fc": {
+    "en": "Demon Slash",
+    "sha": "bcb15d4d1c2a9865be5edb4460a6f68bb4a49e33b5083c1f90d215c74d44e879",
+    "short": "DmnCut"
+  },
+  "A.BIN:5d710": {
+    "en": "Devil Slash",
+    "sha": "b589e2f4120485801bb7071f5807f2c5c2d7b08b4b7901710e084b3f23246619",
+    "short": "DvlCut"
+  },
+  "A.BIN:5d724": {
+    "en": "Hell Slash",
+    "sha": "76099a723b31f87d6314e832c52fb7c028db99425cef2db5bc0454c49bcd094a",
+    "short": "HellCut"
+  },
+  "A.BIN:5d738": {
+    "en": "Satan Slash",
+    "sha": "44dde966598b08205437c05985df0692173cc08c1c7c4e9001fd105e03f5c5f9",
+    "short": "DarkCut"
+  },
+  "A.BIN:5d74c": {
+    "en": "Black Nail",
+    "sha": "7ede6d3017b06e2444e7f0e7f02dda60e2e08d9f74b96c13aa24804cf0e2547c",
+    "short": "BlkNail"
+  },
+  "A.BIN:5d760": {
+    "en": "Charm",
+    "sha": "532c66baeea2bc76644f53af925ece8743d1ad8697c028ae4bc89409ada27497"
+  },
+  "A.BIN:5d774": {
+    "en": "Charmy",
+    "sha": "1d24dee950ea0e58c921dcc6e5299bdcca81af5effd18374387375a54cc6f1c9"
+  },
+  "A.BIN:5d788": {
+    "en": "Wing Spear",
+    "sha": "5fa684c636294a06745847a68126dfc4f01b6fbe9ccf98a8e1207046c3368da7",
+    "short": "WingSpr"
+  },
+  "A.BIN:5d79c": {
+    "en": "Corsesca",
+    "sha": "376e66ed5e4217f571374b293035587aefab0bbaba880c96e3acb597cc3ec165"
+  },
+  "A.BIN:5d7b0": {
+    "en": "Schweizer",
+    "sha": "22aac8af1fcda179e88b91733640566759e3a1f87cf0454377f3b79a90909cca",
+    "short": "Schweiz"
+  },
+  "A.BIN:5d7c4": {
+    "en": "God Blade",
+    "sha": "795481628d01cf35b96df82e0514a5897cf0275387ba8c7714e79685844e6be5",
+    "short": "GodBlade"
+  },
+  "A.BIN:5d7d8": {
+    "en": "Elf Bow",
+    "sha": "d61de436f433e6fff206fbab0028784ba6ff83022c43980cdd07057560a6b426",
+    "short": "ElfBow"
+  },
+  "A.BIN:5d7ec": {
+    "en": "Platinum Bow",
+    "sha": "4df850166188de33996e8bd124389b70c1a395fb52346b8e398f6e9bd3d5937a",
+    "short": "PlatBow"
+  },
+  "A.BIN:5d800": {
+    "en": "Crystal Bow",
+    "sha": "7ce4cbe9be88c77a045f5342e5355dbaa9062d0225a0b0337c1116f4738f11d3",
+    "short": "CrysBow"
+  },
+  "A.BIN:5d814": {
+    "en": "Black Bow",
+    "sha": "41c144900a570889aa44250d08a78b16adcd46e22cfd7b5227192384fa166663",
+    "short": "BlackBow"
+  },
+  "A.BIN:5d828": {
+    "en": "Darkness Bow",
+    "sha": "75fd1efd161b89ce9d89d0bad2baf176495fe698a7ab1e681105829f9c0777a3",
+    "short": "DarkBow"
+  },
+  "A.BIN:5d83c": {
+    "en": "Gladius",
+    "sha": "7854514f17b09acddbeaf1000ca2bb71ec16759f3722905880fd46d5a3f7fffa"
+  },
+  "A.BIN:5d850": {
+    "en": "Star Stick",
+    "sha": "0ca2bfdfd00abf3ca78bc821e8ee466db36e72aa857646453e848ab3e2499b35",
+    "short": "StarRod"
+  },
+  "A.BIN:5d864": {
+    "en": "Fairy Rod",
+    "sha": "445e2a6827a79450ae72aa961dd845f60e1bac3c4266811bed1d9fcba349f219",
+    "short": "FairyRod"
+  },
+  "A.BIN:5d878": {
+    "en": "Fairy Club",
+    "sha": "fde586e723d394861990d50e0a09565b83c181560dc8efbcd8ec3da23920223e",
+    "short": "FaeClub"
+  },
+  "A.BIN:5d88c": {
+    "en": "Fairy Sword",
+    "sha": "b3cad6590470f82ffbca4bb610ef9cf40bdecf40e070ea5b07d81a2c2f8b15ad",
+    "short": "FaeSwd"
+  },
+  "A.BIN:5d8a0": {
+    "en": "Fairy Lance",
+    "sha": "230e5bb7fa49d10661672549d33ee54a57729419f15a94417b8f8138db9bf044",
+    "short": "FaeLnce"
+  },
+  "A.BIN:5d8b4": {
+    "en": "Club",
+    "sha": "8bf150b0af29c57f58de0a254472bfe8ad87c6c7416dbf208732e8d94919144b"
+  },
+  "A.BIN:5d8c8": {
+    "en": "Stone Club",
+    "sha": "362869947af50df3eea6647216c2127f13831ceadf814a312af4cdec0cd7465d",
+    "short": "RockClub"
+  },
+  "A.BIN:5d8dc": {
+    "en": "Axe Club",
+    "sha": "80862463dc58d33e2cfb3211bf4cdd1f6a33fffbef7d12313c91c647f5a597c5",
+    "short": "AxeClub"
+  },
+  "A.BIN:5d8f0": {
+    "en": "Crushing Blow",
+    "sha": "ac67685f75d9397598d17691bc423a67fca23773c0d03361a15bd55136e12e01",
+    "short": "Crush"
+  },
+  "A.BIN:5d904": {
+    "en": "Iron Club",
+    "sha": "8fbddb8a347890fa39309d8dc4b80659a969df07d023b180c030f0189a8f88c3",
+    "short": "IronClub"
+  },
+  "A.BIN:5d918": {
+    "en": "Atomic Blow",
+    "sha": "947dc96933af883e45a75a03db683ef398e74bdf42a3ef46e6e7bdf27c39083a",
+    "short": "AtomHit"
+  },
+  "A.BIN:5d92c": {
+    "en": "Horn",
+    "sha": "10f5ef191b05b581c1b743df1d8c92b6802b539d184eb5779e87ad5994cf3963"
+  },
+  "A.BIN:5d940": {
+    "en": "White Horn",
+    "sha": "78b1bb6fcf9c31647a3314cec7311167cf34be5b27be723cefbf43bfaf866925",
+    "short": "WhtHorn"
+  },
+  "A.BIN:5d954": {
+    "en": "Wild Claw",
+    "sha": "1c3c5f711bdf6201db3429f71a29e95fe981d8beebf63cf478fa809ddcfb6375",
+    "short": "WildClaw"
+  },
+  "A.BIN:5d968": {
+    "en": "Death Claw",
+    "sha": "6aad818f64781464c1e05969ff52ecc63f207b5e416909537db04972deba3311",
+    "short": "DthClaw"
+  },
+  "A.BIN:5d97c": {
+    "en": "Claw",
+    "sha": "943c6d1e99eed7e9529d59e23e641b33bb2689800d236e29443632fec33c499b"
+  },
+  "A.BIN:5d990": {
+    "en": "Fire Claw",
+    "sha": "0bc8b8556306e0c83483db4873c1daddbac0e406f4caf7d1820d5347353328f4",
+    "short": "FireClaw"
+  },
+  "A.BIN:5d9a4": {
+    "en": "Flame Wing",
+    "sha": "200ded914401c695311c15a0394a6ac48730bf1c86b41d8d8c24d8642d6a3060",
+    "short": "FireWing"
+  },
+  "A.BIN:5d9b8": {
+    "en": "Thunder Claw",
+    "sha": "72c672fbe71a7a26f5cf0b4fa94cf117e387af7d1a475ed05ae391b7c7797901",
+    "short": "TClaw"
+  },
+  "A.BIN:5d9cc": {
+    "en": "Hell Pick",
+    "sha": "9c3b2ecd4a2ff398e4de501b66cc8df0ab843096913a5be3a4dee8147239fae4",
+    "short": "HellPick"
+  },
+  "A.BIN:5d9e0": {
+    "en": "Hell Fang",
+    "sha": "6e345e03a78c49f5eb750a2ebeec5ca4bca1e7291b59beddeec0b204a3cd2be3",
+    "short": "HellFang"
+  },
+  "A.BIN:5d9f4": {
+    "en": "Double Fang",
+    "sha": "be05364f59f2bf63b81620c483844639584d6a3709c72bdc2eb80cfbef1c0971",
+    "short": "TwinFang"
+  },
+  "A.BIN:5da08": {
+    "en": "Blood Fang",
+    "sha": "f503c33749aaf8b8bde2bdea6ea6d73fa62c535672e84f6d2eb2b39ba1f98269",
+    "short": "RedFang"
+  },
+  "A.BIN:5da1c": {
+    "en": "Beast Cannon",
+    "sha": "e85f855800a5ca7d920aa45fbb01cd74f384d223a18febd1ee9ae18d0abfe0eb",
+    "short": "BeastGun"
+  },
+  "A.BIN:5da30": {
+    "en": "Ghost Hand",
+    "sha": "46e8c6db4c959a7cfc75d22bd6447d8b6ee410be198ff0821c7fb38a5a70ba67",
+    "short": "GhostHnd"
+  },
+  "A.BIN:5da44": {
+    "en": "Shadow Hand",
+    "sha": "dbed4592dfb4707c5599af30680032c53b5a1e1d5f2d6e371c05b1d05670ea77",
+    "short": "ShadeHnd"
+  },
+  "A.BIN:5da58": {
+    "en": "Black Hand",
+    "sha": "5dc8b3312ac479608c4ec8277e65f93c884046cc4592eeb26dafd07d84faaa9e",
+    "short": "BlackHnd"
+  },
+  "A.BIN:5da6c": {
+    "en": "Phantom Hand",
+    "sha": "897556ec05437d4a3f1958c8a2bdcbd8a88f44208ae035be2753fdcbd445a2aa",
+    "short": "PhantHnd"
+  },
+  "A.BIN:5da80": {
+    "en": "Spectral Hand",
+    "sha": "c7626c2805b916337b35e1a346f212d795607c3f027c4d2f973c192987bb0401",
+    "short": "SpecHnd"
+  },
+  "A.BIN:5da94": {
+    "en": "Dark Hand",
+    "sha": "4574a0a8300b55fb225c18d3cdeffb3aad6477edd641e89ee39d9522f8251181",
+    "short": "DarkHand"
+  },
+  "A.BIN:5daa8": {
+    "en": "Exclimb",
+    "sha": "30ad3208285bdb1479762c22910cc688604810c3397ce77214494fc314bb70ac"
+  },
+  "A.BIN:5dabc": {
+    "en": "Kill Scarlet",
+    "sha": "cadc72d8a4c0e9ba7f68f2c8cd96a9a862986e7eee65bca2fd14182593b557ce",
+    "short": "Scarlet"
+  },
+  "A.BIN:5dad0": {
+    "en": "Exclimber",
+    "sha": "3f91ea075167808ab66e7f7f5793dee345789b54223eb372b0879841bba145e8",
+    "short": "Exclimbr"
+  },
+  "A.BIN:5dae4": {
+    "en": "Wind Fist",
+    "sha": "5bc52a4d42f4a27d68c5f1a4fcb7e35bb33e549e14c568e801eec57695d91e02",
+    "short": "WindFist"
+  },
+  "A.BIN:5daf8": {
+    "en": "Flame Sword",
+    "sha": "3ad378fcc141fe2a9a828389308d2501c4e7e9e9ea01dde2b815752652fd14f2",
+    "short": "FireSwd"
+  },
+  "A.BIN:5db0c": {
+    "en": "Bone Sword",
+    "sha": "b7e85ec9912b8998a405e47213cfb771db75116f1aa95a53db3ce1f160bd02e9",
+    "short": "BoneSwd"
+  },
+  "A.BIN:5db20": {
+    "en": "Mad Cutter",
+    "sha": "b68cc6b3518c3b021fe491bc85093ca244c763836f89ac2509b2120384acf47e",
+    "short": "MadCut"
+  },
+  "A.BIN:5db34": {
+    "en": "Mad Chainsaw",
+    "sha": "eebd7ee677fae8d4c7a4f99c187ba3ec549f5e6b9559ddfd270102d379f5238c",
+    "short": "MadSaw"
+  },
+  "A.BIN:5db48": {
+    "en": "Dragon Fang",
+    "sha": "647098dd89baa493de96fa2e0f8a75201b32f6ad88415919a6ed2748a6ae4ac6",
+    "short": "DrgFang"
+  },
+  "A.BIN:5db5c": {
+    "en": "Dragon Spear",
+    "sha": "8bd875defed55be9cc88e1fff806f8806d707230671069761c31b9d2180fa296",
+    "short": "DrgSpr"
+  },
+  "A.BIN:5db70": {
+    "en": "Dragon Claw",
+    "sha": "77b2afd557eec60645f10ca6749c303e4dd89d838d4be80fb3ef429da7ab67c0",
+    "short": "DrgClaw"
+  },
+  "A.BIN:5db84": {
+    "en": "Dragon Pulse",
+    "sha": "d7fd5c05e01ffeb8317746543deea72fd1b25e04912f0ea9bea3e484a043209b",
+    "short": "DrgWave"
+  },
+  "A.BIN:5db98": {
+    "en": "Dragon Kaiser",
+    "sha": "d91f15793adcd74c08624a0e2ed645d8f32f97e2ffa8e295a143a89b932a362f",
+    "short": "DKaiser"
+  },
+  "A.BIN:5dbac": {
+    "en": "Sonic Wing",
+    "sha": "962ad89799f76c86d7423eda7a55e20d397cbcc6930f691ce43783534c1ebe7b",
+    "short": "SWing"
+  },
+  "A.BIN:5dbc0": {
+    "en": "Storm Wing",
+    "sha": "8f67a163074bd5050f3fca0773c4e518a7e319021f492fd912423586f1f86c15",
+    "short": "GaleWing"
+  },
+  "A.BIN:5dbd4": {
+    "en": "Dragon Wing",
+    "sha": "016dc544d3dfa418ecbcf4357382d11d4fbadfede444de060984db56ba780c96",
+    "short": "DrgWing"
+  },
+  "A.BIN:5dbe8": {
+    "en": "Bahamut Claw",
+    "sha": "c1017162a854c1a3dc38ae768e04172cabae597e74711567cdaec54b8c3c131a",
+    "short": "BClaw"
+  },
+  "A.BIN:5dbfc": {
+    "en": "Deadly Breath",
+    "sha": "82d5d2c038358064f13a8f1ccbac008639cee49cec1343e605d129ada7eb0ed2",
+    "short": "DBreath"
+  },
+  "A.BIN:5dc10": {
+    "en": "Fire Cloud",
+    "sha": "20297ceea4c58b3f1fbfca36fe1e597af79057beaee6bbd798c7c2da0df54e28",
+    "short": "FireMist"
+  },
+  "A.BIN:5dc24": {
+    "en": "Divine Judgment",
+    "sha": "cfd11095be565e7bf16295186763383ed8278b45c58569d4e677f732e3b0c1c3",
+    "short": "Verdict"
+  },
+  "A.BIN:5dc38": {
+    "en": "Snake Sword",
+    "sha": "92ec3721e74ce958e7bb66445996f26dfbd6a2c33dd26b703b4e009ee3fe2b23",
+    "short": "ViperSw"
+  },
+  "A.BIN:5dc4c": {
+    "en": "Golden God",
+    "sha": "26a7367d9a33907bbf42330c7e924721b42ee06bff2dbbca77fff80117459cd1",
+    "short": "GoldGod"
+  },
+  "A.BIN:5dc60": {
+    "en": "Aqua Wave",
+    "sha": "4e70919a8a71fec203ed2511ec1f491979f130df108bcc87653e6b095d8acbb9",
+    "short": "AquaWave"
+  },
+  "A.BIN:5dc74": {
+    "en": "Aqua Spread",
+    "sha": "c4eb6a1723ee4abd7e7684cfee904a69a1a853e1f8776491b8e78167e00bd96e",
+    "short": "AquaFan"
+  },
+  "A.BIN:5dc88": {
+    "en": "Sidewinder",
+    "sha": "963811810d5177b205305d3814369a1d214982e6c937b36ffbf15f0a6673040b",
+    "short": "Sidewind"
+  },
+  "A.BIN:5dc9c": {
+    "en": "Aqua Spiral",
+    "sha": "d22ee83346d2b954f6942422272afd5d841e58b99ca3c49a6cc202cd9383fb33",
+    "short": "Whirl"
+  },
+  "A.BIN:5dcb0": {
+    "en": "World's End",
+    "sha": "83baf261ba3397d998ddb61044c2eff31617f6f66e554068bca2410e67cecc3b",
+    "short": "Doom"
+  },
+  "A.BIN:5dcc4": {
+    "en": "Octo Whip",
+    "sha": "be3b6b8d89b849347ea1c5445218ff612f2004b45f584f500959e505520cf15f",
+    "short": "OctoWhip"
+  },
+  "A.BIN:5dcd8": {
+    "en": "Devil Whip",
+    "sha": "11f9c871bac8dc396c91e956e6e3b379573524ad46d3adc9a7902e6c378cd49c",
+    "short": "DvlWhip"
+  },
+  "A.BIN:5dcec": {
+    "en": "Omega Whip",
+    "sha": "975c6f3367d78e94411a62ad54c9b0893938cacee5f94f5123d29ce4ec61f71a",
+    "short": "OmgWhip"
+  },
+  "A.BIN:5dd00": {
+    "en": "Absorber",
+    "sha": "c613aa9e0bfba9b38422f2fff3f6e249d76f53ceab4fb8e1a653c7dcd014266d"
+  },
+  "A.BIN:5dd14": {
+    "en": "Long Spear",
+    "sha": "11c00eece07de25bd9bd69d38966a472cef9bd5f1894862157f25d2a3568c228",
+    "short": "LongSpr"
+  },
+  "A.BIN:5dd28": {
+    "en": "Trident",
+    "sha": "bbddf268c3797afc1cf4291ac5c7a1e5114f1da966733e4f0d842445ef850a21"
+  },
+  "A.BIN:5dd3c": {
+    "en": "Harpoon",
+    "sha": "9182c0972ec7b08339b3b4d6ec305b85c9ba48a956d004e1fbca413903003af4"
+  },
+  "A.BIN:5dd50": {
+    "en": "Tornado Hook",
+    "sha": "8643e191cbe66e4e020dd6696f8176f3ae850b0b2e2d2e97da3acbc5119c7525",
+    "short": "GaleHook"
+  },
+  "A.BIN:5dd64": {
+    "en": "Shadow Man",
+    "sha": "ee5e599cd639cf85f848c8fbaadc32b67c0f04a58e03a8e410932a863e0c8362",
+    "short": "ShadeMan"
+  },
+  "A.BIN:5dd78": {
+    "en": "Beast Claw",
+    "sha": "4343b685e40a1977b67361945e9e7d98fe01421e348d7226efa790794b73c966",
+    "short": "BstClaw"
+  },
+  "A.BIN:5dd8c": {
+    "en": "Deadly Claw",
+    "sha": "81829d3bb5892e533964185e2dcb5422d8764e89fa298e334f01e2a24a92ea08",
+    "short": "DClaw"
+  },
+  "A.BIN:5dda0": {
+    "en": "Pharaoh Vulcan",
+    "sha": "11d66fe234389820c4ca55c953a9dba7e6e5f00b40881ce875df8ba6cde3b8c2",
+    "short": "PVulcan"
+  },
+  "A.BIN:5ddb4": {
+    "en": "Great Axe",
+    "sha": "ffcd51886e64ba6a602c6a1a26006e9c4d551a473cce01c0e7c5636b04b2c5b9",
+    "short": "GreatAxe"
+  },
+  "A.BIN:5ddc8": {
+    "en": "Short Sword",
+    "sha": "040c9de4550e31e04bfdf67db1d245af208b08a4e21ac5e84ecac8230983edbd",
+    "short": "ShSword"
+  },
+  "A.BIN:5dddc": {
+    "en": "Crab Sword",
+    "sha": "a5965076aea9154c41fe40a6654eaa9c5e0b14bf404772d50b6ad8b3d26ce261",
+    "short": "CrabSwd"
+  },
+  "A.BIN:5ddf0": {
+    "en": "War Hammer",
+    "sha": "8f1500de31a39f9c07e97ac18dcbfc8dfeca8774d46805448bb90451cae63f72",
+    "short": "WarMaul"
+  },
+  "A.BIN:5de04": {
+    "en": "Rending Slash",
+    "sha": "85e9adabd9401b7ca6080bcf501462c906a879b2576c05575b7806b1003940c6",
+    "short": "Rend"
+  },
+  "A.BIN:5de18": {
+    "en": "Giga Press",
+    "sha": "aa571db8286a48908e1b865a2cd4bd41174886170702768ffa8fd31cdf821c8d",
+    "short": "GPress"
+  },
+  "A.BIN:5de2c": {
+    "en": "Sword of Ruin",
+    "sha": "6e9cc78919aa2a82d557cb7cfbe8ecb2502d557bb6017ffad25477b9e1a10868",
+    "short": "RuinSwd"
+  },
+  "A.BIN:5de40": {
+    "en": "Guillotine Arm",
+    "sha": "c751fe495efa88ac89669bd93088d002b9dda68712f16636dc4b8905d23b5b16",
+    "short": "GuillArm"
+  },
+  "A.BIN:5de54": {
+    "en": "Amoeba Shock",
+    "sha": "659161eb5b16136d14ed50356f02481bfaf0771b061803d29e6765c22ed849e0",
+    "short": "AShock"
+  },
+  "A.BIN:5de68": {
+    "en": "Flying Press",
+    "sha": "b47f07ac2ef10951a661df0c0974a6024b55e31149e81c03ec3fb83609d49dc0",
+    "short": "AirPress"
+  },
+  "A.BIN:5de7c": {
+    "en": "Kaiser Blade",
+    "sha": "11f19ca08b6c3c115acc288d049bbb340d28d2a01a105918d6671e6f9009039b",
+    "short": "KBlade"
+  },
+  "A.BIN:5de90": {
+    "en": "Colichemarde",
+    "sha": "f54a47817016d51cad803d466b8f6e78314c44eb48958264b8412f67d0480652",
+    "short": "Colichmd"
+  },
+  "A.BIN:5dea4": {
+    "en": "Brain Drive",
+    "sha": "4d515f7910ca8ac68e426b5ea72be14f98c03524194edd4e880117ddb21dfd46",
+    "short": "BrainDrv"
+  },
+  "A.BIN:5deb8": {
+    "en": "Cosmo Bastard",
+    "sha": "c8d74970be42bc05aa103835008a695bd23456e97f8b154fedfc06d3d2aeec13",
+    "short": "CosmoSw"
+  },
+  "A.BIN:5decc": {
+    "en": "Holy Lance",
+    "sha": "76b44fd620078ef9a4985947b79e8c08e87f948f4883359505dd459b432950f8",
+    "short": "HLance"
+  },
+  "A.BIN:5dee0": {
+    "en": "White Wind",
+    "sha": "fb3752b3e013f18465436ccf88e11b224731c7e5f3f96647ac81e427cdb8b267",
+    "short": "PureWind"
+  },
+  "A.BIN:5def4": {
+    "en": "Dragon Buster",
+    "sha": "b37c1336cc1ca19bde92dd860ddc3f19060aca36174353422ecf346065a5b61c",
+    "short": "DrgSlay"
+  },
+  "A.BIN:5df08": {
+    "en": "Kunai",
+    "sha": "ce5b4ce01a6137a3e68f8099008ab3d05c38b5c1ab6a0088bc5f85d60e8bde13"
+  },
+  "A.BIN:5df1c": {
+    "en": "Burning Breath",
+    "sha": "a4b806a227693911aca9de7256ee18dc441ecc55542a35f72d79aae1c21bd9f8",
+    "short": "BurnBr"
+  },
+  "A.BIN:5df30": {
+    "en": "Pole Attack",
+    "sha": "1c5228a63ce03c19f2b1c11b5c68de69c8cdef50af2e952fbda30689b96fa5b9",
+    "short": "PoleHit"
+  },
+  "A.BIN:5df44": {
+    "en": "Chaos Flare",
+    "sha": "efb58c9583a781e232b936735a9441b71f4f87d2f9f1b3f0daed7d545b0f5830",
+    "short": "CFlare"
+  },
+  "A.BIN:5df58": {
+    "en": "Goddess's Breath",
+    "sha": "67a60d666f311b7989bada66204c4cea8f052efe293ba698c289dfe878f0ac4b",
+    "short": "GBreath"
+  },
+  "A.BIN:5df6c": {
+    "en": "Thunder Arrow",
+    "sha": "1333836221582d263d601ff31623004bfbebb6936cadedc71bf6e0f99598488b",
+    "short": "TArrow"
+  },
+  "A.BIN:5df80": {
+    "en": "Lightning",
+    "sha": "e36ab92f4b46998c8b1048fc0e57f8c459d207b7788beaf18b46ef9e45d65a64",
+    "short": "Bolt"
+  },
+  "A.BIN:5df94": {
+    "en": "Flame Arrow",
+    "sha": "2507c5cf16d2dee6817668ad0999dade05e85e655187516d649c91463d2535bd",
+    "short": "FArrow"
+  },
+  "A.BIN:5dfa8": {
+    "en": "Ice Crystal",
+    "sha": "6b0c05d716c3d90695c3a2b05a3a22363af1299ddc491741a8c9f41670a2828a",
+    "short": "IceGem"
+  },
+  "A.BIN:5dfbc": {
+    "en": "Freeze Eye",
+    "sha": "139870b52544a4af9c3a50d8db4cfde2fc798ae2066fb651ebf8ad4e857a18f1",
+    "short": "IceEye"
+  },
+  "A.BIN:5dfd0": {
+    "en": "Freezing Roar",
+    "sha": "185a89e3f8fde540e805bdf3eb2e1be3dce389005f2dc337dba7b5193a0bcd96",
+    "short": "IceRoar"
+  },
+  "A.BIN:5dfe4": {
+    "en": "Frozen Hell",
+    "sha": "e3429286b7c3a4422ca019684202e8d87da1b699a65a439edd87ab5b9dea9136",
+    "short": "IceHell"
+  },
+  "A.BIN:5dff8": {
+    "en": "Frozen Death",
+    "sha": "41e9cee664b607dc26658fb9ccb2a282a6a424e672727ee9263fc0732828e1ff",
+    "short": "IceDoom"
+  },
+  "A.BIN:5e00c": {
+    "en": "Thunder Wave",
+    "sha": "7b0f1834b31375fbe803559ebd63b5b5d79cd89c5fa2562f7103260ec92adf06",
+    "short": "TWave"
+  },
+  "A.BIN:5e020": {
+    "en": "Holy Thunder",
+    "sha": "8bac34e67ea188b5208a9171cd53ae11710dba7abf2f2254cc85bc21dee0c6a1",
+    "short": "HBolt"
+  },
+  "A.BIN:5e034": {
+    "en": "Holy Plasma",
+    "sha": "76b9fd5a6fb88aa25084644305fe91f163f397694458e6091df5515b53a37a07",
+    "short": "HPlasma"
+  },
+  "A.BIN:5e048": {
+    "en": "Fire Arrow",
+    "sha": "b5caf01f86362f8a373b56ece11810c7db0bcd8511341e1db0b88ea4e42edd4d",
+    "short": "FireShot"
+  },
+  "A.BIN:5e05c": {
+    "en": "Slingshot",
+    "sha": "deef2f105075f3412e71c91f299d6e3b1e5d87585788e7d723e40d879e9407f2",
+    "short": "Sling"
+  },
+  "A.BIN:5e070": {
+    "en": "Spike Hammer",
+    "sha": "ba3d790045ebab00f3104420cf9260267edcd9c6f08ef7e24e1926686533d6c7",
+    "short": "SpkMaul"
+  },
+  "A.BIN:5e084": {
+    "en": "Plasma Claw",
+    "sha": "61ed190f68c5be2e31aad94dc61541a809bfae5556aba994fdb99f331cecca64",
+    "short": "PClaw"
+  },
+  "A.BIN:5e098": {
+    "en": "Boulder",
+    "sha": "508a2d89bbecb768bda47fb2fb276be33a43c74fd5b7a7a82d1b8e389d959b07"
+  },
+  "A.BIN:5e0ac": {
+    "en": "Fireball",
+    "sha": "e26b4f7ecf2b340d2095f68c878392c1f46933ab82c312ee98e1e91e14114870"
+  },
+  "A.BIN:5e0c0": {
+    "en": "Death Phoenix",
+    "sha": "ca8bd5ee76844753064f1ff58222e54a7ec46ee45a3342d0912faf160aba0ac4",
+    "short": "DPhnx"
+  },
+  "A.BIN:5e0d4": {
+    "en": "Plasma Fear",
+    "sha": "d52925e7513f7f979b281196a10195e37c0f6398a9e6a3d3f7effc88ee9abf61",
+    "short": "PFear"
+  },
+  "A.BIN:5e0e8": {
+    "en": "Stone Breath",
+    "sha": "59f731dac9cd2dece0eb439e8a1818174e648eab06f67438dde27d3b33f37dce",
+    "short": "StoneBr"
+  },
+  "A.BIN:5e0fc": {
+    "en": "Sweeping Wind",
+    "sha": "bd31e58ec9fd2fd269e6297eb043b30bba0983f218507f83d4eccbd6822febdc",
+    "short": "Gust"
+  },
+  "A.BIN:5e110": {
+    "en": "Raging Flames",
+    "sha": "b55544c5fd5ae21df6ab6eca3d0d94d57c77e1c0a927f81919955d05ca9a57ea",
+    "short": "Wildfire"
+  },
+  "A.BIN:5e124": {
+    "en": "Breath",
+    "sha": "32dbdb1507f519b8a6c7957d2d9e82707a3d6231928a1ff5ed3a3e00a0fafc57"
+  },
+  "A.BIN:5e138": {
+    "en": "Fire Breath",
+    "sha": "789d620b2a6b5e2c07cfbb08d0ed527e8de9057b5818a4c79d08a99e53141fca",
+    "short": "FireBr"
+  },
+  "A.BIN:5e14c": {
+    "en": "Flame Breath",
+    "sha": "f142755647b2686e3b66b9afeb3e21794972eb1ecc6aaf7add8b3fa1d5ed1d32",
+    "short": "FlameBr"
+  },
+  "A.BIN:5e160": {
+    "en": "Death Inferno",
+    "sha": "eaacffe9b2f3a6bdd5c3a32634d93121de33251dcc11144f480b3541f6fd18b6",
+    "short": "Inferno"
+  },
+  "A.BIN:5e174": {
+    "en": "Ice Breath",
+    "sha": "40a915d7cda6cb47bfa1b3248fc3da0a6d1c4df4f76a1f96e5e3e04121c4e9b1",
+    "short": "IceBr"
+  },
+  "A.BIN:5e188": {
+    "en": "Cold Breath",
+    "sha": "47109b6e3e976059b4e7eaf72b877becc7121ad8099885431a0afef400cbc080",
+    "short": "ColdBr"
+  },
+  "A.BIN:5e19c": {
+    "en": "Blizzard Breath",
+    "sha": "179659add8f53cc23336ccc1c1dc51b19cedf2c5457d763cd43dea0d3255a52d",
+    "short": "BlizzBr"
+  },
+  "A.BIN:5e1b0": {
+    "en": "Genocide",
+    "sha": "b653afe7ae63f59f59bab0f60580883af0b736b3b51c748a7f75652ea1107ec4"
+  },
+  "A.BIN:5e1c4": {
+    "en": "Final Breath",
+    "sha": "332fc53a0d1a116c486bfd9d23f34f1cdf1238bf5ee6a69832e57996f3be7832",
+    "short": "FinalBr"
+  },
+  "A.BIN:5e1d8": {
+    "en": "Thunder Shower",
+    "sha": "7042608f64d84aa13f1965793e40663a85a585896506af2c1e7058e77252d75b",
+    "short": "BoltRain"
+  },
+  "A.BIN:5e1ec": {
+    "en": "Plasma Shower",
+    "sha": "9505a10ee0f748aae45b9a252dedc653db0811565e93da3936b63441aaf68360",
+    "short": "IonRain"
+  },
+  "A.BIN:5e200": {
+    "en": "Wrath of God",
+    "sha": "e3056fb3a93c623046ec5aee32ff69d98e483415987ed287c0e9014cd3165905",
+    "short": "Wrath"
+  },
+  "A.BIN:5e214": {
+    "en": "Million Thunder",
+    "sha": "0338ac007bfce73dbabad6ace9a63dc0ec57bdf4f23f2fe4efbb569e540a5f8d",
+    "short": "MBolt"
+  },
+  "A.BIN:5e228": {
+    "en": "Hell Diamond",
+    "sha": "7e672b009c2fd6c29644b5182f9089b1fce4c432b609331d6ba23d65f03ed5a2",
+    "short": "HellGem"
+  },
+  "A.BIN:5e23c": {
+    "en": "Aurora Breath",
+    "sha": "4072ed0034b83715dbb2b457a750efdee319c8c1e6fa1418c775b3f6c9dc692a",
+    "short": "DawnBr"
+  },
+  "A.BIN:5e250": {
+    "en": "-275 C",
+    "sha": "31041991aa054b852a3cc03e76e4fd6d8f5ac82ad9c6723cde61401cce5ca646",
+    "short": "-275C"
+  },
+  "A.BIN:5e264": {
+    "en": "God El Flare",
+    "sha": "d8d49316579a370a4d70b1ecc0eba4cc9effae83dc7d4f69af6d302ac4785507",
+    "short": "GFlare"
+  },
+  "A.BIN:5e278": {
+    "en": "Big Grazer",
+    "sha": "f9358dd6ef0320ce33bd6f07f0105e6f6342a963bfd68d730d23fdaac1dc9538",
+    "short": "BGrazer"
+  },
+  "A.BIN:5e28c": {
+    "en": "Judgment",
+    "sha": "40d4caa9974f7e595768b04cc877186adcfa8b95bab699a623763111a93f880b"
+  },
+  "A.BIN:5e2a0": {
+    "en": "Death Lightning",
+    "sha": "16209bb6a3e66cc252c431a3acd0a200b462a3fc55a1d104e2fc0c98b835e9da",
+    "short": "DBolt"
+  },
+  "A.BIN:5e2b4": {
+    "en": "Plasma Bolt",
+    "sha": "5b2cb94d376571e0d189bc0a341091bc54715ae08eb7f6622b4e7b7e52328047",
+    "short": "PBolt"
+  },
+  "A.BIN:5e2c8": {
+    "en": "Magma Flame",
+    "sha": "5bd80c4e7d398f8ccfb12ae1142910f4c758ed950b8dfd1d36771584758254db",
+    "short": "Lava"
+  },
+  "A.BIN:5e2dc": {
+    "en": "Wheel of Fire",
+    "sha": "2ff679fc6898df830daea4ee3151d0585540f4d504160ef4ac82d9152fe4299f",
+    "short": "FireRing"
+  },
+  "A.BIN:5e2f0": {
+    "en": "Ice Blast",
+    "sha": "c8af74cd263ad8e5ea44932349039fc35753676969427dfa944cb7db652fa592",
+    "short": "IceBlast"
+  },
+  "A.BIN:5e304": {
+    "en": "Ice Vulcan",
+    "sha": "f01a2f7619d8f39e0f1acd2f386f26e4bf5c63d482300effbd258c28efb59d9a",
+    "short": "IceGun"
+  },
+  "A.BIN:5e318": {
+    "en": "Cold",
+    "sha": "f1f22fc601efe54aee28b86e06edd58ecdb943dc9afaa37a2c262537971e4bfe"
+  },
+  "A.BIN:5e32c": {
+    "en": "Ice Storm",
+    "sha": "9d770e9a303cc8a1338efee75a9ad6b2d395f72b2e8cc470f95ae5bf08af921f",
+    "short": "IceStorm"
+  },
+  "A.BIN:5e340": {
+    "en": "Ice Needle",
+    "sha": "89b144eb7673c4ccb57d6a0296e3a5fe20dcb40ffdfab5df61b52b77138dc640",
+    "short": "IceDart"
+  },
+  "A.BIN:5e354": {
+    "en": "Death Blizzard",
+    "sha": "64a108d2cf2b789161af22d6ea4499694701e51c99de993251d732f844ee14a0",
+    "short": "DBlizz"
+  },
+  "A.BIN:5e368": {
+    "en": "Absolute Zero",
+    "sha": "0008864c8c5917e6b2872a0c7ae750c2d97617f6b1a4650bc7ec8df86b4b9e9c",
+    "short": "AbsZero"
+  },
+  "A.BIN:5e37c": {
+    "en": "Earthshaker",
+    "sha": "1c7b9b8921e67a94553f208b424233ee73f740b9f08445fa099b4ec585a0d4e7",
+    "short": "Tremor"
+  },
+  "A.BIN:5e390": {
+    "en": "Graviton",
+    "sha": "e5028a322301dc3eb14e1ec37374369a4dfcffb800e6a663777ac4abf3e521e2"
+  },
+  "A.BIN:5e3a4": {
+    "en": "Earthquake",
+    "sha": "25b897b9048ee6cf2544ded44c8e60c4363dc228d9f6b4e9b2b4c3e188f3bd9a",
+    "short": "Quake"
+  },
+  "A.BIN:5e3b8": {
+    "en": "Magnitude 9",
+    "sha": "5ea7ccb1bf53efb1791f5c436724f499b38e8ab8366ebf4db6b258d5e0fe6532",
+    "short": "Mag9"
+  },
+  "A.BIN:5e3cc": {
+    "en": "Earth's Wrath",
+    "sha": "bd87d2f60cd315d14760b0d5896229ed932656e2ceb4c86931bca7edb79a02e4",
+    "short": "EarthRge"
+  },
+  "A.BIN:5e3e0": {
+    "en": "Stardust",
+    "sha": "941e572547d9d682d76a84737e6a3e3693e8884c9d43f4bac57f6ce001701a52"
+  },
+  "A.BIN:5e3f4": {
+    "en": "Meteor",
+    "sha": "d54df4df659ebebe7d91f05463eea5b5e28c38c8d97b6f189357171d3a0b3da1"
+  },
+  "A.BIN:5e408": {
+    "en": "Fire",
+    "sha": "46b6574f7df0f646791bc020c27299711f05e3f67ca6c794e891649ac12fcfd0"
+  },
+  "A.BIN:5e41c": {
+    "en": "Firestorm",
+    "sha": "6335547b0f47dacdd6c0118f3987d6615db31ced08263680867ecc7c595de8f9",
+    "short": "FireGale"
+  },
+  "A.BIN:5e430": {
+    "en": "Fire Flame",
+    "sha": "2f163d80d2d7e5e4f2f881f36b7667582a30e0c321653f8f3789b32af15caa46",
+    "short": "Blaze"
+  },
+  "A.BIN:5e444": {
+    "en": "Meltdown",
+    "sha": "f7425db7268fb2ca350241946426cfddddcb345192d2861dbea364bdd371aaaf"
+  },
+  "A.BIN:5e458": {
+    "en": "Sonic",
+    "sha": "6ece22f2b7d7e259ae7025e97d2324639035fdcc30fc76e10768fdd4b9af034d"
+  },
+  "A.BIN:5e46c": {
+    "en": "Sonic Wave",
+    "sha": "0b4ab6779ae86f9773fad2727e7f9762a050ebc57bfeaf448f91a40c5ff61065",
+    "short": "SWave"
+  },
+  "A.BIN:5e480": {
+    "en": "Sonic Boom",
+    "sha": "daad17b993f19282bdcf663e7d545175df5ed4a15bf5d9bd3bb09def5c3907a7",
+    "short": "SBoom"
+  },
+  "A.BIN:5e494": {
+    "en": "Mind",
+    "sha": "eb04293443704d7cf9c4ba5e4a8ea41d2e974927b116ce95cd2dd335375fa670"
+  },
+  "A.BIN:5e4a8": {
+    "en": "Mind Storm",
+    "sha": "572e7f1abdc76bbd8a41f5cec68be44a9cc38a577d817e44a250ddc472aa856c",
+    "short": "MStorm"
+  },
+  "A.BIN:5e4bc": {
+    "en": "Mind Break",
+    "sha": "a754538492f70a82b5cb67228e16000af46c9c0af3610b544b02f828970a5cb6",
+    "short": "MBreak"
+  },
+  "A.BIN:5e4d0": {
+    "en": "Mind Mixer",
+    "sha": "26a3e811371fcff224328126bef1d00f39f4eb1dba9a2634c5e1916869c6318b",
+    "short": "MMixer"
+  },
+  "A.BIN:5e4e4": {
+    "en": "Mind Blink",
+    "sha": "e8507ba5282ec6503db682906d606855e1640aa1a18286d1b43863cdba020eef",
+    "short": "MBlink"
+  },
+  "A.BIN:5e4f8": {
+    "en": "Mind Beam",
+    "sha": "688c72f350c0607ec82c0d2ac6f431f7ca7f731dd5c31b11f03f582a90374af9",
+    "short": "MBeam"
+  },
+  "A.BIN:5e50c": {
+    "en": "Soul Vision",
+    "sha": "9cb16dca1a2f51e631f405fcf9dfdc4a0fc00c2b561b509846f081dd65ee953c",
+    "short": "SVision"
+  },
+  "A.BIN:5e520": {
+    "en": "Soul Mirage",
+    "sha": "fc6314bd2f66776c16a0115049b94433993f6474f68b2b5000c7097afe43f13c",
+    "short": "SMirage"
+  },
+  "A.BIN:5e534": {
+    "en": "S. Illusion",
+    "sha": "96bf6083992693c4189c67e3ccc35bd506cef1d4247e529bcd91640af899730b",
+    "short": "SIllus"
+  },
+  "A.BIN:5e548": {
+    "en": "S. Dimension",
+    "sha": "eb094b1a6f437420bd7d2ce6e24b74e50c7da03179ddb95d32c57c72934da89f",
+    "short": "SDim"
+  },
+  "A.BIN:5e55c": {
+    "en": "S. Galaxian",
+    "sha": "54f0a45ce3fc9f05f0cc42a6697f82c0218b27c87b52f4b282effc629cd76f7b",
+    "short": "SGalaxy"
+  },
+  "A.BIN:5e570": {
+    "en": "Soul Stream",
+    "sha": "5a2070d31d7688d27a4b913526047844d561399d83d3d264a5dda68dd7335e97",
+    "short": "SStream"
+  },
+  "A.BIN:5e584": {
+    "en": "Shock Wave",
+    "sha": "411bec1c9a9810cccf08ea40b85f73013359577d221bd8b2c3501c106913c2b9",
+    "short": "Shock"
+  },
+  "A.BIN:5e598": {
+    "en": "Tornado Terror",
+    "sha": "bebbcd838bce9ee56725fbea3d5ea236fc5a9de768b0de77b6bc91dfa8999653",
+    "short": "TTerror"
+  },
+  "A.BIN:5e5ac": {
+    "en": "Hurricane Terror",
+    "sha": "6dd21669da70314b1d0ad2742e52b4a4feb8bdcb9226933dbd814acd450b90a6",
+    "short": "HTerror"
+  },
+  "A.BIN:5e5c0": {
+    "en": "Cyclone Terror",
+    "sha": "ea666baf373e0c43746d0a005d34e8c3e56def685aa0444c3c626983cb63a898",
+    "short": "CTerror"
+  },
+  "A.BIN:5e5d4": {
+    "en": "Magic Missile",
+    "sha": "64408937e0a3931995414216da2419901452bf805758929b110445ff5a1529d4",
+    "short": "MDart"
+  },
+  "A.BIN:5e5e8": {
+    "en": "Corona",
+    "sha": "930b6f04a141befeb7d97e48350a9f2ff6218dc1400844344eecb90bb5982ea3"
+  },
+  "A.BIN:5e5fc": {
+    "en": "Big Bang",
+    "sha": "1a63a883aede7d4bf04765d38386826b52f5387f51306c526503cc489fb20090",
+    "short": "BigBang"
+  },
+  "A.BIN:5e610": {
+    "en": "Psycho Wave",
+    "sha": "8c3d7151bee378873191446f37b4ff7a091930918cb827dc276f2a370e48cf58",
+    "short": "PWave"
+  },
+  "A.BIN:5e624": {
+    "en": "Psycho Storm",
+    "sha": "614f93a597fc97bf980b25024505699aec5c3d2c956537e1f50c72e3ceefd508",
+    "short": "PStorm"
+  },
+  "A.BIN:5e638": {
+    "en": "Psycho Blast",
+    "sha": "71d39b0e3fcd278de7d0342393233b4557849265057478a3d4079f065a23b462",
+    "short": "PBlast"
+  },
+  "A.BIN:5e64c": {
+    "en": "Psycho Break",
+    "sha": "85bf00cd72794ceb9f403bc93abf9b8a70c0e025892476188d60a28791718c56",
+    "short": "PBreak"
+  },
+  "A.BIN:5e660": {
+    "en": "Psycho Buster",
+    "sha": "04ab156abe945ea2407913bb2eb90c8c164603784d53de34a99fe85ef84fbacb",
+    "short": "PBuster"
+  },
+  "A.BIN:5e674": {
+    "en": "Psycho Mixer",
+    "sha": "7a7e4382098ec4edc6b2d5c87f039634dd773a1a49b3a855c8f5f97aec152d5a",
+    "short": "PMixer"
+  },
+  "A.BIN:5e688": {
+    "en": "Energy Drain",
+    "sha": "a2385782eff79a989948e06af277696be2be981854d5b8804118f7d01e0da2cb",
+    "short": "Drain"
+  },
+  "A.BIN:5e69c": {
+    "en": "Energy Drive",
+    "sha": "b0b6fca3e282866e591176d8cfacddf6b7b14591b2d5b281efff15f3453725f4",
+    "short": "EDrive"
+  },
+  "A.BIN:5e6b0": {
+    "en": "Hell's Brain",
+    "sha": "3b080b6210db255f16e103828a0b5a3415aaf67fc176f08abfb355f69deebae3",
+    "short": "HellMind"
+  },
+  "A.BIN:5e6c4": {
+    "en": "Mad Brain",
+    "sha": "05e7500e95c70422eee8248693a5adf4ce111ccb565b59cf630633c74fd36d6a",
+    "short": "MadBrain"
+  },
+  "A.BIN:5e6d8": {
+    "en": "Flare",
+    "sha": "8a12b2e367c87285b3ef981fe9d8bca064e30da5c92d7645af0255712756511b"
+  },
+  "A.BIN:5e6ec": {
+    "en": "Mega Flare",
+    "sha": "2432ffcc3ffe54af0d3ba5e0bfdfe9466eb142e4f2d9bec2325a494e7d8d26ac",
+    "short": "MFlare"
+  },
+  "A.BIN:5e700": {
+    "en": "Cosmic Nebula",
+    "sha": "550882702f31837971db3c4e54e8b3cb552afade28ef0c9f07a4f9d23bc052ec",
+    "short": "Nebula"
+  },
+  "A.BIN:5e714": {
+    "en": "Symphony",
+    "sha": "d070a484b68afce6374f90dece909c6a685cfcfb7b161adb6a845b328ac8a9a0"
+  },
+  "A.BIN:5e728": {
+    "en": "Aqua Ceremony",
+    "sha": "ee83f230699e481da6c737e5dca8f5887b03de18946dbe37dc3202406ca24e8a",
+    "short": "AquaRite"
+  },
+  "A.BIN:5e73c": {
+    "en": "Nova",
+    "sha": "0b7cb4648a93e54d0d3df340a52517b1267a87c4f4b9ad84a7634a0b9d6bcb3e"
+  },
+  "A.BIN:5e750": {
+    "en": "Nuclear",
+    "sha": "f5ae3b60aec33387989c14a609fad06b187e97b18aca3bfd343a2a2e13a81f97"
+  },
+  "A.BIN:5e764": {
+    "en": "Supernova",
+    "sha": "cef4949023cd747885e248c7d7be3f5e8116b61bc48c3fb87c8c8e61a0c8b797",
+    "short": "Supernov"
+  },
+  "A.BIN:5e778": {
+    "en": "Hellfire",
+    "sha": "5397a58e332640056291cdd1e0cb1feedcf4cfb934944f6660ca9b9b6e474a98"
+  },
+  "A.BIN:5e78c": {
+    "en": "Raging Inferno",
+    "sha": "d86eccce19f10aeed255497f812eb628f9061f8bd40445b56030d5b001f24532",
+    "short": "Hellburn"
+  },
+  "A.BIN:5e7a0": {
+    "en": "Meteor Driver",
+    "sha": "e9c44e88dabaa99f2dd1a7cd38a19caa2bd5e2eba3ab719a6134d4b787f68e69",
+    "short": "MeteorD"
+  },
+  "A.BIN:5e7b4": {
+    "en": "Seventh Force",
+    "sha": "d6e4795fee7f4668dc687f8ad4bbc911b53bde5d69e5c3576b5191ddd04c889f",
+    "short": "7Force"
+  },
+  "A.BIN:5e7c8": {
+    "en": "Nightmare",
+    "sha": "30b0295a40a3169bb2637c43fb4f8e5caf152f0c822b27dbf4cf722bea053bb5",
+    "short": "Nitemare"
+  },
+  "A.BIN:5e7dc": {
+    "en": "Planet Burn",
+    "sha": "aec62fd86d4eb5052c772a5245b271ce79bea78ac000a84adbd61c974114ae06",
+    "short": "PBurn"
+  },
+  "A.BIN:5e7f0": {
+    "en": "Hailstorm",
+    "sha": "5a7fc933b31e9e901c96db50cfc9cc46a194aa30635d6d3876d0dfe89ca7bc2f",
+    "short": "Hail"
+  },
+  "A.BIN:5e804": {
+    "en": "Thunder",
+    "sha": "4f80654ff5ac2b1706ed2600bbbd951b197e9340a74e57c9d550691ed04924f2"
+  },
+  "A.BIN:5e818": {
+    "en": "Thunder Ball",
+    "sha": "764ff2f8c083da9931dc7eece4dab4d577e5a5c072706ffac58fda87c1a1a3f3",
+    "short": "TBall"
+  },
+  "A.BIN:5e82c": {
+    "en": "Plasma",
+    "sha": "67859cdbdc1dde93286882977a18ee3054195e445bab581b625a3cc27bcb4f9a"
+  },
+  "A.BIN:5e840": {
+    "en": "Big Bang",
+    "sha": "ea1e97c91dac8885a7230854d3b96876bff20d59ca2b8bbc78e684646b22a748",
+    "short": "BigBang"
+  },
+  "A.BIN:5e854": {
+    "en": "Tempest",
+    "sha": "40996499b0c3e5bfacbd5c452ea2ea275ce734c461b1e468ef19a951d05d49f3"
+  },
+  "A.BIN:5e868": {
+    "en": "Mind Force",
+    "sha": "4eafebccebde210845d6722e36160538541975e9e5b0a7b876eef7a32a9137e8",
+    "short": "MForce"
+  },
+  "A.BIN:5e87c": {
+    "en": "Dark Mind",
+    "sha": "75fb1643b1419cbcc575948749630e01a037f31e76a2f83500a4231fb0712e47",
+    "short": "DarkMind"
+  },
+  "A.BIN:5e890": {
+    "en": "Mind Blast",
+    "sha": "5a119c607f5f2a35ead0e803467e0c22b60a28dd9dda28f8a3243f975c869a8a",
+    "short": "MBlast"
+  },
+  "A.BIN:5e8a4": {
+    "en": "Mind Buster",
+    "sha": "7afa84e99c5ea6367ef1a4470fd966caad2e4352d8411f27c432f17c0966ac36",
+    "short": "MBuster"
+  },
+  "A.BIN:5e8b8": {
+    "en": "Death",
+    "sha": "09023f7fa0f4edf5181cae957863c2bd1ceb7eecea36feb841b35ec4a98f0c54"
+  },
+  "A.BIN:5e8cc": {
+    "en": "Heal",
+    "sha": "80ce82225fee5477b5ecf0686d59244714e7422d85f5798d450ae67d0cb86b03"
+  },
+  "A.BIN:5e8e0": {
+    "en": "S. Heal",
+    "sha": "c5ab2fa8ae00569cf463a11192e8b78c2acd4bee0c49c262b37110793eee42ca",
+    "short": "SHeal"
+  },
+  "A.BIN:5e8f4": {
+    "en": "M. Heal",
+    "sha": "3d2f450f9c258329c904d189fae71f21a86341350f8a3bfed922aa2a1292480a",
+    "short": "MHeal"
+  },
+  "A.BIN:5e908": {
+    "en": "L. Heal",
+    "sha": "298f4f989d4c5814b96d6281acb1bfff02da8322aa2e230773b94330a4d242cd",
+    "short": "LHeal"
+  },
+  "A.BIN:5e91c": {
+    "en": "Heal All",
+    "sha": "2d375cd643560a5263e820c993f7a53cba79b597516b2c5cfff6e5ac912c205b",
+    "short": "HealAll"
+  },
+  "A.BIN:5e930": {
+    "en": "S. Heal All",
+    "sha": "3495283afda264fee9bfd34255ee6e43e9edcf42704d04e6d692167393e7578a",
+    "short": "SHealA"
+  },
+  "A.BIN:5e944": {
+    "en": "M. Heal All",
+    "sha": "597c596799647e23747f6d3172fde3850528bc91eb1f11e352f1ae0403e1b71b",
+    "short": "MHealA"
+  },
+  "A.BIN:5e958": {
+    "en": "Tower Heal",
+    "sha": "f3559bc863b641a8462ad5d0d44b5fe7667af41a4623f68e767152cf600a3800",
+    "short": "THeal"
+  },
+  "A.BIN:5e96c": {
+    "en": "M. Tower Heal",
+    "sha": "db2aa07aaab1d5e66d9346df62904f0150d31251340fa6e187e5a118508b8200",
+    "short": "MTHeal"
+  },
+  "A.BIN:5e980": {
+    "en": "Charge",
+    "sha": "a9ef9e42827d7e039161b5f1073b5ed350e1d9beda216c15ddd4db038b0d0868"
+  },
+  "A.BIN:5e994": {
+    "en": "S. Charge",
+    "sha": "a96a382113a4e0626fb69721615194dabd02221fd370326373bcad6499d52907",
+    "short": "SCharge"
+  },
+  "A.BIN:5e9a8": {
+    "en": "M. Charge",
+    "sha": "738e4c914bd0bed13a57fc1435b46cb4a97dcf72b9d4f19c525ef011ea420c80",
+    "short": "MCharge"
+  },
+  "A.BIN:5e9bc": {
+    "en": "Charge All",
+    "sha": "72915012df68a073b1f3fa4197b29d9e97c5105558e5cd4aa1341a97748988fa",
+    "short": "ChargeA"
+  },
+  "A.BIN:5e9d0": {
+    "en": "Sleep",
+    "sha": "31c32e4a71e074270a41bb69da54607cf24928491c90a4558e7f2b64e0cd9297"
+  },
+  "A.BIN:5e9e4": {
+    "en": "Mega Sleep",
+    "sha": "306ff672aed13a00777a8bac840e469f2d9a901578a5d0c4d3e7a08d64515be4",
+    "short": "MSleep"
+  },
+  "A.BIN:5e9f8": {
+    "en": "Tornado",
+    "sha": "915bde3e3bc508250d3a674a3411997f87454f93295dabdae6903be1e41ebb2e"
+  },
+  "A.BIN:5ea0c": {
+    "en": "Darkness",
+    "sha": "e1e66b42e50e3ed506a65d65ff97561ec55ba7904fd8c5e3be16d15f56bdb014"
+  },
+  "A.BIN:5ea20": {
+    "en": "Sunshine",
+    "sha": "82a45773997add0f9fbf00abb0fdecbe1c33afa180e571b42fbf0976bb53e929"
+  },
+  "A.BIN:5ea34": {
+    "en": "Speed",
+    "sha": "b7a99664ea1c960db01c90a63593cb0ad17cec983a60d6a1c7a01b54b323d403"
+  },
+  "A.BIN:5ea48": {
+    "en": "Slow",
+    "sha": "ce96d82225aaa8ea0511067415dcfef5725bf1c7a58458931b76292e63f074f3"
+  },
+  "A.BIN:5ea5c": {
+    "en": "Quick",
+    "sha": "9e060b9f0db882130052c5013b4eb9aec89919a56d7357ac1f46f0f34402177c"
+  },
+  "A.BIN:5ea70": {
+    "en": "Tower Warp",
+    "sha": "96c735434bf1c221aa28e586f9da1703b5d37e7ce6f5603b26645012a07f5ff3",
+    "short": "TWarp"
+  },
+  "A.BIN:5ea84": {
+    "en": "Clearance",
+    "sha": "37597a1ec004b995cddce8863412dea9a03de3e3496eb08785638d9b8527a4a8",
+    "short": "Clear"
+  },
+  "A.BIN:5ea98": {
+    "en": "Again",
+    "sha": "91a8d1c0d0b69122202646144c4d22afca33d86a01ae12e8737a4e7a03e13d56"
+  },
+  "A.BIN:5eaac": {
+    "en": "Shield",
+    "sha": "40c3b307eab38135984fd99a89939668d808492b1037e6d93ccff2d8cdcecfe2"
+  },
+  "A.BIN:5eac0": {
+    "en": "High Shield",
+    "sha": "b440e24dd98dfca836602ab5016327cf9bc31db24deba051d04dc8deb1f3a9f9",
+    "short": "HiGuard"
+  },
+  "A.BIN:5ead4": {
+    "en": "Master Shield",
+    "sha": "7b93c1735e09eee93da7fc20da9ffe7041b343a0207bd413f53029e325a70568",
+    "short": "MGuard"
+  },
+  "A.BIN:5eae8": {
+    "en": "Master's Eye",
+    "sha": "de0180b7b98eaba8807ac3e98c76e2a602898a236749540d8f2fccb3c6fc1de2",
+    "short": "MEye"
+  },
+  "A.BIN:5eafc": {
+    "en": "Sage's Staff",
+    "sha": "b91e3c65cd67d5fab7f183db6c4937fba0681ef9bead3d9ee57b557f8caf301f",
+    "short": "SStaff"
+  },
+  "A.BIN:5eb10": {
+    "en": "Sage's Ring",
+    "sha": "988160cbbb3b447e696397f1d5c36f65d1f4e14bbf585c6e6e0dad73c16d6a89",
+    "short": "SRing"
+  },
+  "A.BIN:5eb24": {
+    "en": "Sage's Bracelet",
+    "sha": "8f4297fb94057ca514b43f88262eafce897d28555f0421352ea34134342123d2",
+    "short": "SBand"
+  },
+  "A.BIN:5eb38": {
+    "en": "Sage's Seal",
+    "sha": "7bc6141a0e99e371d553996c46a258d7c32afa433f20c3b2419d87b76787b50a",
+    "short": "SSeal"
+  },
+  "A.BIN:5eb4c": {
+    "en": "Melt",
+    "sha": "a6f445fa20bb0771d69b1e20172e8e0a60ce2f084ea00f2fb2f202b78ee10a69"
+  },
+  "A.BIN:5eb60": {
+    "en": "Big Quake",
+    "sha": "b437b8e52b92f5df2c9dbbd52f9f55f77ed3d0d96c2d877d32d5ef71c16a2821",
+    "short": "BQuake"
+  },
+  "A.BIN:5eb74": {
+    "en": "Fog",
+    "sha": "00a0acaf7ef1594334e870a9d95666b9520596ddc93c4acb5bc7011c5527fb01"
+  },
+  "A.BIN:5eb88": {
+    "en": "Black Cloud",
+    "sha": "bf9c721256d48eed82fbbc6c9d6fa1b48142584c2c4395eee0a815f680688639",
+    "short": "BlkMist"
+  },
+  "A.BIN:5eb9c": {
+    "en": "Dreamer's Eye",
+    "sha": "41b0adcc644948ac6a31aecd2db9cbc335c512d7b52be7b731a34e1ea72bec01",
+    "short": "DreamEye"
+  },
+  "A.BIN:5ebb0": {
+    "en": "Giga Death",
+    "sha": "b8071537b1a85a83f41b8eda8e8d56a281ff95c5e29aa36f75013ec5ba809383",
+    "short": "GDeath"
+  },
+  "A.BIN:5ebc4": {
+    "en": "L. Heal All",
+    "sha": "5a0aa53abdee6ce4cefcdcf9a04eff75504e53f09e7b91ebdd0950273c2f84db",
+    "short": "LHealA"
+  },
+  "A.BIN:5ebd8": {
+    "en": "E. Heal",
+    "sha": "a84c216db94961e63ae3d48071d084605a72d7968d7933a5717dfa93e6b48926",
+    "short": "EHeal"
+  },
+  "A.BIN:5ebec": {
+    "en": "E. Charge",
+    "sha": "3e280cd8773c69d8ed7ec44b424a37bd59f96807cf59e6fb601f256f78338155",
+    "short": "ECharge"
+  },
+  "A.BIN:5ec00": {
+    "en": "Warp Stone",
+    "sha": "c6b1a321528c6634785f3cc7f682551e16099411f2ca7ecc453d33f87fe4d82a",
+    "short": "WarpGem"
+  },
+  "A.BIN:5ec14": {
+    "en": "Master's Hand",
+    "sha": "e576b1f4fd4342a56be5c10096b58b421ac2c727e34c6c55281c3452f77759d8",
+    "short": "MHand"
+  },
+  "A.BIN:5ec28": {
+    "en": "Miracle Stone",
+    "sha": "687e16958058b5c33e0063644bf9716f9510c37eac0e62b3d977683262e42f57",
+    "short": "Miracle"
+  },
+  "A.BIN:5ec3c": {
+    "en": "Gaia Stone",
+    "sha": "0d734d25757283c3857a3e64911a07db60f7abae236c81eeab0dd6ac4fb5466b",
+    "short": "GaiaGem"
+  },
+  "A.BIN:5ec50": {
+    "en": "Bronze Ankh",
+    "sha": "4f4ef01ff6d57cc93630582fcc05357063ee854a1a3327386861ba39b0d9811b",
+    "short": "BrzAnkh"
+  },
+  "A.BIN:5ec64": {
+    "en": "Silver Ankh",
+    "sha": "6670e86834ec4efb62123032aa5ea1a190982b7edc7fe86e91c5cf959c09dec1",
+    "short": "SlvAnkh"
+  },
+  "A.BIN:5ec78": {
+    "en": "Gold Ankh",
+    "sha": "ef6492cac515ab63b493b66588107aeadc44cc0d0fd8ca682459fbf991990452",
+    "short": "GoldAnkh"
+  },
+  "A.BIN:5ec8c": {
+    "en": "Platinum Ankh",
+    "sha": "8fc7e8cb3db2463a4019815aa78575ac36999df29bdeac4469955bb05696724d",
+    "short": "PtAnkh"
+  },
+  "A.BIN:5eca0": {
+    "en": "Wisdom Seed",
+    "sha": "74724c573abc9659ee0c41c67eef7a6a1347f2705a61580c3d58b5aa7d0d2deb",
+    "short": "WisSeed"
+  },
+  "A.BIN:5ecb4": {
+    "en": "Wisdom Fruit",
+    "sha": "8b4ba3e13adf699b83d432155d303514513f95f742d49dd4b54b1b790bc069a6",
+    "short": "WisFruit"
+  },
+  "A.BIN:5ecc8": {
+    "en": "Life Herb",
+    "sha": "2ff740bf69501564ed26cc37d105d53ee8c9014b56032787806df74d3a4429db",
+    "short": "LifeHerb"
+  },
+  "A.BIN:5ecdc": {
+    "en": "Life Seed",
+    "sha": "a977ad8f2604efea1594ef3243fbfd1495d6798f6e8e87a848eed09303f250ec",
+    "short": "LifeSeed"
+  },
+  "A.BIN:5ecf0": {
+    "en": "Life Water",
+    "sha": "77a988dc167e9111d2dc6572c818d5e1eaf3fd45e614f0038140e1576e588cb7",
+    "short": "LifeDew"
+  },
+  "A.BIN:5ed04": {
+    "en": "Life Fruit",
+    "sha": "e53382c2762eff6f754870a5713562a01682484c51e7c56dea0b7a206ac069fd",
+    "short": "LifeFrt"
+  },
+  "A.BIN:5ed18": {
+    "en": "Magic Ring",
+    "sha": "7a8519b5bd1ae2c022e6b426c484ee511460e1e8d8100bdf21ee016f28af2c62",
+    "short": "MagRing"
+  },
+  "A.BIN:5ed2c": {
+    "en": "Star Ring",
+    "sha": "29d21443e6661d783e9b759d3f7f40bbbd8f785db0f830921e28320285193f51",
+    "short": "StarRing"
+  },
+  "A.BIN:5ed40": {
+    "en": "Shining Ring",
+    "sha": "4f2b570060e24d480b07a60fe3d000743b40decc209d69a289d43ae548e7a053",
+    "short": "GlowRing"
+  },
+  "A.BIN:5ed54": {
+    "en": "Wind Seed",
+    "sha": "c35ce9b3ff09360e5a563055c7f9f4e87600f5ddcc6f46ba8c0b532e3bba960d",
+    "short": "WindSeed"
+  },
+  "A.BIN:5ed68": {
+    "en": "Silver Sword",
+    "sha": "2b12a757a9eef0d05f2a1513dfb92a60ffb70de07b7285b5612f5a99518a6ea0",
+    "short": "SlvSwd"
+  },
+  "A.BIN:5ed7c": {
+    "en": "Gold Sword",
+    "sha": "4e27a38c2e2f3f66cbd2de377f6c04d80bdfcb2a2ba558ce895b29553d54b548",
+    "short": "GoldSwd"
+  },
+  "A.BIN:5ed90": {
+    "en": "Platinum Sword",
+    "sha": "c8ce48cf4df69722c069fa5558152f034e29b3769a8679f0443e79a399869fef",
+    "short": "PlatSwd"
+  },
+  "A.BIN:5eda4": {
+    "en": "Master Sword",
+    "sha": "9d0162a379a0e2a53230151fa5ae823413cfa1250e675245dc48f7ba52ca75a8",
+    "short": "MstrSwd"
+  },
+  "A.BIN:5edb8": {
+    "en": "Sword of Gaia",
+    "sha": "7500bb9451b740fd8846309b9eb6c57b9da5136207d364acc5643aba4bd4ba36",
+    "short": "GaiaSwd"
+  },
+  "A.BIN:5edcc": {
+    "en": "Star Bow",
+    "sha": "76df3aded3fa4d873c34ade84a44fd8ab20b31b9b56b65af8df366747cd15aaa",
+    "short": "StarBow"
+  },
+  "A.BIN:5ede0": {
+    "en": "Jewel Bow",
+    "sha": "cab3b08d756be410bfeac2887d8fe024398224610daeec5857929a63b8e19459",
+    "short": "JewelBow"
+  },
+  "A.BIN:5edf4": {
+    "en": "Master Bow",
+    "sha": "47c9db75ad512d61e069b225aa3ba76a93014ff524cb33cc4df6d04ac464b861",
+    "short": "MstrBow"
+  },
+  "A.BIN:5ee08": {
+    "en": "Star Wand",
+    "sha": "8804e80d011bafa6e676072153b8ef99e9cbf798101ca83aef361d7d38953657",
+    "short": "StarWand"
+  },
+  "A.BIN:5ee1c": {
+    "en": "Magic Wand",
+    "sha": "9a386decf9b1c2126e00d6f7c88d89b6419917487b37d3eb75702fa34e1de604",
+    "short": "MagWand"
+  },
+  "A.BIN:5ee30": {
+    "en": "Master Wand",
+    "sha": "5599f526d9e026106f40403218f82b2af299896fbec60ea9365f20d913641285",
+    "short": "MWand"
+  },
+  "A.BIN:5ee44": {
+    "en": "Strong Arm",
+    "sha": "eb1bd70e60cc159acc1270166a7cd124908e1606a906178c0cd3f3653988504d",
+    "short": "StrArm"
+  },
+  "A.BIN:5ee58": {
+    "en": "Impact Arm",
+    "sha": "84fa0ed4557cbd9e6a1b3a4d76bb3b6afcca10a848ef77e6480136eb551c89a9",
+    "short": "ImpArm"
+  },
+  "A.BIN:5ee6c": {
+    "en": "Rainbow Arm",
+    "sha": "21325829bcd7036a5db92caa6550c2b878245fe2395360f43fce046e85b0da0e",
+    "short": "RbowArm"
+  },
+  "A.BIN:5ee80": {
+    "en": "Master Arm",
+    "sha": "564849361f2cf67490a8c23c93b5ab854ad7898d4ff546f344e73f016dcf7a86",
+    "short": "MstrArm"
+  },
+  "A.BIN:5ee94": {
+    "en": "Speed Boots",
+    "sha": "029b543a721f7adbc7cda6e728b646a348b5e635f41fa0e6dcf5f38cf562e1e2",
+    "short": "SpBoots"
+  },
+  "A.BIN:5eea8": {
+    "en": "Warp Ring",
+    "sha": "afe0aefd5d17964594a01aa03f40aab27859d56557de81c431c6a01bb6f8dc18",
+    "short": "WarpRing"
+  },
+  "A.BIN:5eebc": {
+    "en": "Wing Ring",
+    "sha": "b3447bab147819fdb6382e78e1620a7a3730afb3bdd23fd501f8a8037e70e98b",
+    "short": "WingRing"
+  },
+  "A.BIN:5eeec": {
+    "en": "Warlock",
+    "sha": "11aad58a900595f45414f7ff1be2d673e9659efc8d89b67aec35db7012e56721"
+  },
+  "A.BIN:5ef00": {
+    "en": "Necromancer",
+    "sha": "a66e498c65d621267d977c1287cafde02fda945313b8f8d08fc2d70941e03c9e"
+  },
+  "A.BIN:5ef14": {
+    "en": "Summoner",
+    "sha": "29ac9168a4c6689390012f98379669a6616653d430df34e3ffaf85197c35d295"
+  },
+  "A.BIN:5ef28": {
+    "en": "Soldier",
+    "sha": "40b680c7648f3aa6684858e61fe90a85551a7d5fd68a05c6314d4493edb97048"
+  },
+  "A.BIN:5ef3c": {
+    "en": "Fighter",
+    "sha": "0f1f79eca1b7ae80eba1c91673e2b7f769dbe5d1b05648bcd59fb88e2abe4788"
+  },
+  "A.BIN:5ef50": {
+    "en": "Knight",
+    "sha": "c7af857094d8591f29ced558508fe263c764c5571aa34a5b615cf4ee73ee433a"
+  },
+  "A.BIN:5ef64": {
+    "en": "Paladin",
+    "sha": "3264717aaa8c141416115c0fb7f6dd5691d1384414493a3ea96ff8f343870211"
+  },
+  "A.BIN:5ef78": {
+    "en": "Dragon Slayer",
+    "sha": "bb9137dcf6906f43efc03e3a082043fbcb0bc6541c2f407a063a1a67c9ab0236"
+  },
+  "A.BIN:5ef8c": {
+    "en": "Swordsman",
+    "sha": "397a387dd9c2a64afa13e12b933aeb77a43e8f256cbf76f17ffb2b38a1bc6ae2"
+  },
+  "A.BIN:5efa0": {
+    "en": "Samurai",
+    "sha": "fa8a56a1adfdea3ae48fcb331c11055a1f7132e8a5f159fa18f7d1de970e613d"
+  },
+  "A.BIN:5efb4": {
+    "en": "Thief",
+    "sha": "85ff2d9767a05c54a5fae6e8856aef364cc7bc6ed6bd498872d78dfe3a9f2f03"
+  },
+  "A.BIN:5efc8": {
+    "en": "Ninja",
+    "sha": "f16bc15e014ffb4035138f680526c9e31cf03a7997b319a00fef029f2f31801c"
+  },
+  "A.BIN:5efdc": {
+    "en": "Dragon Knight",
+    "sha": "7572e1d28e52ab54202624f0b02849cfc92f709a969bcaf493ffbf2f624cbc41"
+  },
+  "A.BIN:5eff0": {
+    "en": "Barbarian",
+    "sha": "38a4896377f39f1f3dad5a8a22049331ce97eaefbd003db1f347edb0608f9d5f"
+  },
+  "A.BIN:5f004": {
+    "en": "Berserker",
+    "sha": "3f16682d0d0cf676dfec3c4b673f5a6b878623b88f7b14b057875398ce0c3c60"
+  },
+  "A.BIN:5f018": {
+    "en": "Death Knight",
+    "sha": "448f498d2d77eba4eb667483b9b4f7bd2afe464ee40e8c56e550bffade65cf3d"
+  },
+  "A.BIN:5f02c": {
+    "en": "Destroyer",
+    "sha": "b476b0c3983167436ee944239103c409fba78948382a0c3149967040eaf6acbe"
+  },
+  "A.BIN:5f040": {
+    "en": "Magician",
+    "sha": "7b757e54efe7a54f33264e324ed4282296c17daf4932cb052ba6e1ed8e217df9"
+  },
+  "A.BIN:5f054": {
+    "en": "Shaman",
+    "sha": "570741d38aeb74a28b41c9103cd21f826a11d63b932ee3b31521bd634406e016"
+  },
+  "A.BIN:5f068": {
+    "en": "Wizard",
+    "sha": "90db013ecb9591ab789ac2f0d11919b5bced7e8c3cdbac52033217b0d8ebc1a7"
+  },
+  "A.BIN:5f07c": {
+    "en": "High Wizard",
+    "sha": "3b116ae0b3457f710237e881ce432e673ee71037c71eb853bcb67934fbeac5b5"
+  },
+  "A.BIN:5f090": {
+    "en": "Lich",
+    "sha": "c6045dba16ff8a52a2cb743bac74cc2a75b490a81757b9718ba20d3c3d557246"
+  },
+  "A.BIN:5f0a4": {
+    "en": "Ancient",
+    "sha": "2e639c165c669ee5d748fc8a8145f106a786bbb52a177282d84623165c66f828"
+  },
+  "A.BIN:5f0b8": {
+    "en": "Priest",
+    "sha": "f7cc3ac833334184c12806055e0d357541988240ae2352248c5010222ecbcb9c"
+  },
+  "A.BIN:5f0cc": {
+    "en": "Monk",
+    "sha": "9c5ba449b558e41b4c642e1dea5e84dd5d0c2f6137581a8a426c49b90a520f88"
+  },
+  "A.BIN:5f0e0": {
+    "en": "Lord",
+    "sha": "fd05d26df363b85a077f669bd523bb33e26c6c0104c5f97d1fd868ba8819879d"
+  },
+  "A.BIN:5f0f4": {
+    "en": "Sorcerer",
+    "sha": "d7e497cf433afd2fabfb77965203ad6c66c09a2e884b4d3e410a4d74b530c8d0"
+  },
+  "A.BIN:5f108": {
+    "en": "Amazon",
+    "sha": "8ef831939ed3a55e1e964fd155d7ffece67c3996039b1233210585a0e6d1e09a"
+  },
+  "A.BIN:5f11c": {
+    "en": "Lady Knight",
+    "sha": "1b64349dd85f639765eeb8d9330c87bc6200cb1f13e61c7fdd6806ea2ffa8e4d"
+  },
+  "A.BIN:5f130": {
+    "en": "Valkyrie",
+    "sha": "19abcad5a451f2e61b1c82d39d97d021565f9d3662a430f842907f7a7697a6bc"
+  },
+  "A.BIN:5f144": {
+    "en": "Freya",
+    "sha": "ce311c3545066f621f0b0b58a6994b28a6516097d75360e5d3b38398c3463630"
+  },
+  "A.BIN:5f158": {
+    "en": "Witch",
+    "sha": "e3018718555f3ea4b67a5c8b1515ac77811ea909e03739ad365467883efe2796"
+  },
+  "A.BIN:5f16c": {
+    "en": "Mage",
+    "sha": "3afc18b650a31e8a643aeed902a6d6f6373d7e407a841109a933aa312f1db15c"
+  },
+  "A.BIN:5f180": {
+    "en": "Mystic",
+    "sha": "beb2e1c24b5e59613e6143f583428c00cac0a6dfa556b84fe98c6577e755f8a1"
+  },
+  "A.BIN:5f194": {
+    "en": "Bishop",
+    "sha": "17c62722c9efc4372e273740d5fc06365305c8e04feb2947ab57a3ab303ba608"
+  },
+  "A.BIN:5f1a8": {
+    "en": "Sister",
+    "sha": "fe80ac605f8149486527481a85bef2f7dc98c55b3114a4ca0fd48bc1e976019d"
+  },
+  "A.BIN:5f1bc": {
+    "en": "Priestess",
+    "sha": "adb887c1cfcc89044a92f645a74560175262cc1bcf1863846a52654518695895"
+  },
+  "A.BIN:5f1d0": {
+    "en": "Cleric",
+    "sha": "bd27d00b41c4dcde805cbf9181365a58106a33b12e6cdfd65a7c7be11b6d33d1"
+  },
+  "A.BIN:5f1e4": {
+    "en": "Gremlin",
+    "sha": "714751d20df00c24a74c10a41974507b0500f6d44ffcec8f4dd0f46fced18e4b"
+  },
+  "A.BIN:5f1f8": {
+    "en": "Demon",
+    "sha": "88440d681291f4d9261e25bcde10d211d291a5df93d3b609fe5e1b4d753e45c7"
+  },
+  "A.BIN:5f20c": {
+    "en": "Lesser Demon",
+    "sha": "f09677210b8e7916df80f17a586d6d468ede3081caa7e38c942501cdc4c7be39"
+  },
+  "A.BIN:5f220": {
+    "en": "Greater Demon",
+    "sha": "25fc692ed5465cfd57c39ce52c4f756fd540418e0253474089e74688f43fd013"
+  },
+  "A.BIN:5f234": {
+    "en": "Lucifer",
+    "sha": "1d9f49a76435c873b606d58a30e1a5c30cfbfb5b5e209722b891e2dfc13600e6"
+  },
+  "A.BIN:5f248": {
+    "en": "Gargoyle",
+    "sha": "d61d825f6ac5c17ad673a2d5f46d5d181d5df90a71ffa003eac91c5116a73c7c"
+  },
+  "A.BIN:5f25c": {
+    "en": "Angel",
+    "sha": "2c6c03048b768684e8fa675c14c6a4e943b6afc00297e5541faa62aa214a8001"
+  },
+  "A.BIN:5f270": {
+    "en": "Archangel",
+    "sha": "83f64c8c9677e956103c8c800a2a1519d679593e9d124ebe992b86445fe13a8e"
+  },
+  "A.BIN:5f284": {
+    "en": "Cherub",
+    "sha": "61224d5b278a05235ef28aa1d549d39b45cdcba36bf7e17a7b7d864b61296e18"
+  },
+  "A.BIN:5f298": {
+    "en": "Seraph",
+    "sha": "b3027ef0bfb4a2682331421d96c8b208365055fa79e61b0131b21d5d01ee8e6f"
+  },
+  "A.BIN:5f2ac": {
+    "en": "Michael",
+    "sha": "aa51fe75d85d490ef8056445cf3a05f4b46efed1cec4d92b9942c362edb4d70d"
+  },
+  "A.BIN:5f2c0": {
+    "en": "Angel Knight",
+    "sha": "5abb852113ae0d4a8037504d3fdee7b25f5f809dc49a7112852cfa9ed61773ca"
+  },
+  "A.BIN:5f2d4": {
+    "en": "Elf",
+    "sha": "74395a388f4aa3ac2f76d957c9eaf16f6207c7898c2807b213f838294bf6fef9"
+  },
+  "A.BIN:5f2e8": {
+    "en": "High Elf",
+    "sha": "266330a65bb91c481571abfa23ccc85e6949d396a6c4e28c79282fc609adfacc"
+  },
+  "A.BIN:5f2fc": {
+    "en": "Master Elf",
+    "sha": "aeda0ca0bb683a63a4ac0a22dba5b4ee698c55eb17cb917ce5ee0518aa030cc3"
+  },
+  "A.BIN:5f310": {
+    "en": "Dark Elf",
+    "sha": "a5fff385d95621881fa7e5e362536b067ccb3b564ca6b6ebda458d4ab82f5165"
+  },
+  "A.BIN:5f324": {
+    "en": "Death Dark Elf",
+    "sha": "c3ebf19413d77f5c837b07a56fc5a0c18578cba5e03d066b4cd264c449d160f6"
+  },
+  "A.BIN:5f338": {
+    "en": "Elf Lord",
+    "sha": "23bb5ebc3099019ffa2f6a1608e36851c6c0e83839fc9efd10d1dbdf82974978"
+  },
+  "A.BIN:5f34c": {
+    "en": "Fairy",
+    "sha": "ccce12c1fe7834d70b322ac350769551005c5794ea73609bf56690882a58c7f4"
+  },
+  "A.BIN:5f360": {
+    "en": "Pixie",
+    "sha": "ec62fe9145a203821c31169b3fbf83bc5e7d1a83955dee3da92c62a30bdc46f6"
+  },
+  "A.BIN:5f374": {
+    "en": "Sylph",
+    "sha": "4bf4e70df8871f3d6e6a05a32e1ff0ae7a7ab333443f8c5370163bf96b928495"
+  },
+  "A.BIN:5f388": {
+    "en": "Sylpher",
+    "sha": "61d046d27725280495b03290b5bdd0d6da48a1543b8e0010e29e23da0214f50a"
+  },
+  "A.BIN:5f39c": {
+    "en": "Sprite",
+    "sha": "e3a24df3ea84001da2add25f47be9d7ba5d0c4106e1d034110ae7af7b9c13800"
+  },
+  "A.BIN:5f3b0": {
+    "en": "Troll",
+    "sha": "697d7c59b94bdae333f57800b64b3165bb0bd103c50b31fff2eeb90f4616f491"
+  },
+  "A.BIN:5f3c4": {
+    "en": "Giant",
+    "sha": "e014af487bf1c2d430025dc35b813409839c2f397545290f2f89450678f1d692"
+  },
+  "A.BIN:5f3d8": {
+    "en": "Cyclops",
+    "sha": "3ab5e8bf77b60171cd0f1d02451da877a3f79e33b5ad8b711a1f0a9667648ff9"
+  },
+  "A.BIN:5f3ec": {
+    "en": "Colossus",
+    "sha": "7c5351eb6333be2551d1f55c0acf9fc7e78110622a1e261e2fba9ec5f4b76abe"
+  },
+  "A.BIN:5f400": {
+    "en": "Frost Gigas",
+    "sha": "ec8ad700e2a767cff51d231acd674226e875198bbc33a868be51127a791a3118"
+  },
+  "A.BIN:5f414": {
+    "en": "Ice Colossus",
+    "sha": "3a2d2d497821dae473883b04728f81d6ef25f9b0a349b93cadbc296d5ce39fa5"
+  },
+  "A.BIN:5f428": {
+    "en": "Unicorn",
+    "sha": "d8a9ca8fb582eb199aefdf93e04903918a6ded304c4719c904e2588305fc1f74"
+  },
+  "A.BIN:5f43c": {
+    "en": "Pegasus",
+    "sha": "c04745f70193e3b5d108632dfdb427d30d84108d6c0d137a836e0f74287957dd"
+  },
+  "A.BIN:5f450": {
+    "en": "Griffin",
+    "sha": "ff80e9255bd98e26186dd33f9ac563f26e7f1c47f030f02eab2dd48371b27de1"
+  },
+  "A.BIN:5f464": {
+    "en": "Hippogriff",
+    "sha": "fc74a1a8ce40ab04cf3d21afadce8244c84e2de6098da8e50231c7bb6ca161c2"
+  },
+  "A.BIN:5f478": {
+    "en": "Roc",
+    "sha": "7227d5483797ec1ff999b261824f1f10d79862cea376c3ad79d9b3996c425b11"
+  },
+  "A.BIN:5f48c": {
+    "en": "Firebird",
+    "sha": "5b53da5ba7276c994e748c368e3f25d09cb17c7029b33e8f6a677eaf244bf263"
+  },
+  "A.BIN:5f4a0": {
+    "en": "Phoenix",
+    "sha": "8c3235481dbc20db988e5111bd8b902453c333f6685931adc868669bc31dcfb9"
+  },
+  "A.BIN:5f4b4": {
+    "en": "Thunderbird",
+    "sha": "a4ae1458e874545c58de325eee2ff2e2338cb3c183577803bcf682c3f0a500b4"
+  },
+  "A.BIN:5f4c8": {
+    "en": "Cockatrice",
+    "sha": "9a4f4c5a982391dd64139d794cbbfd8e53bce97d5be925c8998185a8b341de7d"
+  },
+  "A.BIN:5f4dc": {
+    "en": "Hellhound",
+    "sha": "ff49df31235b438f7fca5e3b1470afab78bb974e9c2f19a029956140286477a5"
+  },
+  "A.BIN:5f4f0": {
+    "en": "Barghest",
+    "sha": "a3c392c5cf1f76395125fd40457e3eeeb08215847cd38e653ad3e13c38117e53"
+  },
+  "A.BIN:5f504": {
+    "en": "Cerberus",
+    "sha": "0712c1aa120f02ee450724bbe1a516c6808aefc01f36ed183f91a43acc5fe7fb"
+  },
+  "A.BIN:5f518": {
+    "en": "Werewolf",
+    "sha": "8693c02051d8742545742d169d8789eb69229b1c276650eeafbe9902659366a4"
+  },
+  "A.BIN:5f52c": {
+    "en": "Ghost",
+    "sha": "4f1c7927e82e94962e2ddad652628d4aa8506245442c81fa737cf5bce57f3eac"
+  },
+  "A.BIN:5f540": {
+    "en": "Shadow",
+    "sha": "e8834d06bac83f9da15c5f2a3386ae9cd1b0a1bcfa9fb1acc6e53e200a708ae4"
+  },
+  "A.BIN:5f554": {
+    "en": "Wraith",
+    "sha": "db70882a2e3aa5684f7e3f93d820bd3936fcefe09e97573f5132fb5b9089964f"
+  },
+  "A.BIN:5f568": {
+    "en": "Phantom",
+    "sha": "7f2f4f686d7d67ac26a28c62634c257bb6f5f619713c19e1587ea0c1e7058b16"
+  },
+  "A.BIN:5f57c": {
+    "en": "Specter",
+    "sha": "f0eb4a3101a26f90b223abddde660878058087e2ad9c42b0b8aadc30d1952b37"
+  },
+  "A.BIN:5f590": {
+    "en": "Dark Wraith",
+    "sha": "3a49c2a2262711c5de3b24cb71c0992e319a0eb5dac2c05a458e15afff86683b"
+  },
+  "A.BIN:5f5a4": {
+    "en": "Banshee",
+    "sha": "0050c6d6597521903696b134f9a8f6c76ad1743dd0657f551185d107a41943fc"
+  },
+  "A.BIN:5f5b8": {
+    "en": "Vampire",
+    "sha": "b6ee418b0f22d5ba19e6d9a06043a46f7b17ebcaa9d7ea6d8a309505b8df9e4c"
+  },
+  "A.BIN:5f5cc": {
+    "en": "Succubus",
+    "sha": "542961befb5a3f45748623e68fdbe2a357eafaccc1fe52e4d0c9c6934da447c2"
+  },
+  "A.BIN:5f5e0": {
+    "en": "Djinn",
+    "sha": "2cd0d26987cf126a62c91c7db258f56d543891888fa9206848f761310b4ad2b5"
+  },
+  "A.BIN:5f5f4": {
+    "en": "Ifrit",
+    "sha": "49dde3982ef100cc0545cf4e26574d656f53989a98172a46503af07e5a95b97f"
+  },
+  "A.BIN:5f608": {
+    "en": "Skeleton",
+    "sha": "422911a7fde283ef90dd7d8e27240f11d33661bf1852b3550046913efba0faa4"
+  },
+  "A.BIN:5f61c": {
+    "en": "Zombie",
+    "sha": "5aaa9196cf65aa41228e216ebfe14b965637cd150ddbafbb033c4ff1465d9888"
+  },
+  "A.BIN:5f630": {
+    "en": "Mummy",
+    "sha": "65d0e97983802177ab9d4c99586c346fddc215bffaef7090833c86204cc59774"
+  },
+  "A.BIN:5f644": {
+    "en": "Dragoneer",
+    "sha": "b9d183692ebe416eab2294ea00e171dc10bc6a5d84d87ade8d9a7eafbef21fe4"
+  },
+  "A.BIN:5f658": {
+    "en": "Salamander",
+    "sha": "46e90ec2b6ef9257cd1ada5541a9838245a4d2d18cea5d4bb0fd1dcda01abb34"
+  },
+  "A.BIN:5f66c": {
+    "en": "Fire Dragon",
+    "sha": "e49b46a95b5ff0f5df0fa62c2c5d3d3816b00bf7c2002aebc2e00fff5eeedec8"
+  },
+  "A.BIN:5f680": {
+    "en": "Death Dragon",
+    "sha": "a3198afdfa40f2cdcf4fdffe22a29f67dd1e326579930878416732d4e1ce17c0"
+  },
+  "A.BIN:5f694": {
+    "en": "Tiamat",
+    "sha": "46812258160d0cac09328010665efdbe371bbb4065344d2bb9510664b2c53741"
+  },
+  "A.BIN:5f6a8": {
+    "en": "Wyrm",
+    "sha": "1f1de827d11f7218aa48fc82260d7886fdebb59184aa447b7c42092dca21c2b7"
+  },
+  "A.BIN:5f6bc": {
+    "en": "Wyvern",
+    "sha": "0818bdd7f5f158438038e08bea5f9b8064fe8598b297a534cc237765e39a6163"
+  },
+  "A.BIN:5f6d0": {
+    "en": "Lindworm",
+    "sha": "86f62ff63931dd20b106dad8b57c6498eadd5a2029802f488c26e91780d2b781"
+  },
+  "A.BIN:5f6e4": {
+    "en": "Bahamut",
+    "sha": "b525f20f383062cdef4be9363dedca1e0e81bb41334dd62939c4569f843940f4"
+  },
+  "A.BIN:5f6f8": {
+    "en": "Naga",
+    "sha": "998549a73f50432c91349cd8f939b09038e9fe0397eb22afb3871063be3bc508"
+  },
+  "A.BIN:5f70c": {
+    "en": "Kirin",
+    "sha": "b8771ef68b92d3c3dcbffc5386b12a2cde2db14a1d60c340b55d3c67ddf9a98f"
+  },
+  "A.BIN:5f720": {
+    "en": "Tianlong",
+    "sha": "793e18b30fd89b0147c670151f61bb16c765a0ec75cb6834344a40123a8b1e04"
+  },
+  "A.BIN:5f734": {
+    "en": "Lizardman",
+    "sha": "9ee48162e13099ea7c0e8dbd18a0dedc095d5ccf2cdb72d06f317a5676cd3c64"
+  },
+  "A.BIN:5f748": {
+    "en": "King Dragon",
+    "sha": "3e5db89a327f70f48155f95fad7673ac8bed5b048bc3a3b69288901af1f7df16"
+  },
+  "A.BIN:5f75c": {
+    "en": "Serpent",
+    "sha": "858174a690e1a6d7e30350ff5377885f915a565c5e765d7c98518d7ef937ae50"
+  },
+  "A.BIN:5f770": {
+    "en": "Sea Dragon",
+    "sha": "58b193abe924dd5bbe295f2c6ab6925b041a1347b4990092d647e0b171d8852a"
+  },
+  "A.BIN:5f784": {
+    "en": "Hydra",
+    "sha": "f15a5ccc5b6e870bcd1bfa11897f1cce641896df01741025e8dc1ecd12f7b786"
+  },
+  "A.BIN:5f798": {
+    "en": "Leviathan",
+    "sha": "621cb9963f87e24eddd4e9491eb9beee9b42deb85d1afc77f4057d2d67a6e248"
+  },
+  "A.BIN:5f7ac": {
+    "en": "Yamata no Orochi",
+    "sha": "f7f116b4e978909505e3fa6652dbc95995a885cbde8741e970b0a5bab313b5fc"
+  },
+  "A.BIN:5f7c0": {
+    "en": "Octopus",
+    "sha": "e1cd011f008680a9be46ae314dc520baeedb9400d0a7e3d08666cb4b21530268"
+  },
+  "A.BIN:5f7d4": {
+    "en": "Tentacles",
+    "sha": "7e4cf0658fa8c58d981c2a406003eda6fd30c3c0f5b6e10381888e5278af9811"
+  },
+  "A.BIN:5f7e8": {
+    "en": "Lusca",
+    "sha": "5cb1064bbcd926d20d90613855ac53e23d308ecb15b34e4f9431988f93033d5c"
+  },
+  "A.BIN:5f7fc": {
+    "en": "Kraken",
+    "sha": "d1c9b4d923b5c04c70a74bb802ad15974fec01f9d0c31d8c96530e1e6775337b"
+  },
+  "A.BIN:5f810": {
+    "en": "Mermaid",
+    "sha": "7e6a5571361d04a655d629d766810ae695d7bba743c32b5a8983689110090f8e"
+  },
+  "A.BIN:5f824": {
+    "en": "Nereid",
+    "sha": "aeeee40b9fec53e055bfac61f31ec54a41cfcf88d6e48115d46e003b03ecf4cf"
+  },
+  "A.BIN:5f838": {
+    "en": "Siren",
+    "sha": "bb55e45bd4eae2ab601c5b5ed6cfe41ac3170ae88e0a07e97578ee6a1e794183"
+  },
+  "A.BIN:5f84c": {
+    "en": "Harpy",
+    "sha": "5d1b03afa2bd0b916ba888cbb3e7f3cc2c08456bd907860c795a8f4e49afe4b5"
+  },
+  "A.BIN:5f860": {
+    "en": "Peryton",
+    "sha": "21df21af4ada6e78150b868ea77873f7fea66838d7c30c9ce36e995dbeeb106c"
+  },
+  "A.BIN:5f874": {
+    "en": "Chimera",
+    "sha": "1a165cbd7088c6523e15c8fcc241197e36c492634febef3b9af6269c3c47e42a"
+  },
+  "A.BIN:5f888": {
+    "en": "Manticore",
+    "sha": "27cdc8a7a13b6177907619325423527e6ffb6e5ee0c2b621b0cc3aacef783cbb"
+  },
+  "A.BIN:5f89c": {
+    "en": "Sphinx",
+    "sha": "c59b3633b31e2a6bdd249a947380032fa89b7bf83cfee7a64d88847d0c4ca982"
+  },
+  "A.BIN:5f8b0": {
+    "en": "Minotaur",
+    "sha": "b19c1fbd9f8459a50115ae817813decd3b8dfdd3dd89b04c24d85c158add1505"
+  },
+  "A.BIN:5f8c4": {
+    "en": "Kobold",
+    "sha": "90614c8469fdf7c3e9de9b2b16e9f51496677f824e65e624fb96ce3fd758b29a"
+  },
+  "A.BIN:5f8d8": {
+    "en": "Goblin",
+    "sha": "764c0bc74f4b10a8b8add3f2e75c8a514a4588137666f3aa7b9eb4068bcb2e6c"
+  },
+  "A.BIN:5f8ec": {
+    "en": "Orc",
+    "sha": "8bdea097cf95bd6f112dbf7036d3b96ddb09713b6e750720e002b110c48d8c4d"
+  },
+  "A.BIN:5f900": {
+    "en": "Yasha",
+    "sha": "86cd089eaae3ff7aadeb84d28500ddc9600060eb9673a1b08cb3ed0974534b1d"
+  },
+  "A.BIN:5f914": {
+    "en": "Golem",
+    "sha": "ef8dcce7a072418efd606dd91afa68560d866fd8e611810885a03d44b8c8d8f2"
+  },
+  "A.BIN:5f928": {
+    "en": "Asura",
+    "sha": "b4f5bdf58958a7a960a4fd283cd1bf7c5f67ffe9d573d333212d43230b68d2bb"
+  },
+  "A.BIN:5f93c": {
+    "en": "Buster Crab",
+    "sha": "186ce541ad31e3836eedc054c97b973a3c26f9bc5120bc37485416cee44e0d5c"
+  },
+  "A.BIN:5f950": {
+    "en": "Megalodon",
+    "sha": "883414f459f98b5cbb7eb3332c24e6f42ab2133210b283c150c21af2e9a100f2"
+  },
+  "A.BIN:5f964": {
+    "en": "Slime",
+    "sha": "f3e5ae929ecadf2f44f36bc1d0faa722a8b49aeb8007f7fe0affbb281cd98994"
+  },
+  "A.BIN:5f978": {
+    "en": "Manta",
+    "sha": "3e98c28a44cdbf5f8cbbf72e182788ede1438d486394f1a887ac2e12d04c9843"
+  },
+  "A.BIN:5f98c": {
+    "en": "Justice",
+    "sha": "08bc35e20506171ca36772245b1f30b042d0461d7210b8b1aa0ba5c851178615"
+  },
+  "A.BIN:5f9a0": {
+    "en": "Shadow Master",
+    "sha": "b8b55a5297de700e43c3cfdb9db94d3292c573c808f4811faa9a2bd0e39e8baf"
+  },
+  "A.BIN:5f9b4": {
+    "en": "Fortuner",
+    "sha": "ac784c6c86372d53323cb8fc500e3cd6873893c795eda73fb24fa924121b7c05"
+  },
+  "A.BIN:5f9c8": {
+    "en": "Gaia",
+    "sha": "8572e2bbbe497457eb8ba00974555b46e0b657448b0936629a2b0837a1337344"
+  },
+  "A.BIN:5f9dc": {
+    "en": "Monster",
+    "sha": "1c716e35ac9884597b8ba8e372e35660e5f752753e538b813dc1bc39d31c23e9"
+  },
+  "A.BIN:5cf54": {
+    "en": "Master's Eye",
+    "sha": "6872d0a306a38ff2f0853688792d894564788b3973f5920c390dcf9c1d04aa42"
+  },
+  "A.BIN:5cf68": {
+    "en": "Sage's Staff",
+    "sha": "1f6eb6ab288f64d5e11240fa941424debfe1751e92e2cc147a17575468d732f0"
+  },
+  "A.BIN:5cf7c": {
+    "en": "Sage's Ring",
+    "sha": "c5d86671154f244f1da76222698430bfd59973cb3c9255781f5455799b604613"
+  },
+  "A.BIN:5cf90": {
+    "en": "Sage's Bracelet",
+    "sha": "8f5de7f3337f5e3572f199c9cdd790a2fb158fdb0d17a23a57aabf3e4c3db758"
+  },
+  "A.BIN:5cfa4": {
+    "en": "Sage's Seal",
+    "sha": "07204a808fc6f768daca4353fd90aa9faff8090059bb63af03980380459a72d7"
+  },
+  "A.BIN:5cfb8": {
+    "en": "Melt",
+    "sha": "506045c7d0d01eafcc3e11d2d6ee288e5d89a75f1e0c86db3bebb93afb72ddfc"
+  },
+  "A.BIN:5cfcc": {
+    "en": "Meltdown",
+    "sha": "8f413b84081cf14368d8247cad5334fbd69318e386d53932b398d1ce7b5925ed"
+  },
+  "A.BIN:5cfe0": {
+    "en": "Big Quake",
+    "sha": "86c66ef7275d1288bb8b677ef915dc7f7133a3eb6f5d75ace8c3a0859ac4ed7c"
+  },
+  "A.BIN:5cff4": {
+    "en": "Mind Storm",
+    "sha": "9c88613df4fbeb82193a7cc9f23a5bfbf69efbfe8bd29c2006288ec700556500"
+  },
+  "A.BIN:5d008": {
+    "en": "Fog",
+    "sha": "5c722afb6339bb1ac632dac1a243f699609d57984a5295285247dfcac5767d6b"
+  },
+  "A.BIN:5d01c": {
+    "en": "Black Cloud",
+    "sha": "baa54e600a98eec28c94b79a7890570cbb8146d9796ddf121e00a45c39842531"
+  },
+  "A.BIN:5d030": {
+    "en": "Dreamer's Eye",
+    "sha": "f318d27b702a1e3ad7669ec3c880fff351a50c68b333245dc4ec3012c7cb1315"
+  },
+  "A.BIN:5d044": {
+    "en": "Giga Death",
+    "sha": "94bbcfab587da36c0633aa92a499355691c1d6b7f64af88684d2e35b99a63d76"
+  },
+  "A.BIN:5d058": {
+    "en": "L. Heal All",
+    "sha": "64ddfc55060920b2e6b9233cdc7a6f05e9f3781056db5b2989bea348c4b0c6f9"
+  },
+  "A.BIN:5d06c": {
+    "en": "E. Heal",
+    "sha": "800b931f74a812b4681b9f8f72f5f64cd34948e87f08ad47ad92ba01438b2028"
+  },
+  "A.BIN:5d080": {
+    "en": "E. Charge",
+    "sha": "ee88c6aacc4ed2fdfc2fda9b7688a865498ed5401ea4389952ab880b0458e8c4"
+  },
+  "A.BIN:5d094": {
+    "en": "Warp Stone",
+    "sha": "7a91ec952a1912b880a544377b3df43f15dee2d266e1eda34dbd5613c87da1d4"
+  },
+  "A.BIN:5d0a8": {
+    "en": "Shadow Hand",
+    "sha": "83d395599c9a3362f404859f89f77027786da27eea8294c02ff36ae4931f7f99"
+  },
+  "A.BIN:5d0bc": {
+    "en": "Master's Hand",
+    "sha": "329862f1423b7d35098db237826a79d08688e7654668999ab4adc7a082f80458"
+  },
+  "A.BIN:5d0d0": {
+    "en": "Miracle Stone",
+    "sha": "688000d30510799e43ad1b9c34e4b81387ff302c29b40691b41b2681ab0c4406"
+  },
+  "A.BIN:5d0e4": {
+    "en": "Gaia Stone",
+    "sha": "e4a724869c9a9ba7469b0e88c8dbc2fc910c49b140fb44a55cbfbc44d9ad17f3"
+  },
+  "A.BIN:5d0f8": {
+    "en": "Bronze Ankh",
+    "sha": "f3b757c72e84850d22840c90b95d17a6f186bcafd9e7e094b51f8d609a002e0b"
+  },
+  "A.BIN:5d10c": {
+    "en": "Silver Ankh",
+    "sha": "a4318489cc62f4e723f1030e35390ac3974c661b24f1f44f349270786408bff2"
+  },
+  "A.BIN:5d120": {
+    "en": "Gold Ankh",
+    "sha": "949f341f04fa1b1bd399ba0cc6080bcbdaddf63e65355faa7347b6cdef3e7e4f"
+  },
+  "A.BIN:5d134": {
+    "en": "Platinum Ankh",
+    "sha": "f89f191411139554d940289af70a919eff15da70a4f4d3021b5bc7841f76ce93"
+  },
+  "A.BIN:5d148": {
+    "en": "Wisdom Seed",
+    "sha": "8dfbcc4838070f74d0db903f604e0a601e87115541c721328afb8d555af3f4dd"
+  },
+  "A.BIN:5d15c": {
+    "en": "Wisdom Fruit",
+    "sha": "cd8b120bfe7619676b86cea5ccf224558689a2f85b7861b17a332da4c994eaf1"
+  },
+  "A.BIN:5d170": {
+    "en": "Life Herb",
+    "sha": "002d4dbe622b511f8bef527d2e713ce74626228392ca6f880be8e454e47ccfe4"
+  },
+  "A.BIN:5d184": {
+    "en": "Life Seed",
+    "sha": "54e6ce9c0c4bf038b37a8006aa421c57079c1358d3ed3d4f45e9b2b3d8fec9af"
+  },
+  "A.BIN:5d198": {
+    "en": "Life Water",
+    "sha": "2d2d7045559b201ecf4200ca40dfe150e58fe18ac968a5cfacae7857959ecdf1"
+  },
+  "A.BIN:5d1ac": {
+    "en": "Life Fruit",
+    "sha": "c3d967a912997d9b6f99201e87bb469d49083ab679b138f6d0dad148c952350e"
+  },
+  "A.BIN:5d1c0": {
+    "en": "Magic Ring",
+    "sha": "4055fcf55c979a5b2e7179df4a9d681891384a6a295e115ae17eff2d365915c7"
+  },
+  "A.BIN:5d1d4": {
+    "en": "Star Ring",
+    "sha": "9c9689981d0b0fc868a4afd764cc355639460451cb78e2a09e2c4fb0ae7bd54f"
+  },
+  "A.BIN:5d1e8": {
+    "en": "Shining Ring",
+    "sha": "05c4bdea57eb4059ec997135641351a7ca4d8e4c9fa930f94819610cc4abc60b"
+  },
+  "A.BIN:5d1fc": {
+    "en": "Wind Seed",
+    "sha": "de82e2b5b8ee80f3692a37f8b526b31031ba750cda4858da419c6362be8fb762"
+  },
+  "A.BIN:5d210": {
+    "en": "Silver Sword",
+    "sha": "a8d94cce5712f61e99e296e7f2d1cfe9be2e8d9d501f416f4ee3cb85f28cd002"
+  },
+  "A.BIN:5d224": {
+    "en": "Gold Sword",
+    "sha": "9a2957641518d6645fba7d3af7e8022623de0f5065e037555e36ebb9f30bd62c"
+  },
+  "A.BIN:5d238": {
+    "en": "Platinum Sword",
+    "sha": "17ab1d4fa0c8c4b9123d4ca5eb75a608464b1a55d6728c0f8b7bc0e5010e2df8"
+  },
+  "A.BIN:5d24c": {
+    "en": "Master Sword",
+    "sha": "77449cc289a1859ebe8ea0bd8b814ba4234e4949f7d18db45e0c4430fafc64a7"
+  },
+  "A.BIN:5d260": {
+    "en": "Sword of Gaia",
+    "sha": "cbfe7bac5a49557ae0a4816a9885833574229a04588933e2b517de4ed803364d"
+  },
+  "A.BIN:5d274": {
+    "en": "Star Bow",
+    "sha": "39aa9e1b41db302f342b445620461dd20b0b9fdc739de26a9fd4d98387fb8272"
+  },
+  "A.BIN:5d288": {
+    "en": "Jewel Bow",
+    "sha": "f12f8a275f739427f1e3b95b1192443d7ecb4139284dfa8dcddb7981cb67e646"
+  },
+  "A.BIN:5d29c": {
+    "en": "Master Bow",
+    "sha": "47bf7ccf070c9f4e44f38b443591e7ea871174748fc73e183b9d3cf640f31e58"
+  },
+  "A.BIN:5d2b0": {
+    "en": "Star Wand",
+    "sha": "47e4c2dd51ec5bf61c738d2fa94c2821291cf797d9f60c88aafa76929aa435c1"
+  },
+  "A.BIN:5d2c4": {
+    "en": "Magic Wand",
+    "sha": "dfec10aaab17025f471835b483af8c21041657a397b4d375f7cb389d572900f2"
+  },
+  "A.BIN:5d2d8": {
+    "en": "Master Wand",
+    "sha": "3a787585319e3d5097293ab7949a21606e33cb1fa4390721661536f351370a4b"
+  },
+  "A.BIN:5d2ec": {
+    "en": "Shield",
+    "sha": "503cde0b7f0736f1c3118ad250db7d0ddac60d9e547143d8bad69705a84dfde1"
+  },
+  "A.BIN:5d300": {
+    "en": "High Shield",
+    "sha": "4c6e7e139b71385484a077b40765bfe19eda0e0408995d7c7a882fe3a3dedf18"
+  },
+  "A.BIN:5d314": {
+    "en": "Master Shield",
+    "sha": "956b0b00615a4a90651e4ffd7fefcde261b9a929d9909766e18009645fa035ce"
+  },
+  "A.BIN:5d328": {
+    "en": "Strong Arm",
+    "sha": "18c5ee6ad6bb458b213966dca2cb2cfbacf4f075985e6721541a845e29edbf5f"
+  },
+  "A.BIN:5d33c": {
+    "en": "Impact Arm",
+    "sha": "9251aacdff64471aef3c7de080fda1d7e5524f99256cc6ade91c8ba9ee3fcb1d"
+  },
+  "A.BIN:5d350": {
+    "en": "Rainbow Arm",
+    "sha": "1e1f3721df60b71c43ed190fe360e1dd8e6765b6a0240106d83719fcd6aca89a"
+  },
+  "A.BIN:5d364": {
+    "en": "Master Arm",
+    "sha": "7dbc83ca9272efb12c48be4b0b070f091850e65ee77548def2e1a078e25419f0"
+  },
+  "A.BIN:5d378": {
+    "en": "Speed Boots",
+    "sha": "ccdf4d12b8824eaf8fc69de2dbfc6be342db4210f0a3a499574388225fb22398"
+  },
+  "A.BIN:5d38c": {
+    "en": "Warp Ring",
+    "sha": "84d5dd9dff1eb64459bb396ceb78dd9efefc5f15978226391a715f68e6154278"
+  },
+  "A.BIN:5d3a0": {
+    "en": "Wing Ring",
+    "sha": "f65a265de679b83d89c5208309620fc62a63f6f3b3792b3a277e77a9fc6fce58"
+  },
+  "A.BIN:5d3b4": {
+    "en": "Items",
+    "sha": "3093f696f13ce30fb67ecbbc70a4f214f791bcb73371a64401013483e17da95f"
+  },
+  "A.BIN:5c5b8": {
+    "en": "Choose a slot%to save in.",
+    "sha": "5d3f3caf07fde93ea6e661a087b45bf9e9261aa4c74971f903f8eb21e52b8675"
+  },
+  "A.BIN:5c5f0": {
+    "en": "Choose a save%to load.",
+    "sha": "0ae86c698e13def5ce007d1ee61d4ab02b70bcb2b7d7355600fba72477b7ca61"
+  },
+  "A.BIN:5c628": {
+    "en": "Choose a squad%to load.",
+    "sha": "68db102f636217e1e83a0d357f555477fefb199d4a4303e0647b20642d41abea"
+  },
+  "A.BIN:5c668": {
+    "en": "Choose data%to save.",
+    "sha": "09775d7689bd1f99c76d20975ae7e314c65d5a3e4167e888a90beb0ef68bff29"
+  },
+  "A.BIN:5c6b4": {
+    "en": "Choose a map%to play.",
+    "sha": "9cacb987f2f457ee42ecfa1e07d766be413f750a77d8f9bfdb9fd5d8e8d4a4f4"
+  },
+  "A.BIN:5c6e8": {
+    "en": "Choose a map%to edit.",
+    "sha": "b5ccc7eb7ba02b1b8b7f7cce3174e11072bbcf59a8b567a793e05b43d1560e4c"
+  },
+  "A.BIN:5c720": {
+    "en": "There are no blue towers.",
+    "sha": "a759cbfec9328c6163d9cbec79c441d3b02f685f2fcc2712a359e7c296740fc0"
+  },
+  "A.BIN:5c744": {
+    "en": "Choose a blue tower.",
+    "sha": "763bab61c4c3d02ab933d1836459e92e01f274b3eb33293547b825ed03b2f921"
+  },
+  "A.BIN:5c774": {
+    "en": "Victory!",
+    "sha": "69fb19cd6a829efbfae303a5ac2d024c7123dc262025a1670fca51b5bde8d75f"
+  },
+  "A.BIN:5c798": {
+    "en": "Your army was wiped out.",
+    "sha": "bb7d58ee95f7d5ee709329a045953f2c82ec63d7ca5fc6dbfb2a32aaf6ac7bbe"
+  },
+  "A.BIN:5c7bc": {
+    "en": "Blue wins!",
+    "sha": "7716e8d2e42e2c6d1c463ac72226a61ce1a9c9f1cf23a14ae992f69a4212ebe9"
+  },
+  "A.BIN:5c7dc": {
+    "en": "Black wins!",
+    "sha": "881670ad5f6a712b20b621c809b1009c383439cdc0e2f32a889cf726705ffaf0"
+  },
+  "A.BIN:5c7fc": {
+    "en": "Yellow wins!",
+    "sha": "8c2ddbf070cbffea5a5b43fd435af9fac220cf5cd667e988f8b88e6bbce4df61"
+  },
+  "A.BIN:5c81c": {
+    "en": "Red wins!",
+    "sha": "0d01326a9d72aee0c3d40e76ed3ac7e669ff603da3379b4fac9bf8f62665a1ef"
+  },
+  "A.BIN:5c83c": {
+    "en": "Map loaded.",
+    "sha": "ff3474edcaffe257d7699dfbe74840b7fd810dbde84c27d0da265e58b25ee3dc"
+  },
+  "A.BIN:5c860": {
+    "en": "Map saved.",
+    "sha": "8de00d0992c9743e79b38210c183ddb247c137c13a9d8a44d8e744e16e4e094f"
+  },
+  "A.BIN:5c884": {
+    "en": "Action?~Resume~Quit",
+    "sha": "8ceaa4bc294d905ce270d46b9b0b340d45dca5b13e2e9d19dfb0fc70946ad634"
+  },
+  "A.BIN:5c8a8": {
+    "en": "Phase changed.",
+    "sha": "afa72e11056058ebc860e7ade35b0c03e85f32359fc35c76667e7ebcad9d7c4b"
+  },
+  "A.BIN:5c8cc": {
+    "en": "Turn over.",
+    "sha": "e12878412597483022af195e82f726f3e8874239344fb1e2304bf84acf5c1de4"
+  },
+  "A.BIN:5c8f0": {
+    "en": "End phase?~Yes~No",
+    "sha": "179330055d1a8889c5f71086b7f2f6c10887cf397b395d3c2a28c437cedbae55"
+  },
+  "A.BIN:5c914": {
+    "en": "Fuse?~Yes~No",
+    "sha": "449a3ef1692a1b8fbbafb4cb6d9ce7663b4f39c57f6dcbbbb0d1e903c4ed2bca"
+  },
+  "A.BIN:5c938": {
+    "en": "Hidden tower found!",
+    "sha": "885a141c280b88757c34dcbdd329efbab77b156af81b13f90f46c5bf636ebd9b"
+  },
+  "A.BIN:5c95c": {
+    "en": "Captured!",
+    "sha": "718485fff64eb57cfba81e02b48d787518892a76bf7d4b166f64acdd283c03f0"
+  },
+  "A.BIN:5c984": {
+    "en": " found!",
+    "sha": "27f2ca41da4a3936b59f6a9aba9e0dda9e45d7cf1c8d603fe1fc304207ad0ac7"
+  },
+  "A.BIN:5c994": {
+    "en": " defeated!",
+    "sha": "acba3d03130279ae5b3278faa0e51d71361b15cbf2654964e2120300eadf23fa"
+  },
+  "A.BIN:5c9a4": {
+    "en": "#000 EXP gained!",
+    "sha": "df20b0a94dbfc88a4e2dd5b888ddf8a7045d3a648d7b441581ec08d73d5682cc"
+  },
+  "A.BIN:5c9c8": {
+    "en": "Level up!",
+    "sha": "495c496193b2eb9fe137377293885d6952477f9729d9700e9bd04738d819cf28"
+  },
+  "A.BIN:5c9d8": {
+    "en": "Level#00 reached!",
+    "sha": "532835e87e6edc2342188252639272c3e53dd82cb82be798492f6539c6455ebf"
+  },
+  "A.BIN:5c9fc": {
+    "en": "Level#0 reached!",
+    "sha": "fa0fe575bb59a75134e03730d1750aaa2d1c5892843cefb23217d06dcdfa770b"
+  },
+  "A.BIN:5ca20": {
+    "en": "Evolve?~Yes~No",
+    "sha": "3a56dfa60da6e5c26d82545d100689eccd9a9e43b29f1030b8b4166c6dfdd6f0"
+  },
+  "A.BIN:5ca44": {
+    "en": " evolved!",
+    "sha": "19d5515fc8c46f81b81874aefce223414fc4faaca970877f7d92aaddd5482235"
+  },
+  "A.BIN:5ca54": {
+    "en": "Not enough control.",
+    "sha": "fa0750deb0a5cc85da822ca3fa2b54cc79fa75184337a4fec5fdf99489f77250"
+  },
+  "A.BIN:5ca78": {
+    "en": "Summon only at towers.",
+    "sha": "925046694cd4b789f6815a46d868792887ee22f01b6034a7b40961f78020741c"
+  },
+  "A.BIN:5ca9c": {
+    "en": "No monsters to summon.",
+    "sha": "090f2956123c20f86954ea9e7deb1f5c2e70c83a3a65f7d5f41a3d0cb857348e"
+  },
+  "A.BIN:5cac0": {
+    "en": "Summon limit reached (40).",
+    "sha": "cdee897fe7cf384a0d0ec3e76d534d2e27aac2a7bbf4509d0221c0724b9530e9"
+  },
+  "A.BIN:5cae4": {
+    "en": "Summon limit reached (20).",
+    "sha": "f4dbc8355fdb9a25df8e9c554b9d94100cebbafdd7947c7d52d102dc872ecdad"
+  },
+  "A.BIN:5cb08": {
+    "en": "No room to summon.",
+    "sha": "1286bc3bb2a9aa15528917cdb80b10699c704f1179c2718e6b2be84a55561067"
+  },
+  "A.BIN:5cb2c": {
+    "en": "You have no items.",
+    "sha": "3f26de346c9e10fdd695cc97007bf3238a22ccf77a40dbf059077c332f9ad73c"
+  },
+  "A.BIN:5cb50": {
+    "en": "Unit limit reached (40).",
+    "sha": "e2f72b9f147a9273027e7971acf80b26fe1e12cc5df4d2bdee644565ca9777a5"
+  },
+  "A.BIN:5cb74": {
+    "en": "Unit limit reached (20).",
+    "sha": "c6fe4aa30c5b5f558c5312dc942d1df02fffdf89eef9f41d8119ed31c2b24a77"
+  },
+  "A.BIN:5cb98": {
+    "en": "No room to deploy.",
+    "sha": "437f8dc238bbdfcc37a8c69ac69a38f048977b0e7a2a80fa80388075cdc22cb2"
+  },
+  "A.BIN:5cbbc": {
+    "en": "No monsters to deploy.",
+    "sha": "22ec17339d8a474fc74ebe8783ef124f56dd77f03d8d40ffd48d986a17ad1ab5"
+  },
+  "A.BIN:5cbe0": {
+    "en": "Deploy only at towers.",
+    "sha": "bef171da1f9fe88493bbc3a8ff05672a604fd02d0a49dea322d2ea3f201e3371"
+  },
+  "A.BIN:5cc30": {
+    "en": "This unit holds an item.",
+    "sha": "d4635056a7993c3a18d5ee6d38a75872eaf0acefed6e0a2689b65b37d4e93298"
+  },
+  "A.BIN:5cc5c": {
+    "en": "Action?~Save~Load",
+    "sha": "12f6a03b15c606de9d94c2a8446dd3eb0e89aaeee82023fdd6ffb36dd470f29c"
+  },
+  "A.BIN:5cce4": {
+    "en": "No save slots available.",
+    "sha": "ebcb7a9bc601565bda195a3f56fb9221e8f72df9dad635903cca1bb193ac225e"
+  },
+  "A.BIN:5cd08": {
+    "en": "No saved data.",
+    "sha": "1d5f4be6c4a82c96fd151e31da33cefa8fa66a1ae6e21564920e9f1906012789"
+  },
+  "A.BIN:5cd4c": {
+    "en": "Remove unwanted units.",
+    "sha": "54f1fc78c32f81d0d492e15d475c8da9930571afc06602e98468bd796e5ec418"
+  },
+  "A.BIN:5cdd4": {
+    "en": "Fusion succeeded!",
+    "sha": "4b696cf1bfe8f74e591a8b78d10f7897163416254ee7244067c62ed5ba68f445"
+  },
+  "A.BIN:5cdf8": {
+    "en": "Fusion failed!",
+    "sha": "04e1f787a6bc34d5e1b49bcca99f5f5450a4369f8bf638e6e39f5b88af1011e4"
+  },
+  "A.BIN:5ce1c": {
+    "en": " formed!",
+    "sha": "d1ff6008bbe7afbcb6f51ec6febd9f4d33a2acc92d21d0731b12fb6cbd510743"
+  },
+  "A.BIN:5ce2c": {
+    "en": "Too few towers.",
+    "sha": "0a3b0109e67c3ffb7d8e54b744ab736507d2858814b3e070c31af47a8629000d"
+  },
+  "A.BIN:5ce50": {
+    "en": "Choose Player 1's tower.",
+    "sha": "fa49ed126e5c8dac25a0776cfe4713238a8aded5daac38b133c12f1ad4a84c21"
+  },
+  "A.BIN:5ce74": {
+    "en": "Confirm?~Yes~No",
+    "sha": "d5fa0090012d0a369025edec9da697dbf7603f5d30197d8c4b1c0ca2a81cb927"
+  },
+  "A.BIN:5ce98": {
+    "en": "Choose Player 2's tower.",
+    "sha": "92be7f658e9968aca30331adaf8f39e99541f03618213ff47b02d309a2794817"
+  },
+  "A.BIN:5cebc": {
+    "en": "VS limit is 20 units each.",
+    "sha": "ab140c7aa9342f9c44a2d4b32452e623265c0efebe1c85b75da0aebd0589f573"
+  },
+  "A.BIN:5cee0": {
+    "en": "Reduce squad to 20 or fewer.",
+    "sha": "87fe5acefebe4d2079b4232c4173a1d6515e3bd6a49e1f0e89cbe935fea0dab7"
+  },
+  "A.BIN:5cf04": {
+    "en": "Saving data...%Keep the power on.",
+    "sha": "65490ccd57ba46180b4673b91124a79b0587e38a0115e218434b28ed24948761"
+  },
+  "A.BIN:5fddc": {
+    "en": "Pick monster",
+    "sha": "3bc58eb0a26516d56a56c8927c8865919afa7ecda3c067e5473cfcf87a8cde9e"
+  },
+  "A.BIN:5fdec": {
+    "en": "Move to",
+    "sha": "40e698321a133e603a75da4c2dd7a5668ad448e1d8c71b1dce7c409d7ea24938"
+  },
+  "A.BIN:5fdfc": {
+    "en": "Pick target",
+    "sha": "de95d6e00c95abc15a03d17215167f5034e237438a6d992e85a3d7904126ee3e"
+  },
+  "A.BIN:5fe0c": {
+    "en": "Pick attack",
+    "sha": "80487a98584e96357b7955a0dac6c2ab0585e7fc37ebecfca0dfa87f274db6ee"
+  },
+  "A.BIN:5fe1c": {
+    "en": "M Icon",
+    "sha": "27d37ba81ea82ad3a49a366c917b904bb7345d0df6536747b964d52fa8713fb2"
+  },
+  "A.BIN:5fe2c": {
+    "en": "Summon",
+    "sha": "46a226d92aeb473aea6f9f70ef746ce550d9cfc6c9a7fbcd73c9b7667a487869"
+  },
+  "A.BIN:5fe3c": {
+    "en": "Pick item",
+    "sha": "8ee8b28fa8849675ab475a07a70ffd2cdf2588f0a57c80ca20eaf4e9313bfd67"
+  },
+  "A.BIN:5fe4c": {
+    "en": "High Magic",
+    "sha": "a66aca3404c3721f7568985c48255b9c122b09c3307c3636d016d38991e8093c"
+  },
+  "A.BIN:5fe58": {
+    "en": "Deploy",
+    "sha": "e660eed0fb829ec993d0656788c2b4060e61a64f35ccaafe06e5efa754c55160"
+  },
+  "A.BIN:5fe68": {
+    "en": "Summon at",
+    "sha": "6f775f4ca853fb3019d054737fd8b587b3cb5f40deccae6227f79dcc108008bd"
+  },
+  "A.BIN:5fe78": {
+    "en": "Deploy at",
+    "sha": "70b31070fafc7ef927fcff6797d1ff128aed2e37fd84481f9bf62b1e1620933f"
+  },
+  "A.BIN:5fe88": {
+    "en": "Pick spell",
+    "sha": "2847b968ffcd2ab2618925de122ddc492f83aac11f34a6d47a226e3c64315fbf"
+  },
+  "A.BIN:5fe94": {
+    "en": "P Icon",
+    "sha": "e8b7c86e89f8d73f17286fe99bc47f663641abf573a61522bc8ce5b286795975"
+  },
+  "A.BIN:5fea4": {
+    "en": "Squad",
+    "sha": "4b811b5457553fc15e026a36bafb95ac653cbd7966d08e97e9699dcb06535ec8"
+  },
+  "A.BIN:5feac": {
+    "en": "Save / Load",
+    "sha": "3266a5c8d89558d8829e25a46487a8211599805cc3dafee9d50a6d8840503c0d"
+  },
+  "A.BIN:5febc": {
+    "en": "Charts",
+    "sha": "ddd9544e359f56bde95ad320cc992fc81ed2081d267ea3cde728b1cfa7dd97d9"
+  },
+  "A.BIN:5fec8": {
+    "en": "Options",
+    "sha": "a90ab79a754a73af092281989d28c1ed2949d6f4f05542a06d749f2b010c0f4e"
+  },
+  "A.BIN:5fed4": {
+    "en": "Warp to",
+    "sha": "5a6f43789c1d72c1be84064502fd84960ccd226eb2a0e725264164811025f78a"
+  },
+  "A.BIN:5fee4": {
+    "en": "Tower",
+    "sha": "05b271e024bd59df8f78c672d97cd0879e7598651e3aaf4d64f9b4cf350c1548"
+  },
+  "A.BIN:5feec": {
+    "en": "Blue's turn",
+    "sha": "630efa0b331c3997b2054a763b39b33b71c4b1275ae6e321b1f8379f7e0c8335"
+  },
+  "A.BIN:5fefc": {
+    "en": "Black's turn",
+    "sha": "03c6a25879c0fcec9faa6d7bbe1f1bc3fbb0a9e3d99f26ffbf0f91c46e437f34"
+  },
+  "A.BIN:5ff0c": {
+    "en": "Yellow's turn",
+    "sha": "037c29dd92cb8be1e579d18aa3774efd2910a0496560cd75e71a45d77124d37a"
+  },
+  "A.BIN:5ff1c": {
+    "en": "Red's turn",
+    "sha": "2f1947931985f053910daf0d3d20dd2124038b822a3a0076a9ff8a57cfc03850"
+  },
+  "A.BIN:5ff2c": {
+    "en": "Distribution%Base stats%Weapons%Evolution%Matchups%Movement%Terrain DEF",
+    "sha": "959220373c90ef6279b099afc774d7779a68e6945fa8c0fe0e6aa641371a6517"
+  },
+  "A.BIN:5ff9c": {
+    "en": "Summon anim. Off%",
+    "sha": "83a902fe9f13018065d3a08dd28312aabbb9414f2df30590561a8bd2112d23df"
+  },
+  "A.BIN:5ffb4": {
+    "en": "Summon anim. On%",
+    "sha": "ecbffdf1dc858b402a7e16efa9b77770acf2880982063111e78c9b15ecb16f0b"
+  },
+  "A.BIN:5ffcc": {
+    "en": "Deploy anim. Off%",
+    "sha": "533d4520525a58cdf5a2c46bbbf0623c08b2c408645163b6b287a65a5b6a785d"
+  },
+  "A.BIN:5ffe4": {
+    "en": "Deploy anim. On%",
+    "sha": "02e0c1d3884a47d4c86553d60148669c768a8a8686d56d4945d8f8cb2f2215f1"
+  },
+  "A.BIN:5fffc": {
+    "en": "Battle anim. Off%",
+    "sha": "b2dc86408ff962885ab728c86f2d38bbfbc2aa6094fcf1c48229b5da680d92ad"
+  },
+  "A.BIN:60014": {
+    "en": "Battle anim. On%",
+    "sha": "2ea09ca25a1e08bd19f6ae0b3a6e85c45c9fd91719336c158ffdc9026dc9ffd5"
+  },
+  "A.BIN:6002c": {
+    "en": "Evolve anim. Off%",
+    "sha": "23b51aebbfc3b466928c90606466c434bf53ccdd8fd4eedac2f072bc0e7977f2"
+  },
+  "A.BIN:60044": {
+    "en": "Evolve anim. On%",
+    "sha": "40f335ea24900647988ca2afcbd2d1fd9a4f419a828ede8699eb63733d8b99e6"
+  },
+  "A.BIN:6005c": {
+    "en": "Fusion anim. Off%",
+    "sha": "c8c48e845f1578cd57b1fd89c7adc5ace5dc9ff153d14b93df1b00c22dbd2bbb"
+  },
+  "A.BIN:60074": {
+    "en": "Fusion anim. On%",
+    "sha": "656328ec8d4e5f6ca78070fb921dab721f8254c9bb7f11971f641b37b4b9376b"
+  },
+  "A.BIN:6008c": {
+    "en": "Debug options%Scouting",
+    "sha": "0edd36a757d450ca6a92feb64edf49cbf1ebab33415194fcf2d9b3c0c87cc27d"
+  },
+  "A.BIN:600b0": {
+    "en": "Item set A%Item set B%Spell set A%Spell set B%Spell set C%",
+    "sha": "482ec0898253e6cfa6f3d1db627be24fb45e2478c7bba2ae8d06d0b3061973a2"
+  },
+  "A.BIN:60118": {
+    "en": "End game (win)%End game (loss)",
+    "sha": "122ee3b0fe96c6cd0b18e7b9df2f13401a22b474e021aded6ae67b416429d569"
+  },
+  "A.BIN:60140": {
+    "en": "Scout area On%",
+    "sha": "32878ca9a4097f471468b87df19c5648cc0ca9f3154991a59fbb0be922d0b28e"
+  },
+  "A.BIN:60158": {
+    "en": "Scout area Off%",
+    "sha": "e5a098b26bd8c808db9e3ca4fb30f666852ea34741ae7b2de735a8f36568863e"
+  },
+  "A.BIN:60170": {
+    "en": "Scout units On%",
+    "sha": "e161caf3ae09cd0f3e697e4aca844dbe2e2e6eac9e24327a9cd550d6b9adee92"
+  },
+  "A.BIN:60188": {
+    "en": "Scout units Off%",
+    "sha": "8b9d5f3dc665ec8ce1fb846ec27ef8d83f385b65a6f7d3f61181a6d50d275824"
+  },
+  "A.BIN:601a0": {
+    "en": "CPU moves On%",
+    "sha": "ea5e7a566bc633e64cbd74efc803a5d1e6c129c8584c468aeeda3e4da010f2f4"
+  },
+  "A.BIN:601b8": {
+    "en": "CPU moves Off%",
+    "sha": "8d4bab361e73bfad481a3bee46d60de3164a048489490ee327c7908710bdde12"
+  },
+  "A.BIN:601d0": {
+    "en": "Free%Free",
+    "sha": "71fdf7951d91e8a5e5a9d7acad8e54a4cd9016a00dc5d4dc0a85fad1cb7b3616"
+  },
+  "RESET.MES:00df4": {
+    "en": "Choose your Master",
+    "sha": "a07c9036f0a6ca0ec92c3c8a76f6e3ece5afd304718f6f6ffe1b4d2536f3736d"
+  },
+  "RESET.MES:00e17": {
+    "en": "Choose Player 1's Master",
+    "sha": "7a0f8e0eec79129f321d85ee72af56c2b61b56bfc1b8fb44aa731f86e77807cc"
+  },
+  "RESET.MES:00e3b": {
+    "en": "Choose Player 2's Master",
+    "sha": "4996b5b443e12a4ed13d95dc2f501718d9ab199d32eb4b5fe854eae45cad6f6b"
+  },
+  "OPEN.MES:0050e": {
+    "en": "Born of a human and a demon, she grew up hearing herself called cursed. From infancy she knew persecution and the hatred in every glance.|Mother wept as she sent me away to Gaia. She kept telling me how sorry she was...",
+    "sha": "c57102dc87b1f1d4ab08ac07e8bf6d2575bdb7e248b99f3ea51f14e2f42c80b4"
+  },
+  "OPEN.MES:005b1": {
+    "en": "\"I don't blame you, Mother... Just promise you won't forget me.\"",
+    "sha": "8863cc9bef58e11e7d0bf43adcfe71df2dc91f49576295ee70484a97c4c6a3d7"
+  },
+  "OPEN.MES:00606": {
+    "en": "Years passed. Those who saw her ageless beauty sang of the Goddess of Light and Creation. Those who hated and feared her called her the Goddess of Sorrow and War.",
+    "sha": "c3c622145326ddc5e07f469610d99b48b5b150eb21a05032a4230a1c49129556"
+  },
+  "OPEN.MES:0068a": {
+    "en": "Through the Gate of Rebirth, I have watched the world for centuries. Now a great change is upon us.|The trees wither. The air hangs still. The sylphs mourn the long war about to begin.",
+    "sha": "4e63dc0adf6bf0088b52f1e413751763cab98cf26cb2bdc4fdce66cd79dc9bb3"
+  },
+  "OPEN.MES:0072c": {
+    "en": "Guide me, Mother. Give me the strength to defeat my teacher, Gaia...",
+    "sha": "8285db3bce7d0edb0796d96a5d034bb6aeaec69c88c86c06cfe8f7c8c169e60e"
+  },
+  "OPEN.MES:0077f": {
+    "en": "In a nameless village in a nameless land, a woman made her living as a sage.|Her shop stood on the edge of the village. Its name was 7th Poor. Hers was Snoi.",
+    "sha": "f5822ffbaecf1e44120585f38d3c7e40f472c09bba657f865bfefcfbce979b09"
+  },
+  "OPEN.MES:00808": {
+    "en": "She was only in her mid-twenties, a young woman of wistful beauty and extraordinary gifts.|In time, people came to call her Fortuner, the Goddess of Fate.",
+    "sha": "a5f9596df2b4b3f2e4329e165d1505ab1269a26606aff9301eb6b02aea0e5a55"
+  },
+  "OPEN.MES:008ad": {
+    "en": "Word of her gifts spread. Today, another visitor comes to 7th Poor.",
+    "sha": "ee606f32730454dd2ed905381fee6d0f6f7ecc18ab6f04df622c1b11953b9d1d"
+  },
+  "OPEN.MES:00913": {
+    "en": "A young mage lay in utter darkness and silence. He searched his memory, only to find the same black void, the same silence.",
+    "sha": "ecc5d8a2b4b8ae5f962366b3e114504b20ff11618d1df636d9e36d589d8e60c6"
+  },
+  "OPEN.MES:00993": {
+    "en": "His heavy eyelids fell shut.|\"What am I?\"|Unsure even of his own existence, he reached for the faint, elusive threads of his past.",
+    "sha": "de76a079fb9f21efa2b316594ec4c5665d00ebc0f69941fb92a76556c833c616"
+  },
+  "OPEN.MES:00a0f": {
+    "en": "Deep in the darkness glimmered a speck of light. Something stirred within it.|\"What are you?\"|Slowly, the tiny spark drew nearer.",
+    "sha": "bee23d6bd8fb3c910219e92c853812eee55f1b3bed24973992f7f2076bc59797"
+  },
+  "OPEN.MES:00a92": {
+    "en": "As the light enveloped him, a name sprang to mind.|Gaia.|Of all his memories, that one word alone remained.",
+    "sha": "a217e59d13f238d495a4109200fe3195e9c9d69501790bea9fff31db268edbf6"
+  },
+  "OPEN.MES:00b0d": {
+    "en": "He opened his eyes. The silence had lifted. It was time to set out...",
+    "sha": "ee98985e1defd14dbd747282c6a36f27f8fb136a80376517d018b87ab216f413"
+  },
+  "OPEN.MES:00b69": {
+    "en": "...in search of his lost memories.",
+    "sha": "69f80c6fa018ccf18775ffe8725973ba0c1842b5a1c55ab5b9dcf71a368b53bc"
+  },
+  "OPEN.MES:00bad": {
+    "en": "Evil flourished in a world sunk in chaos. The people had grown corrupt. Hope had died in the eyes of the young. The old dreamed only of a quiet grave.|The Necromancer served Gaia, ruler of this world.",
+    "sha": "30c5e81ec2de534fbb6572c8e7fe4b7d4e2abd795cdd2d66b81b03407701257a"
+  },
+  "OPEN.MES:00c57": {
+    "en": "\"Master Gaia, please, hear me out!\"|It had struck out of the blue, like a sudden squall. He never saw it coming.",
+    "sha": "96c58e4ed7b30f7695bcf5c91059ed99603f94f7515f5a63cacb2bd22d4e393c"
+  },
+  "OPEN.MES:00ccc": {
+    "en": "A friend who had shared his quarters under Gaia had set a trap for him. Branded a traitor, he was driven from the land.",
+    "sha": "e34ffe610f3f7534a426623e8508171d2a0945a88554de3c685659daadea5e32"
+  },
+  "OPEN.MES:00d3f": {
+    "en": "\"I won't stand by and let them kill me. I'll live as I please. And if I can't clear my name...\"|Here on the blood-soaked plains, war alone had kept him clinging to life.",
+    "sha": "df3df2b9c9cb34b3265105b630098e52ff09629724ababefacf253637310beb3"
+  },
+  "OPEN.MES:00de2": {
+    "en": "For those who dwelt in darkness, battle was the only way to leave a mark on the world.|He plunged back into the fighting to clear his name and take revenge on the one who betrayed him.",
+    "sha": "ca9d358fa77d3c88210bd3e76588cfdddea611ec82d2fd506a7f7475aefca930"
+  },
+  "OPEN.MES:00e7a": {
+    "en": "And as he risked his life, a thrill of joy stole over him against his will. A smile even played about his lips...",
+    "sha": "371c74d2e4145e03b72ff5139d31d2ddc133869c2bd199c137dca8524cd75f60"
+  },
+  "OPEN.MES:00eeb": {
+    "en": "How long had it been? Cold as ice, pale blue moonlight pierced the endless night as if to herald the end of the world.|A breath of wind rippled the spring.",
+    "sha": "72f5842a59682964bdb3759ec26114de3d58162aa5e16dc232ecc8528cc7fe7b"
+  },
+  "OPEN.MES:00f83": {
+    "en": "A man stood alone.|\"What am I afraid of? Why am I even doing this?\"|He agonized over the questions, but no answer came.",
+    "sha": "2f18a4045982fc8055742688617e2ef057433205592bccc6d3c53ef82d2ec743"
+  },
+  "OPEN.MES:01007": {
+    "en": "\"Will you give me power? Can you really change who I am?\"",
+    "sha": "c426e252237732a8282f9f7cb9b15be3678f1cbdef66d3ce19852e638605775c"
+  },
+  "OPEN.MES:01061": {
+    "en": "He looked down. In the moonlight he could see the jet-black mask in his hands. A red jewel set in its brow shone with an eerie light.",
+    "sha": "3fa477e6a26e47acd192c1b9ba33d81f3eff1059a7a5fce5fcfc847badb38ea0"
+  },
+  "OPEN.MES:010eb": {
+    "en": "\"There's no turning back. It's the only choice I've got left.\"|As if in answer to his own questions, he raised the mask to his face.",
+    "sha": "bcee3f0b19fb31af1ea4a7a7f6b2c57174a4ce0782ec07a1de76f9469bca3aa3"
+  },
+  "OPEN.MES:01165": {
+    "en": "Suddenly the jewel blazed a dazzling violet-red. The mask flew to his face and clung there...|Light flooded the clearing. When it faded, the man was gone. So was the mask.",
+    "sha": "6855533fbcf01048ada5a6ace3586c9201150243c2a6a46aadc5006a11b06db6"
+  },
+  "OPEN.MES:01203": {
+    "en": "A gust swept past.|\"I am the Shadow Master! Harmit, sent from the dark!\"|Somewhere in the wind a voice seemed to echo. It sounded nothing like the man who had stood there moments before.",
+    "sha": "7337fbbb18876dc3d4fd8e984c4dcc5b8a3e08fe0cd9e3f50f6dccf5e430495b"
+  },
+  "OPEN.MES:012a4": {
+    "en": "Darkness settled once more, as though nothing had happened. Only one thing had changed. A crimson light danced across the water.",
+    "sha": "0726653ea7f50762e896328d5cbe34cde6b218e46d6bc374b5d9976d942c0c9c"
+  },
+  "OPEN.MES:0132c": {
+    "en": "Long ago, humans and demons lived in peace and plenty under a beautiful young princess. Her people hailed her as the Goddess of Love and Justice.",
+    "sha": "314f45a8bae676724c901ce42971886d163d6bd11b97b095bd4f1f0b300dbeff"
+  },
+  "OPEN.MES:0139f": {
+    "en": "He grew up there, an orphan. He knew neither parent, but his features spoke of both human and demon blood.|From boyhood he served at the princess's side. They grew up together, and the trust between them ripened into something very close to love.",
+    "sha": "549a9d16b351266022161e031fa1e04bcfe48de8d22f894de7eb759b6e9f0f41"
+  },
+  "OPEN.MES:01457": {
+    "en": "When war and chaos swept the world, their land was no exception. The two peoples turned on each other. The demons rose in rebellion against the human princess.",
+    "sha": "6fd90dd3c789fdf28209c8b7802bd2a5bc3041652eebe0a0d423568206cb8986"
+  },
+  "OPEN.MES:014df": {
+    "en": "He fought on against the demons for her sake. When he came to his senses, the castle before him was ablaze, staining the twilight red.|He had no idea how he had survived. All he could hear were her last words.",
+    "sha": "f6cc40504f05171af61b9ac8898db4950fe458ecb5d29da7b580d710bfc29643"
+  },
+  "OPEN.MES:01588": {
+    "en": "\"You must live. Always seek out what is right. Watch over this sorrowful world in my stead.\"|To him she was the Goddess of Love and Justice...",
+    "sha": "e2eb6d2c0fba4865c13165f9e430047b513f0339293e017d84e1ecdeded07177"
+  },
+  "OPEN.MES:01610": {
+    "en": "In her left hand the Goddess of Justice holds the scales in balance. In her right she bears the sword of justice...",
+    "sha": "7922bdf47c49199aac2a98d3b389d9fe8543a84f444b94bde44a92109aab828f"
+  },
+  "OPEN.MES:01677": {
+    "en": "Bereft of the woman he loved, he took the name Justice to carry on her will. He swore to fight on, to witness the future of this world and see it through to its end.",
+    "sha": "dce0d16db911d5f3f96e8b585ac51447c25ece1959001177f5444c5e1ebb134f"
+  },
+  "END.MES:002ea": {
+    "en": "The trees and grasses dance. The sylphs send a gentle breeze to brush my cheek.|In the dappled light, children sing with the birds. The elves quietly watch over them. Such warmth...",
+    "sha": "c8398f5e74ef580b0a66307e8ed6376c6799e7375d2aa4583483485e88fd0526"
+  },
+  "END.MES:00389": {
+    "en": "The world has changed since Gaia died. Why, then, does this unease still haunt me?|Gaia's last words echo in my ears...",
+    "sha": "ff4e77498f28b5f73bc7678236b5c45449ff78df86672a22f9684ac514ade785"
+  },
+  "END.MES:00400": {
+    "en": "\"Well done, I suppose, Summoner. Goddess of Sorrow and War... Destroy my body if you will. My spirit shall awaken another Gaia, and another after that...\"",
+    "sha": "4936060842f9ff6882e9d2ab514b254f871f0cf7d93717e65069762007765ee2"
+  },
+  "END.MES:0048c": {
+    "en": "Whatever the world thought of you, I loved you all the same. You were the first to show me love...",
+    "sha": "a05f4bc69ee6bf604f8fb3c3e69b09efc9814248706f402f47099bd364787bda"
+  },
+  "END.MES:00506": {
+    "en": "Even if the world does fall back into chaos as you foretold, the children born today will stand against others like you.",
+    "sha": "43bca91da9cf8361f9cadb0048e630fded14da92ab199aa7b82df804f4e14c9e"
+  },
+  "END.MES:00582": {
+    "en": "Until then I'll hold fast to the thread of the world's fate. Until new hope dawns...",
+    "sha": "19b0babd46fb257dcdfa943fbe454c0315e7a701fc752254d727536d90de8b7a"
+  },
+  "END.MES:005e6": {
+    "en": "\"Heh. My vision was right after all.\"",
+    "sha": "252b584b6c66733e1056984af9d9809afee72bc49bea4295b56bc2504f601304"
+  },
+  "END.MES:00630": {
+    "en": "She had known how it would end.|The sun was already sinking. In its dying light Snoi stood silent, stained red with the blood of others.",
+    "sha": "d3e984be72835ea8c7c798a15ce13b9b693f28f9a5138a18f66b1608d1e926d9"
+  },
+  "END.MES:006b8": {
+    "en": "\"No more nightmares, then. Surely my work is done...\"|Her right hand closed on the strange sword planted in the earth. She drove it through her body.",
+    "sha": "db072d52c49695ca5ac48b61da8a695e8af0a393358536ea410d6ef2dc3a9ea6"
+  },
+  "END.MES:00743": {
+    "en": "Red spray flecked her hands and face, then black engulfed her.|\"Ugh... This feeling... It's always like this just before I'm reborn. I can't die. Not even now... Why? Ah...\"",
+    "sha": "a01bb2ad6ba9939adc19b2197a993aa172c05fc185e3a3274fa425c48d053a9c"
+  },
+  "END.MES:007df": {
+    "en": "At last the long war was drawing to a close. The Warlock stood motionless beside the fallen Gaia. He remembered everything.|\"Gaia, my great teacher! Why... why take my memories?\"",
+    "sha": "bed72194a2a8e49dd054fcadb74b5f368c03806a41a6afb3daf7faa7bf6dd2b2"
+  },
+  "END.MES:00883": {
+    "en": "Slowly, Gaia spoke.|\"I killed all who rose against me, one by one. Even you, young as you were, had begun to pose a threat...\"|\"Master, all I wanted was to...\"",
+    "sha": "1f06e8c8cf61bbcf8e7ff7f72330bdc98a1b5c4161c43a9b96f6990bf91d43c5"
+  },
+  "END.MES:00914": {
+    "en": "\"Be warned, Warlock. You will become another Gaia. One by one, others will rise to threaten you... You too will live in fear of shadows you cannot see.\"",
+    "sha": "74182a30f3a468b9462fd034fa4fdaa611f082c37a5ca044f91a8cefc3e61216"
+  },
+  "END.MES:0099d": {
+    "en": "Gaia breathed his last.|\"I only wanted to be a little more like you, Father. No longer. I won't become what you were. No unseen shadow haunted you. It was your own shadow, your greed, that possessed you.\"",
+    "sha": "5d5ccfd443faaf0833e98e0669c4ee7f7314cc669722aebbafddffaa981471e2"
+  },
+  "END.MES:00a49": {
+    "en": "Two years later he succeeded his father and took the name Gaia...|For a time, there was peace.",
+    "sha": "c6553efb84988957f9fef7956a16fdd459231cbedff6a10f6ebd642fab2363c1"
+  },
+  "END.MES:00ab4": {
+    "en": "Yet deep darkness would engulf the world once more...|History repeats itself.",
+    "sha": "b2b7184a25fb39bbb574c5f87d744603547cef5a5c885a76c2708fb0750ce522"
+  },
+  "END.MES:00b10": {
+    "en": "\"After all that's happened, I doubt you'll hear my side of the story now.\"|Two men stood in a hall stained dark red.",
+    "sha": "217ba909b0238d49a963e6fc00889f0797c806c63e15513950779cd9f58238b2"
+  },
+  "END.MES:00b84": {
+    "en": "\"I was the one who set you up,\" the other man replied.|He was wounded and had only moments to live.",
+    "sha": "cbc1fb791d3e100b36dd3eeeb0a8b62ab20bd5d2813c76c86b43f771cff1f470"
+  },
+  "END.MES:00bf3": {
+    "en": "\"Why?!\"|The Necromancer rushed to his teacher's side, demanding an explanation. Gaia fixed hollow eyes on him and answered haltingly.",
+    "sha": "ca7e613f85a6cf8f59a6ec7a583d7c333ba4c3037192cda1ef029d2c29d87f00"
+  },
+  "END.MES:00c78": {
+    "en": "\"Someone else would have done it. You were a threat. So often I dreamed of this moment, falling at your hands. Is this a dream too? Time freezes... So this is death.|\"Beware. You too will fear your shadow, dread growing old and weak. The torment never ends... Heh... Ha ha ha!\"",
+    "sha": "705ec15cc0f453ddb1f39a70f0204869152ca710337201e9b561db3125ae0166"
+  },
+  "END.MES:00d66": {
+    "en": "Gaia died with a sinister smile.|\"Don't worry about me. I'll live as I please. You thought it was me you feared. You were wrong. You defeated yourself.\"",
+    "sha": "e72e6a1dc2ca9648f95b64240cc594eb70916f10cb80fe95e19b71fd61f23ff8"
+  },
+  "END.MES:00df8": {
+    "en": "After Gaia's death he set out for a distant land. Had he taken Gaia's warning to heart and fled for his own safety? Or did he mean to found a new kingdom?",
+    "sha": "916ee16a6e362dbde95d3c9866a2d377fb9361951496430b368992157ccb323c"
+  },
+  "END.MES:00e85": {
+    "en": "Only he knows. Had he been there to answer, he would have said, \"I live as I please.\"",
+    "sha": "36c4624f1215320aa16a90a13514c9f6ab951a9bccf8f6921a607457c946cb0d"
+  },
+  "END.MES:00eee": {
+    "en": "After the battle with Gaia, darkness sealed off the world. No leaves whispered in harmony with the wind. No birds sang. Human and monster alike had fallen silent.",
+    "sha": "4594b9dee1792a97822501bdad58599426fd9d5187d4492b69318b242878e6d6"
+  },
+  "END.MES:00f7f": {
+    "en": "Atop the tower a man surveyed the scene with satisfaction.|\"This world bores me now.\"|Neither the words nor the voice were his. It was as if the mask itself had spoken.",
+    "sha": "e2f9b44b2b84d46a7bd3f7706f31fee5d55db939fe5cb034e10d07d0e8398226"
+  },
+  "END.MES:01016": {
+    "en": "The Shadow Master was never the man. It was the mask, possessed of a will of its own.|As if proclaiming that will to the world, it blazed with light and vanished from his face.",
+    "sha": "bd8c645880750f2b2afe24ea71bda3d35248287fff3626f0dba2108758ee7765"
+  },
+  "END.MES:010ba": {
+    "en": "For an instant the flash revealed the man's face. His features bore a curious resemblance to Gaia's.",
+    "sha": "ae8d58944c8d375137480be535d4730f30cbc5e27c9265ca1355b52b67e07bee"
+  },
+  "END.MES:01128": {
+    "en": "\"I... Oh, no... What have I done?\"",
+    "sha": "304414265e1f054e8a2cc143254303532c77d19fae8085ef4d7fe4f981cfbdae"
+  },
+  "END.MES:01181": {
+    "en": "Before him stretched nothing but endless darkness.",
+    "sha": "90cbdec4a4121124cd7f5d346f31960308523bd5495d000497257d2b1ca053d9"
+  },
+  "END.MES:011d1": {
+    "en": "Gravely wounded and spent in body and soul, he had finally won a battle that seemed to last an eternity.|He had seen the world's strife through to its end. His life's work was done. Nothing held him here now.",
+    "sha": "816bd9256ebc731a912843657bf0a9b7d9878237f309dccf0ef0f2c00cc79181"
+  },
+  "END.MES:0127d": {
+    "en": "\"After so many days without a moment's peace, at last I can go to my princess...\"",
+    "sha": "cb0dcb7312718cf7e440b129753a144d7160660b024d905fb816dd9a5be87252"
+  },
+  "END.MES:012ee": {
+    "en": "Crimson drops trickled from beneath his armor. Alone at the very top of the castle, as if he had waited for this moment, he died as gently as a man falling asleep.",
+    "sha": "e6cd9b22f32b8523bae7ea140e861b091328885c692c0c36c6ed866bea39fb39"
+  },
+  "END.MES:0136a": {
+    "en": "With the victory of Justice, the age of chaos and war ended. Once again humans and demons lived side by side in peace.",
+    "sha": "f2ed12064ae8b667327f8492260433eb2221c3d9933ff48c3c21cf0efaba3fbd"
+  },
+  "START.MES:00274": {
+    "en": "Internal memory isn't ready.%It hasn't been initialized.%%Clear all records on the Saturn's memory management screen.",
+    "sha": "27ffc39b08d66c4d1857cdd9850fa14f63f06951d96003fa7651ce4a2a6b6ae1"
+  },
+  "START.MES:0035d": {
+    "en": "Hold L or R and press RESET to open the Saturn's memory manager.",
+    "sha": "da59c0d69f3b8bc6ddfbb0a1e38eaa4f958405d482fe372ae78db07f392dd176"
+  },
+  "START.MES:003e8": {
+    "en": "Cartridge memory isn't ready.%It hasn't been initialized.%%Clear all records on the Saturn's memory management screen.",
+    "sha": "4eddcee4569d3b36b50867bfee36888f8159466461d555eb93c144c4c97f831e"
+  },
+  "START.MES:004d7": {
+    "en": "Hold L or R and press RESET to open the Saturn's memory manager.",
+    "sha": "da59c0d69f3b8bc6ddfbb0a1e38eaa4f958405d482fe372ae78db07f392dd176"
+  },
+  "START.MES:0073f": {
+    "en": "Not enough internal memory.%%A new save requires%220 free blocks.",
+    "sha": "0c5ebbbff59357c00a870e6faf8fbc4a91ae9906a130d7d79a0433bf7f8f91ce"
+  },
+  "START.MES:0081d": {
+    "en": "If you start now, you can't%save to internal memory.%Start anyway?%Yes%No",
+    "sha": "f015510df96cea496c5381c5990e9156b20dfe19b849b6ca40839af87da9cd6f"
+  },
+  "START.MES:009f0": {
+    "en": "Starting",
+    "sha": "eec706e3d00df626a5e1d9374a8f5c37841fa42445e8c973c50fc1da6d3b28d1"
+  },
+  "START.MES:00a36": {
+    "en": "Delete other saves or copy them to the cartridge in the Saturn memory manager. Then restart.",
+    "sha": "bfbd5840082195755ef83342a413614af113817ebc6f24156df876974612aa96"
+  },
+  "START.MES:00ab5": {
+    "en": "Hold L or R and press RESET to open the Saturn's memory manager.",
+    "sha": "59e05e0881e51d8c89ee0b6f6fffb4af3f8a99a710b93f2a8458922112d5a2f6"
+  },
+  "START.MES:00c16": {
+    "en": "Not enough free space%on the backup%cartridge.%%A new save requires%220 free blocks.",
+    "sha": "dd1399b296a1c893c3297ee944b5f27f5b92826201814f607122118b0368fdfa"
+  },
+  "START.MES:00cfc": {
+    "en": "If you start now, you can't%save to the cartridge.%Start anyway?%Yes%No",
+    "sha": "415dea70cb80627546c56346588d91906104b32c0e171a18e0173bbc76b723e3"
+  },
+  "START.MES:00ed8": {
+    "en": "Starting",
+    "sha": "eec706e3d00df626a5e1d9374a8f5c37841fa42445e8c973c50fc1da6d3b28d1"
+  },
+  "START.MES:00f1e": {
+    "en": "Delete other saves or copy them to internal memory in the Saturn memory manager. Then restart.",
+    "sha": "84488cb6b5f216b16354109b990844fdff249d20f5718fecce412424d9aba647"
+  },
+  "START.MES:00f97": {
+    "en": "Hold L or R and press RESET to open the Saturn's memory manager.",
+    "sha": "59e05e0881e51d8c89ee0b6f6fffb4af3f8a99a710b93f2a8458922112d5a2f6"
+  },
+  "STAFF.MES:001aa": {
+    "en": "Executive Producer",
+    "sha": "2e62a9df6410ba68ea89de7d43fdf405c0c57831abc91aaaa970b9d0bac542d4"
+  },
+  "STAFF.MES:001e2": {
+    "en": "Producer",
+    "sha": "7ca3b4afbfb801e969af278146b43910731b028f6a9078c53b09b3d0efb52c0f"
+  },
+  "STAFF.MES:00211": {
+    "en": "Director",
+    "sha": "b483ec0c7e8408fae1de33b157386e2d0de5bed58f5e8132bd80df0d41a01af2"
+  },
+  "STAFF.MES:0023f": {
+    "en": "Programming",
+    "sha": "90f97afb877e66ef8a7ff96bb4abdbbf8955952ba1056fd48fa293d67d9ab569"
+  },
+  "STAFF.MES:0026c": {
+    "en": "Game Design",
+    "sha": "0c28df60676b668c1b5ff6903daafca51bca23a2b5bc509ae569d7a876b19b70"
+  },
+  "STAFF.MES:0029a": {
+    "en": "Map Design",
+    "sha": "aa25c73ad90b53cd5172315fa73e0b21cd5f97e9ad8442295cd57f238a001eea"
+  },
+  "STAFF.MES:002c8": {
+    "en": "Window Design",
+    "sha": "50ca52fbf1817c4374f86d18741afa1375b7019fca061e094e480c4cbbbc38a3"
+  },
+  "STAFF.MES:002f8": {
+    "en": "High Magic Director",
+    "sha": "34a7ea6341b9319f7298006628476c0e127ed55e1482389359d10a800b48cfd3"
+  },
+  "STAFF.MES:00328": {
+    "en": "Character Design",
+    "sha": "71cb45a26bf68d2846c5663f05335f2c92a5363194c6d3026f388ea7fd3f3c5b"
+  },
+  "STAFF.MES:00377": {
+    "en": "Graphics Support",
+    "sha": "e25ab29f37ce4c2d18176a63edecc3fe723ea907f43edb78a566ab193a7c13e2"
+  },
+  "STAFF.MES:003bc": {
+    "en": "Graphics Support",
+    "sha": "6c72201553bd000ffc66bca1c47833e03161a8cb675bc0982b3fc457772c3862"
+  },
+  "STAFF.MES:00400": {
+    "en": "Master Design",
+    "sha": "766e19c4c6071ade1ab57a9fcf7ed122ead1733a75a679cea47db842096084bc"
+  },
+  "STAFF.MES:0042e": {
+    "en": "Movies",
+    "sha": "045ad9d5a350cd9eb6e1349a2f1a622ffb1905ec1227e1b35c17845ef9fe4fd8"
+  },
+  "STAFF.MES:0047c": {
+    "en": "Manual",
+    "sha": "9b709a6646d52d376daf351fbaa8b66b630c4d269c6dbf181c8016877920c850"
+  },
+  "STAFF.MES:004ad": {
+    "en": "Manual Art",
+    "sha": "bf03dc92674e58b14863a73f5a3db6a3a5322ad9992fc37ff5a7b46027c5ff09"
+  },
+  "STAFF.MES:004df": {
+    "en": "Special Thanks",
+    "sha": "521cb40c1386aa02f3f2dd78e871aed4231d60d31d89cd57e428562fee80c7d1"
+  },
+  "STAFF.MES:00542": {
+    "en": "Special Thanks",
+    "sha": "1fd574a25f0998407a5c55e0a1605affbf83c797f4d41de9c636f13cbc9e34a5"
+  },
+  "STAFF.MES:0058c": {
+    "en": "Special Thanks",
+    "sha": "4122f48e4016e9346109c13c28314e5a0ef28dd0255cf2eb4c5bd8bc658860c1"
+  },
+  "STAFF.MES:005db": {
+    "en": "Special Thanks",
+    "sha": "6267e6a42f903cb7abec08ba49fc76efaf665436e122bb9df18b08bedcd8c471"
+  },
+  "STAFF.MES:0061e": {
+    "en": "Special Thanks",
+    "sha": "f4cb6a578ecf4a0c6e59f9a61e0ff28c98b1f5b261cb8fb2b198dd09ceac6e14"
+  },
+  "STAFF.MES:00679": {
+    "en": "Master of Monsters|Neo Generations|FIN",
+    "sha": "a8b2fd77eb22867cdff58e8bf13808bb48218721e8c6eee5056d4ac026c87287"
+  },
+  "A.BIN:5fa40": {
+    "en": "GD",
+    "sha": "ac850b0dfe00607a9c2cb784aa67f1d2716b62bcc993ee5392a6ed387e8b51cf"
+  },
+  "A.BIN:5fa44": {
+    "en": "FOREST",
+    "sha": "b904c79d30984ed812cff0e66c62fa10aaf904d8fdcec219b16cead0ce33b1ec"
+  },
+  "A.BIN:5fa4c": {
+    "en": "FIRE",
+    "sha": "bd71ffea4836dd598ba334abb141c656256f596f90667cff3e3e7e808023e39e"
+  },
+  "A.BIN:5fa54": {
+    "en": "ICE",
+    "sha": "a59c729c3b7c1f8aa5d4033dd84d4e48be007567363e1e39f362844a5a059aff"
+  },
+  "A.BIN:5fa5c": {
+    "en": "LOW",
+    "sha": "8c0f2a5d72bda6f185b3d38089f6e861c25851e48ef8dcf9338992cf884e5969"
+  },
+  "A.BIN:5fa64": {
+    "en": "HIGH",
+    "sha": "0463409b57c07759a2df4878fe9a6a27728add28d599ad2982363217b2cc3d45"
+  },
+  "A.BIN:5fa6c": {
+    "en": "RV",
+    "sha": "cfb23292f81bb73b82d84b67b35594ce96837121d7a1223e1794674bed497db7"
+  },
+  "A.BIN:5fa70": {
+    "en": "SHL",
+    "sha": "19416ed5254d1c513c851b7455a36fe5bbe59bf66f0cf09808993737b65112a3"
+  },
+  "A.BIN:5fa74": {
+    "en": "SEA",
+    "sha": "4e17b7f7a22bd529c583606785813d954744b21f46490bfc1980e5d7d061e773"
+  },
+  "A.BIN:5fa7c": {
+    "en": "MSTR",
+    "sha": "6e583004a93907c4b5a5f95f8d516c00c75317eb301054021410d2c9331a207b"
+  },
+  "A.BIN:5fa88": {
+    "en": "STD",
+    "sha": "55e116f042af6dbd49fffeebda42f93bbb23c7840bcdb0cdd9de374013f35fea"
+  },
+  "A.BIN:5fa8c": {
+    "en": "WARP",
+    "sha": "b1eb200a96c229efdb83628edb138236b8c3311da8dd4e6c67177050213d001e"
+  },
+  "A.BIN:5fac8": {
+    "en": "F",
+    "sha": "383e5d7d58caa41ce723cf16af471b38f6ee9065c032d07fa6bef1678cb72f1d"
+  },
+  "A.BIN:5facc": {
+    "en": "R",
+    "sha": "5d5c7d20a3aab9c158f23304df4bec3bd9d56c517db3caeaa519d4d05624d7a0"
+  },
+  "A.BIN:5fad0": {
+    "en": "D",
+    "sha": "e6f918e82c3b245a622182baf20a1e1c879729c38bb8e4c56da1e83662040e1d"
+  },
+  "A.BIN:5fad4": {
+    "en": "D",
+    "sha": "1b96011418a3675a82b529695daac30914827d65d2ff3e0bc6873526a1beefcf"
+  },
+  "A.BIN:5fad8": {
+    "en": "S",
+    "sha": "478508483cbb05defd7dcdac355dadf06282a6f2e14342cccba99e840202f943"
+  },
+  "A.BIN:5fae4": {
+    "en": "PLN",
+    "sha": "607925485c50fa612672dda9bf083f436716075234ebeec8698da562d3625d97"
+  },
+  "A.BIN:5fae8": {
+    "en": "OC",
+    "sha": "2c45e4db194db95e9bfeb7d3970d8323e4f087b9fe35280810475be02769e554"
+  },
+  "A.BIN:5faec": {
+    "en": "FR",
+    "sha": "e2b9c682e5fba363627e6613e1f21420a517fae6f8e7137624b09fcb85af5e5d"
+  },
+  "A.BIN:5faf0": {
+    "en": "MT",
+    "sha": "362dfdd4fa2a2fe6b3eb96f535cec65f57117202fe045486b7c895044bc2c543"
+  },
+  "A.BIN:5faf4": {
+    "en": "VOLC",
+    "sha": "9cd3420a0210eb8930bf67510bdece27bc6623d3e16405c20e021eb421fb9a21"
+  },
+  "A.BIN:5fafc": {
+    "en": "TUNDRA",
+    "sha": "1a8444c0e158f299bc1f4f77afc6c61d24ddcc20251e62c817860d116b876fcb"
+  },
+  "A.BIN:5fb04": {
+    "en": "ICE MT",
+    "sha": "1451ea7f3a1273ad1851b55edd6a05633026db0a8d5d4f6b2a276c0a4d64798b",
+    "short": "ICEMT"
+  },
+  "A.BIN:5fb0c": {
+    "en": "M TWR",
+    "sha": "33a78d372ce8912dd4a9f7380a0a01a5d1772492c14e9a80b8ad5bec377d017a",
+    "short": "MTWR"
+  },
+  "A.BIN:5fb14": {
+    "en": "WALL",
+    "sha": "7dd5f76c7934e4077056e057008c938b60c28cf7a97ac05d547615cbc9cd7be0"
+  },
+  "A.BIN:5fb1c": {
+    "en": "FORT",
+    "sha": "618227d85bf271b595d96d72ae97eb86cac7402d63daab38f18eb9d5b79b2db4"
+  },
+  "A.BIN:5fb24": {
+    "en": "CT",
+    "sha": "85c6b1a3b1c3359e34ff697423195124f555cb9849e79df74d4b6f7263293558"
+  },
+  "A.BIN:5fb28": {
+    "en": "SHR",
+    "sha": "593151919cedf167414752c3ddbcc0ced53785b7745a53ee269f8316c54820a6"
+  },
+  "A.BIN:5fb30": {
+    "en": "SKY",
+    "sha": "7bb95405f18dcd6b5a08637adddd05e176825004ce10554bd7f3ad8dd09948cd"
+  },
+  "A.BIN:5fb38": {
+    "en": "UND",
+    "sha": "f3931b743a429bc4b46cc12a8580f0303ded70a3995cbd8173f03201f46ef5ca"
+  },
+  "A.BIN:60b64": {
+    "en": "GD",
+    "sha": "ac850b0dfe00607a9c2cb784aa67f1d2716b62bcc993ee5392a6ed387e8b51cf"
+  },
+  "A.BIN:60b68": {
+    "en": "FR",
+    "sha": "e2b9c682e5fba363627e6613e1f21420a517fae6f8e7137624b09fcb85af5e5d"
+  },
+  "A.BIN:60b6c": {
+    "en": "F",
+    "sha": "383e5d7d58caa41ce723cf16af471b38f6ee9065c032d07fa6bef1678cb72f1d"
+  },
+  "A.BIN:60b70": {
+    "en": "ICE",
+    "sha": "2dbf42a3480b4e61cf7b2ba3ac2f2bda6888ef895755cfbc62330920af403c09"
+  },
+  "A.BIN:60b74": {
+    "en": "LOW",
+    "sha": "8c0f2a5d72bda6f185b3d38089f6e861c25851e48ef8dcf9338992cf884e5969"
+  },
+  "A.BIN:60b7c": {
+    "en": "HIGH",
+    "sha": "0463409b57c07759a2df4878fe9a6a27728add28d599ad2982363217b2cc3d45"
+  },
+  "A.BIN:60b84": {
+    "en": "RV",
+    "sha": "cfb23292f81bb73b82d84b67b35594ce96837121d7a1223e1794674bed497db7"
+  },
+  "A.BIN:60b88": {
+    "en": "SHL",
+    "sha": "19416ed5254d1c513c851b7455a36fe5bbe59bf66f0cf09808993737b65112a3"
+  },
+  "A.BIN:60b8c": {
+    "en": "SEA",
+    "sha": "4e17b7f7a22bd529c583606785813d954744b21f46490bfc1980e5d7d061e773"
+  },
+  "A.BIN:60b94": {
+    "en": "MSTR",
+    "sha": "6e583004a93907c4b5a5f95f8d516c00c75317eb301054021410d2c9331a207b"
+  },
+  "A.BIN:60b9c": {
+    "en": "STD",
+    "sha": "55e116f042af6dbd49fffeebda42f93bbb23c7840bcdb0cdd9de374013f35fea"
+  },
+  "A.BIN:60ba0": {
+    "en": "WARP",
+    "sha": "b1eb200a96c229efdb83628edb138236b8c3311da8dd4e6c67177050213d001e"
+  },
+  "A.BIN:60ba8": {
+    "en": "VOLC",
+    "sha": "9cd3420a0210eb8930bf67510bdece27bc6623d3e16405c20e021eb421fb9a21"
+  },
+  "A.BIN:60bcc": {
+    "en": "NO",
+    "sha": "97306aa9ffb6f38e888e35c835d86f91abb3fa662bfe8d81029381979a820209"
+  },
+  "A.BIN:60bd4": {
+    "en": "NA",
+    "sha": "e8b99084ac2ac1912e19f349f3bce96791634dd1510f5fb8302eeff3790096fb"
+  },
+  "A.BIN:60bf4": {
+    "en": "MAP 01 CD",
+    "sha": "adcb25ea320c411b1d47b38e5688d6f1bb8a5e44264810b8c4982110ccd6ae5f",
+    "short": "MAPS01CD"
+  },
+  "A.BIN:60c00": {
+    "en": "MAP 01 SYS RAM",
+    "sha": "d9676b17b0b23cf2c80c2cfaf8492c91b8fa56df65814493e25da8acd03f106b",
+    "short": "MAPS01SYSRAM"
+  },
+  "A.BIN:60c10": {
+    "en": "MAP 01 CART RAM",
+    "sha": "2523619cfc903cca5b4cbac439b3960784208d085b7c0eb6a26f507d35919dbd",
+    "short": "MAPS01CARTRAM"
+  },
+  "A.BIN:60c24": {
+    "en": "DATA01 SYS RAM",
+    "sha": "931e89dc522a412efa1d1f8f218ced265a62f6192c8cd8c4c3a57919d3229d7f",
+    "short": "DATA01SYSRAM"
+  },
+  "A.BIN:60c34": {
+    "en": "DATA01 CART RAM",
+    "sha": "cd784a6a2fdddf49e331674522cff238e7eb6851d38f0e43203abcb3daabcd83",
+    "short": "DATA01CARTRAM"
+  },
+  "A.BIN:60c48": {
+    "en": "SKIP SQUAD",
+    "sha": "10b0b874c2748b54cfd674f965b021138ed4ae292fe64409451fc7c05428dbc8",
+    "short": "SKIPSQUAD"
+  },
+  "A.BIN:60c58": {
+    "en": "SCENARIO",
+    "sha": "cb5724c6fe4937e5772a37c046a6c1a82027e15ebf2297fa047a53be7374a089"
+  },
+  "A.BIN:60c64": {
+    "en": "MAP MODE",
+    "sha": "446520e4d000b7ebedaceafbc049bacfccfa5de7b56e22944a7c5e7513ad7991",
+    "short": "MAPMODE"
+  },
+  "A.BIN:60c70": {
+    "en": "VERSUS",
+    "sha": "c098f22927dc5b96b6fa281c1d38695551a37988eb19e19a1a30de6d0cb9aec1"
+  },
+  "A.BIN:60d38": {
+    "en": "SILVER SWD",
+    "sha": "b477783b235cc88ae87bf77f5ce058b4b14aef423a7e1f350520db10568cdcdb",
+    "short": "SILVERSWD"
+  },
+  "A.BIN:60d44": {
+    "en": "GOLD SWORD",
+    "sha": "0bb02718b4d25495cf0474c9d61e0aec10cf383833d7948a666fdd2492f8a2c5",
+    "short": "GOLDSWORD"
+  },
+  "A.BIN:60d50": {
+    "en": "PLAT SWORD",
+    "sha": "f31041e3d3bae3d60cb5b137c0cf0111593d9d7f8931e16932f17967ab350292",
+    "short": "PLATSWORD"
+  },
+  "A.BIN:60d5c": {
+    "en": "MASTER SWD",
+    "sha": "7e3acad52f5c908db6aa62d2e679711d986ec58d50d59fa92a90335c36057ddb",
+    "short": "MASTERSWD"
+  },
+  "A.BIN:60d68": {
+    "en": "GAIA SWORD",
+    "sha": "32d267dbb984e1e83a2d4439457d613a74ce79c879a599d2f9060a23303e1422",
+    "short": "GAIASWORD"
+  },
+  "A.BIN:60d74": {
+    "en": "STAR BOW",
+    "sha": "5c03a602ea71647b4deb008bde9db0ccd72e64b4585156e4c7d3acb77e7be0f3",
+    "short": "STARBOW"
+  },
+  "A.BIN:60d80": {
+    "en": "JEWEL BOW",
+    "sha": "eeb3d80862bda8962479f75a83f038d2ebe8cd28938974f3d248d2d7a470b771",
+    "short": "JEWELBOW"
+  },
+  "A.BIN:60d8c": {
+    "en": "MASTER BOW",
+    "sha": "0f729f77010868cec79cb93b2754c30b7e3b6e3cddea9acc6da32b3de04443e5",
+    "short": "MASTERBOW"
+  },
+  "A.BIN:60d98": {
+    "en": "STAR WAND",
+    "sha": "c30efa5f5567a23156cd7150ad31bc696f375818ebde50933de960d75aa8dd12",
+    "short": "STARWAND"
+  },
+  "A.BIN:60da4": {
+    "en": "MAGIC WAND",
+    "sha": "a9cb696a4b0bba99a7572db2483c1ccf811dcef2f47d98db8f0c2dd6331e3f57",
+    "short": "MAGICWAND"
+  },
+  "A.BIN:60db0": {
+    "en": "MASTER WAND",
+    "sha": "104272f9b8864eaed91b2cae31880f6c7f4deeb730c4b91a5d8928e6bc8274d4",
+    "short": "MASTERWAND"
+  },
+  "A.BIN:60dbc": {
+    "en": "SHIELD",
+    "sha": "2322f5c3ffcb5ba22a49d9e2df96090d48e5e1df64ec468e6cb0552920a4f049"
+  },
+  "A.BIN:60dc8": {
+    "en": "HIGH SHIELD",
+    "sha": "a80155733f36c5520e502fe1d4a7a7b51ac65b593bdaff9638db086977f2ab18",
+    "short": "HIGHSHIELD"
+  },
+  "A.BIN:60dd4": {
+    "en": "MSTR SHIELD",
+    "sha": "2ab50aec6585eeccc00253740b0633f3165a531a3c2aef3b382fbec603b049f4",
+    "short": "MSTRSHIELD"
+  },
+  "A.BIN:60de0": {
+    "en": "STRONG ARM",
+    "sha": "73a615a5ede06c368fc44c23672ce292a513c2e5b208369d18cae5cff5abb34a",
+    "short": "STRONGARM"
+  },
+  "A.BIN:60dec": {
+    "en": "IMPACT ARM",
+    "sha": "26f495deff98802f112d61e7ea93b4029d64935993893deca9d4d53f10927b50",
+    "short": "IMPACTARM"
+  },
+  "A.BIN:60df8": {
+    "en": "RAINBOW ARM",
+    "sha": "c0d592a2270489ba45b3c7a94ae07f8929ee0fb3213767fefda9327451a72642",
+    "short": "RAINBOWARM"
+  },
+  "A.BIN:60e04": {
+    "en": "MASTER ARM",
+    "sha": "e70b20d4a695432a0e6654fe52958dd3e0e3d4cdf52e9cc2337bc2ffaf9c18a8",
+    "short": "MASTERARM"
+  },
+  "A.BIN:60e10": {
+    "en": "SPEED BOOTS",
+    "sha": "9c2e6c69cb5a6be5ccf08ad1d50e311ce81a6b0707d98ed98084e57ef80b5e6f",
+    "short": "SPEEDBOOTS"
+  },
+  "A.BIN:60e1c": {
+    "en": "WARP RING",
+    "sha": "d90e16aaa082d51d70e80bfeea0d83fa4736be61ce2f4ba63aa30522b4619375",
+    "short": "WARPRING"
+  },
+  "A.BIN:60e28": {
+    "en": "WING RING",
+    "sha": "69bebbef927478c86ddd46d8154fb5e1c02b3f92daa9e0cd44c425345cf05613",
+    "short": "WINGRING"
+  },
+  "A.BIN:60e38": {
+    "en": "SOLDIER",
+    "sha": "fa8df2a5362bbbd5b21cc56f2a12ae1049ae686e1b832e59312bcea72d9aafc9"
+  },
+  "A.BIN:60e44": {
+    "en": "BARBARIAN",
+    "sha": "96a5986d864e1e7151b4b5ae47113777639c7d1df7aa00d6777e847db47b61f5"
+  },
+  "A.BIN:60e50": {
+    "en": "MAGICIAN",
+    "sha": "500e6d0c303e81cfdb9360d72dedd6575f914d63f7e9368f8f788bf7d5f312ec"
+  },
+  "A.BIN:60e5c": {
+    "en": "ANCIENT",
+    "sha": "20663a99bdfb78520ae4c3c97565b5a72c073933e931686ab16ace9e708e1ed5"
+  },
+  "A.BIN:60e68": {
+    "en": "AMAZON",
+    "sha": "03f947cbeb0c5e7eb97d1dc465f4cfff530dbba57e638084b8d0051149e8a9b6"
+  },
+  "A.BIN:60e74": {
+    "en": "WITCH",
+    "sha": "c31b19210604dec2fe005bf411c60677695fc0f57f323787847d1616086c17c3"
+  },
+  "A.BIN:60e80": {
+    "en": "SISTER",
+    "sha": "756aad9543299187ae7651ee0687d6945de6b9fc38e91b6d538d9507b88add8e"
+  },
+  "A.BIN:60e8c": {
+    "en": "GREMLIN",
+    "sha": "2df3ba8911fe788f616521a39eede88cec51b37cba014e86ef3ecea33634c18c"
+  },
+  "A.BIN:60e98": {
+    "en": "ANGEL",
+    "sha": "1aefee83453e0fcb9258f9587747cd673a7b6a2878761ffb6711b489290e7e45"
+  },
+  "A.BIN:60ea4": {
+    "en": "ELF",
+    "sha": "2e0801b9582112d4b120c238d6ec413ac61cfb9f51d8007b8dd3e3afb9f7035e"
+  },
+  "A.BIN:60eb0": {
+    "en": "FAIRY",
+    "sha": "624fc014883ee9fe4a4c25613b8d6449185d6f79ecd4a13682a1d1b0555dcc3b"
+  },
+  "A.BIN:60ebc": {
+    "en": "TROLL",
+    "sha": "351146c76ea00f9a873691b41273cd49f2f691f195ff5486bf7ad7d38e0c71af"
+  },
+  "A.BIN:60ec8": {
+    "en": "FROST GIGAS",
+    "sha": "77651ba24c5766c083182d60fb9b1c1a2a15297760b31b36277101dcf45ecb35",
+    "short": "ICEGIGAS"
+  },
+  "A.BIN:60ed4": {
+    "en": "UNICORN",
+    "sha": "16b4a4dd7d29fa22494393092fd3a70bee4d13973fd128e6453a4fd17def81ed"
+  },
+  "A.BIN:60ee0": {
+    "en": "ROC",
+    "sha": "d1071c41084dd39e3f681e0a76ff53963741babada596054e16c46beedcbd81b"
+  },
+  "A.BIN:60eec": {
+    "en": "HELLHOUND",
+    "sha": "5c1958791e31f3a48b12fcc14756d8450ec46d5fad2cd572bbc773e8247c2af9"
+  },
+  "A.BIN:60ef8": {
+    "en": "GHOST",
+    "sha": "2ee100988ae150576567ac2a7791b876b9c936e724756dd3f762dbb20fbe0cc6"
+  },
+  "A.BIN:60f04": {
+    "en": "BANSHEE",
+    "sha": "72ad632a4705487bf687a18d37a1844cec21624ae7aed762edf2fcc067b339dc"
+  },
+  "A.BIN:60f10": {
+    "en": "DJINN",
+    "sha": "a9cc81b3dbd79b62cd5e70397c50250136577442cc41ab82f7a2775e64766b27"
+  },
+  "A.BIN:60f1c": {
+    "en": "SKELETON",
+    "sha": "d05851e279439ab69383118bec50c24aa3aec878ed73e6799d0e9b66cb509785"
+  },
+  "A.BIN:60f28": {
+    "en": "DRAGONEER",
+    "sha": "f1d01f20478f5b39bed457c5a456f595110171743e1065a1065d3bbeec67b7e8"
+  },
+  "A.BIN:60f34": {
+    "en": "SERPENT",
+    "sha": "2d569ff995528f390223f00e4f275871a0837a3a83966fce29793fe82f7258e4"
+  },
+  "A.BIN:60f40": {
+    "en": "OCTOPUS",
+    "sha": "c445c83aead1c722ab3206148694de2f3a66f872609acde89e518e012bbe2be5"
+  },
+  "A.BIN:60f4c": {
+    "en": "MERMAID",
+    "sha": "0b1c3f5091b457915279001a1e2eae49e4fb60e08aa38ceff68622726719c64f"
+  },
+  "A.BIN:5c3fc": {
+    "en": "%System exit message",
+    "sha": "ceb2af0845c9de24edd3cf7b559fc69df890668ec6dec25c981bfa72ad50ed35"
+  },
+  "MONST.TBL:000b6": {
+    "en": "Warlock",
+    "sha": "aef8dd5df372214f14017ea2402e39e38d84808e289b58f655f284ffa4892291"
+  },
+  "MONST.TBL:00167": {
+    "en": "Necromancer",
+    "sha": "ad8f073c403c8cd7090642c19a5407c60ea6d7225d834750a226f206e7796713",
+    "short": "Necro"
+  },
+  "MONST.TBL:00218": {
+    "en": "Summoner",
+    "sha": "f3889751c7c92c58b25021207b78f7f859739b8248ddd62e825d6ed3300c82f4"
+  },
+  "MONST.TBL:002c9": {
+    "en": "Soldier",
+    "sha": "0c1a2b407bf6a486d1837487403c5c2dfac2dfd0fe1d8276f775372b2154cf58"
+  },
+  "MONST.TBL:0037a": {
+    "en": "Fighter",
+    "sha": "c7e816a1403e7858799e7835d1cdc932f7d4a847f17a85377f17e315b6b266e5"
+  },
+  "MONST.TBL:0042b": {
+    "en": "Knight",
+    "sha": "113cd46d859218c565e563019528afede8cde676decde0523f0753853192a1d1"
+  },
+  "MONST.TBL:004dc": {
+    "en": "Paladin",
+    "sha": "849601cf74bcb1362724054c163c2979aa943e1de619c7851cda8bc76bd46073"
+  },
+  "MONST.TBL:0058d": {
+    "en": "Dragon Slayer",
+    "sha": "3a4ed78aeab4d43e8f87920e2099010f356225cbadfa68c1f5ad259d195c3aab",
+    "short": "DSlayer"
+  },
+  "MONST.TBL:0063e": {
+    "en": "Swordsman",
+    "sha": "374be76d0d9c4318335864354881035dd411234b06356dba2fd55a11f2b6b800",
+    "short": "Swordman"
+  },
+  "MONST.TBL:006ef": {
+    "en": "Samurai",
+    "sha": "73489ef368faec85c2d28238ee879fa9ee961d4e89fa3c2c07fa51a777062efd"
+  },
+  "MONST.TBL:007a0": {
+    "en": "Thief",
+    "sha": "a3788ac7399246f64b129b39cbe2ae37bee8b4c963cf59ec087c757bb0430e47"
+  },
+  "MONST.TBL:00851": {
+    "en": "Ninja",
+    "sha": "0b3f6d0f5702936120900ddea229d8accaebe8687cf1505dfb49063998e119a0"
+  },
+  "MONST.TBL:00902": {
+    "en": "Dragon Knight",
+    "sha": "884a00c6f6afa90c9775725b973fcf58723512b6e2ade4032d0a897248a9f271",
+    "short": "DrgKnt"
+  },
+  "MONST.TBL:009b3": {
+    "en": "Barbarian",
+    "sha": "972f3ab5de3023548cb94958b5384f0b18d99986ae9322dd27ec0f2b3fd17459",
+    "short": "Barbar"
+  },
+  "MONST.TBL:00a64": {
+    "en": "Berserker",
+    "sha": "d969d8132bf48f0ec3b07fa5a87a2d99683dd3bb153cce838f7e4496d9e8f2fe",
+    "short": "Berserkr"
+  },
+  "MONST.TBL:00b15": {
+    "en": "Death Knight",
+    "sha": "878e24942982d8c1429b183fbefab91c70bfcc3c54c7f7e96b79a1fa974e5a75",
+    "short": "DthKnt"
+  },
+  "MONST.TBL:00bc6": {
+    "en": "Destroyer",
+    "sha": "bad186a3bc9e3ad7facaea809cbb763b5f9053109a9d0586451440ec72f34d46",
+    "short": "Destroyr"
+  },
+  "MONST.TBL:00c77": {
+    "en": "Magician",
+    "sha": "4468eabfbd262a0b77860f8914498b9bb6abfcf77c258226bf684fdc5a4bb0d8"
+  },
+  "MONST.TBL:00d28": {
+    "en": "Shaman",
+    "sha": "0213f16d8575378840226e4ff63419b86804d4ca7600ae3515cebeb1fdab5392"
+  },
+  "MONST.TBL:00dd9": {
+    "en": "Wizard",
+    "sha": "1cb0192302c909991b6180324877fd7a7da1ecc47ddde52efa4fe1255a27b344"
+  },
+  "MONST.TBL:00e8a": {
+    "en": "High Wizard",
+    "sha": "9ac1c36e204569bff388d0f45801249ec7666a5ca7ea9019ed80b2229d09da67",
+    "short": "HighWiz"
+  },
+  "MONST.TBL:00f3b": {
+    "en": "Lich",
+    "sha": "0b2d8569f00115536a2597312cffcfc0576d14415ea20233046caeacb84dab46"
+  },
+  "MONST.TBL:00fec": {
+    "en": "Ancient",
+    "sha": "03f2aad61c10021b31f303b6acfdd6bf802cf32387f40b1244f8c44602e6e9f9"
+  },
+  "MONST.TBL:0109d": {
+    "en": "Priest",
+    "sha": "e595f7bb2f081d412cc8687b5ea638f23fcd983a534d25b29127f5d051802b72"
+  },
+  "MONST.TBL:0114e": {
+    "en": "Monk",
+    "sha": "210f2d19ac14d9177413952c7128414d403a07e7a4678ffaed40a9d28771443e"
+  },
+  "MONST.TBL:011ff": {
+    "en": "Lord",
+    "sha": "971c2ece375ce7e818a66106b72901b9ec27dd3367d0d4bff2cae29f0f3b0b3a"
+  },
+  "MONST.TBL:012b0": {
+    "en": "Sorcerer",
+    "sha": "002cbaf49f6c2a64990919c8fdb712cdc8d8e7638f55fb7df321723db15b6f2c"
+  },
+  "MONST.TBL:01361": {
+    "en": "Amazon",
+    "sha": "f5ae2e6ebe402b3f99345112d3f8d5b5849a6e5187e62c5a671d047b1e7f553e"
+  },
+  "MONST.TBL:01412": {
+    "en": "Lady Knight",
+    "sha": "340e31251b8ab4997b445548f46987e4aa882eea1c95d300ce178abd439d389c",
+    "short": "LadyKnt"
+  },
+  "MONST.TBL:014c3": {
+    "en": "Valkyrie",
+    "sha": "c562163ba0750b78d26551103b40d394b9c10f6b0866600764fa4c1b885aeb0c"
+  },
+  "MONST.TBL:01574": {
+    "en": "Freya",
+    "sha": "9383620aa852d8b2f185078a2851a5e8babb5a4d59704e7c929015bf4ee18e85"
+  },
+  "MONST.TBL:01625": {
+    "en": "Witch",
+    "sha": "2d9126d03ded3556b3d388e3da4b5ebc47d17895d690c4b69618db3a73fc339f"
+  },
+  "MONST.TBL:016d6": {
+    "en": "Mage",
+    "sha": "c999b6381c0b6aae194debfdda1a6e126f40752f14f0b680104943bc068014b0"
+  },
+  "MONST.TBL:01787": {
+    "en": "Mystic",
+    "sha": "2d5811496dd8afa6339f34e7962981374dd72919cc54a6bc38824daf9a6788b8"
+  },
+  "MONST.TBL:01838": {
+    "en": "Bishop",
+    "sha": "8b69e26f5548467cc10c50dea23c1bc0b8e615edb56b0d358d80789c1df0d243"
+  },
+  "MONST.TBL:018e9": {
+    "en": "Sister",
+    "sha": "1b1ee1ffa41c4ddc21829f6d4536ce3eb181b57b98d9cb01c2517f58660744fe"
+  },
+  "MONST.TBL:0199a": {
+    "en": "Priestess",
+    "sha": "29b15b0d58be7d87548c20177ad8e8256d49ac62a4166dc28c23cd2e974df81b",
+    "short": "Priestss"
+  },
+  "MONST.TBL:01a4b": {
+    "en": "Cleric",
+    "sha": "eda210a00d5c134232e1062424c68f754b5f19ddadaff8c5f0771a9f94231c38"
+  },
+  "MONST.TBL:01afc": {
+    "en": "Gremlin",
+    "sha": "9d9aaa5f5d9100dab34939dccdb64a42980af9ddc9a1e1edeb0e0e4c14a2bb12"
+  },
+  "MONST.TBL:01bad": {
+    "en": "Demon",
+    "sha": "68e810275daf2c4862d2bd733a408623dfc945993620c7c94d39f481bc7496df"
+  },
+  "MONST.TBL:01c5e": {
+    "en": "Lesser Demon",
+    "sha": "7ffc2f320b9c3ce3952004cc6cec733bd1890876e6342896a1f8d21e2e60f4e7",
+    "short": "LDemon"
+  },
+  "MONST.TBL:01d0f": {
+    "en": "Greater Demon",
+    "sha": "13078d2b081216626671335d92b0bfbc627a8ae8c3a64c850803a1910ae8084c",
+    "short": "GDemon"
+  },
+  "MONST.TBL:01dc0": {
+    "en": "Lucifer",
+    "sha": "e1d970c17585662991ca317e1271fbca8c44a910318cd7dd29fbea5604876476"
+  },
+  "MONST.TBL:01e71": {
+    "en": "Gargoyle",
+    "sha": "85a59e1691071d013af5a39c5c0bc605ce78b8161b9feaf1af60e41175ea8fb0"
+  },
+  "MONST.TBL:01f22": {
+    "en": "Angel",
+    "sha": "09098b65a6ba5b7c7b4d3af09d3c5714c87da1b7d2ab9cf5af7df01e28b26b58"
+  },
+  "MONST.TBL:01fd3": {
+    "en": "Archangel",
+    "sha": "ef69a1b93c8c32ba72712ee1d01be97e3db61467974dce11a79777c41a2ddd5d",
+    "short": "Archangl"
+  },
+  "MONST.TBL:02084": {
+    "en": "Cherub",
+    "sha": "7c61000ab91c27e655371b474639a417112b8b47aa823e0e3ca7d783a0dfd875"
+  },
+  "MONST.TBL:02135": {
+    "en": "Seraph",
+    "sha": "70cab46c0d586a8589d572533101143e13baf590ffc60cbc94d0f142105adce0"
+  },
+  "MONST.TBL:021e6": {
+    "en": "Michael",
+    "sha": "56350e197a83f4233ddd1846f6bc7e61117748d5482381bd07911ae72109a439"
+  },
+  "MONST.TBL:02297": {
+    "en": "Angel Knight",
+    "sha": "fd5c2e14934ea8116850a10f6ff50f9e549998814376633043b107315d99fa4a",
+    "short": "AngelKnt"
+  },
+  "MONST.TBL:02348": {
+    "en": "Elf",
+    "sha": "3371020d841c4b48e9c0fbf4202d110d8e24f153d06cc4c6783b2e86c1ec5f8c"
+  },
+  "MONST.TBL:023f9": {
+    "en": "High Elf",
+    "sha": "559985cc2eeb2df5ab035c3007010b0211f1ccab14277fc60d98ec69edab2405",
+    "short": "HighElf"
+  },
+  "MONST.TBL:024aa": {
+    "en": "Master Elf",
+    "sha": "fa105d5ef5a10d458a5f5d146ca49f9c1e32165259c61802afc9a3459643d45a",
+    "short": "MstrElf"
+  },
+  "MONST.TBL:0255b": {
+    "en": "Dark Elf",
+    "sha": "930e31c8a9604b279f3645b1d15c6b6e75c66d4a433906dc16064383070bebee",
+    "short": "DarkElf"
+  },
+  "MONST.TBL:0260c": {
+    "en": "Death Dark Elf",
+    "sha": "d8e3f91e510f7b4539a8ebab0377be32844efd4fd92f8573c4ba2e28882e240e",
+    "short": "DthElf"
+  },
+  "MONST.TBL:026bd": {
+    "en": "Elf Lord",
+    "sha": "189fcc6899d8c42a546818d7c5d5705587030eff0b9f3f4732e1b4148c717ac5",
+    "short": "ElfLord"
+  },
+  "MONST.TBL:0276e": {
+    "en": "Fairy",
+    "sha": "cbb76450cd6c4fa774cbb648ff46229e7563516a0db93690bf1928a7af8f6b48"
+  },
+  "MONST.TBL:0281f": {
+    "en": "Pixie",
+    "sha": "ca7dd2d782c6cb47f37901386420c7d2549062e0f05a8100eafc0aec0829cfdc"
+  },
+  "MONST.TBL:028d0": {
+    "en": "Sylph",
+    "sha": "19c05caae8cc673f22938491ef00fc02587b345bef77dcff9b820de38d4f79eb"
+  },
+  "MONST.TBL:02981": {
+    "en": "Sylpher",
+    "sha": "68c9cdf219b0d2d216ba284cbb9d6925f18eb5560f61674db3ef6cdefdb4a49b"
+  },
+  "MONST.TBL:02a32": {
+    "en": "Sprite",
+    "sha": "c4d15496066734af0c17c68b5175883f15df773e8c9fb881a88490f7f7a040c9"
+  },
+  "MONST.TBL:02ae3": {
+    "en": "Troll",
+    "sha": "52a640460e4574d403a758b758dfc0ea136b4f8be0fcc128dee8432b59622560"
+  },
+  "MONST.TBL:02b94": {
+    "en": "Giant",
+    "sha": "1b5049555b55f32a2aea94db5e98da365ade2bdd8a03131b30664ece0bb577d6"
+  },
+  "MONST.TBL:02c45": {
+    "en": "Cyclops",
+    "sha": "383356c7ce79c3b0df783b3c5c4e9ec03bb3cf60b299798aa09efb29b2e1670e"
+  },
+  "MONST.TBL:02cf6": {
+    "en": "Colossus",
+    "sha": "0402c23ac7f1fff4eed4558f40615d23e7cd920dd53790fa4517bba8299307bc"
+  },
+  "MONST.TBL:02da7": {
+    "en": "Frost Gigas",
+    "sha": "0d58a29145d9c1b052c316d3bb53ed34df509e7aa4a921fcd575125ccd9d8d85",
+    "short": "IceGigas"
+  },
+  "MONST.TBL:02e58": {
+    "en": "Ice Colossus",
+    "sha": "737a2f0c65f5c67c5c8d21c3550b79b8f2bc8e9abd7ba79468c13f79127a1b8b",
+    "short": "IceColos"
+  },
+  "MONST.TBL:02f09": {
+    "en": "Unicorn",
+    "sha": "f3ac6a1f277cbb1f9ee740decb42891a4d1eb8420cd1c155c90ec7e4825532c7"
+  },
+  "MONST.TBL:02fba": {
+    "en": "Pegasus",
+    "sha": "dd75e006bcfc8f6319c0ad429ce01af730673ad7182c9e0ed84478642c849b1c"
+  },
+  "MONST.TBL:0306b": {
+    "en": "Griffin",
+    "sha": "35a2822e760aa3d9f03ed436bcef6cc1a6f42a45bacd9b41abe32a62caa80ee1"
+  },
+  "MONST.TBL:0311c": {
+    "en": "Hippogriff",
+    "sha": "197e6ca25ae843b424ee029a7a968cf5b7417b573f49ff80e2844e45f6848f43",
+    "short": "Hippogrf"
+  },
+  "MONST.TBL:031cd": {
+    "en": "Roc",
+    "sha": "6ec08dc5dae35b22654c115b6682e79325b888b3f5528df9a5f692a7dc0223c7"
+  },
+  "MONST.TBL:0327e": {
+    "en": "Firebird",
+    "sha": "3e8cb59b682b73dc35842b13a71967ebd2fe50292f9bd97032af756f8bffaf7f"
+  },
+  "MONST.TBL:0332f": {
+    "en": "Phoenix",
+    "sha": "0a19e3bda8ece4fe249c9b8c612799c3234ff7dfddece9a2fd562d9c4c814c74"
+  },
+  "MONST.TBL:033e0": {
+    "en": "Thunderbird",
+    "sha": "2e3dbc8355a9d9e3646a426f2e8cc22075cdd57b5bf06ce89ff40b0bfa732bde",
+    "short": "TBird"
+  },
+  "MONST.TBL:03491": {
+    "en": "Cockatrice",
+    "sha": "1977b9255889e2c57fe217697fe29d5b5f88a8ad58c6bb93cde476289b6a8a66",
+    "short": "Cockatr"
+  },
+  "MONST.TBL:03542": {
+    "en": "Hellhound",
+    "sha": "fbc28728521c2d53cfcc963083407007b45ab8718c48e13b1ceeca049437a3fb",
+    "short": "HellHnd"
+  },
+  "MONST.TBL:035f3": {
+    "en": "Barghest",
+    "sha": "c2901b084e27907cb1ba6fa60dd20f6ffffb0681e996224a1984d5cca61afce5"
+  },
+  "MONST.TBL:036a4": {
+    "en": "Cerberus",
+    "sha": "31113ffbc9e31fbea2a361cc56a01851b7edd0eaf31ebc7a59d66933606168d5"
+  },
+  "MONST.TBL:03755": {
+    "en": "Werewolf",
+    "sha": "58bb506e134d26e1a3e0bd6eb8fb84eb98050e602574824546956673b4395933"
+  },
+  "MONST.TBL:03806": {
+    "en": "Ghost",
+    "sha": "2afc262d0b96b5f9605994a1b0d6123ee7d7b61dfb64628bb3408790a84e2df3"
+  },
+  "MONST.TBL:038b7": {
+    "en": "Shadow",
+    "sha": "23a90637aa8bd8833e40d12383583873082f906223bc684ac1c67ec05252ae53"
+  },
+  "MONST.TBL:03968": {
+    "en": "Wraith",
+    "sha": "ed8faa3432b9151766af978f50032bf91f471fdf36ffff6c3d65a464b823a94c"
+  },
+  "MONST.TBL:03a19": {
+    "en": "Phantom",
+    "sha": "f799dd7177967bed1ee3cfdf880d7454d8f03db6d53600212cf7041176265899"
+  },
+  "MONST.TBL:03aca": {
+    "en": "Specter",
+    "sha": "54d88c3f9d3dbcd844e3cc211f9bdfa91c7202aa9e7052e76c561064cc1fabae"
+  },
+  "MONST.TBL:03b7b": {
+    "en": "Dark Wraith",
+    "sha": "c033d997e32b8b49978b6ccb92c711f29df22ac17026ea5a5d36e8f286c04c7f",
+    "short": "DWraith"
+  },
+  "MONST.TBL:03c2c": {
+    "en": "Banshee",
+    "sha": "86b69aceaf86a4c57d94107d9c9a899704a2dc9030483a4ab0e738e3fac6e067"
+  },
+  "MONST.TBL:03cdd": {
+    "en": "Vampire",
+    "sha": "8d8ab407bf0047af7751fef7833dd2d97eba8534850213c9798ae1db4c814243"
+  },
+  "MONST.TBL:03d8e": {
+    "en": "Succubus",
+    "sha": "e2871059e1406c3224301a6f89f1da5d2a65787b22ef84bf940d48f852d84b6c"
+  },
+  "MONST.TBL:03e3f": {
+    "en": "Djinn",
+    "sha": "72030ff53cb8bd9671cac4377a7b318826224cf5d57ed3e0a18e9668efea5208"
+  },
+  "MONST.TBL:03ef0": {
+    "en": "Ifrit",
+    "sha": "1bc8142049612d670ad47e825e7d2c08fe2955d23b385161338fdda5fadacc8f"
+  },
+  "MONST.TBL:03fa1": {
+    "en": "Skeleton",
+    "sha": "351991fad22b40a35499f36c555f1435a26d9eb4581f7e41d0c2ba88200acecf"
+  },
+  "MONST.TBL:04052": {
+    "en": "Zombie",
+    "sha": "376bbf54b8acab0fa248751f862fba965217e85d48e0505383cd89d78174235d"
+  },
+  "MONST.TBL:04103": {
+    "en": "Mummy",
+    "sha": "0dda785bcb27b7dfa776e2a609b8bb5e16d2491f0fd17bba99d5fddeb95ea95b"
+  },
+  "MONST.TBL:041b4": {
+    "en": "Dragoneer",
+    "sha": "b36c61cb0bf02a345bfaeb9af08cf2ebfe630f253a759f0c14a2277b90587112",
+    "short": "Dragner"
+  },
+  "MONST.TBL:04265": {
+    "en": "Salamander",
+    "sha": "1ffb5ce96fedca70b9d8c1df03d90299ba3a5673e47cd2e8e129b0346e4a4537",
+    "short": "Salamndr"
+  },
+  "MONST.TBL:04316": {
+    "en": "Fire Dragon",
+    "sha": "f4417e6ec703e99664009e2988345ef11f4b1e5b7cb3b7a26f040c2094cdf63b",
+    "short": "FireDrg"
+  },
+  "MONST.TBL:043c7": {
+    "en": "Death Dragon",
+    "sha": "46b03b836d74a0d7e79beabc2f482b2df6b7dbc53d73a74b8c1457ed6b738da7",
+    "short": "DthDrg"
+  },
+  "MONST.TBL:04478": {
+    "en": "Tiamat",
+    "sha": "316d2603c3839ed2bfdc2e45ca4b111579aff656ef0cd7cde292e21df571ae3a"
+  },
+  "MONST.TBL:04529": {
+    "en": "Wyrm",
+    "sha": "21e89f39b92bf88b8d98aab4817a780e3d898c5fc548928b84f9dba38f53fb0e"
+  },
+  "MONST.TBL:045da": {
+    "en": "Wyvern",
+    "sha": "fdb743c43e78f3c0a4442f287074ff395dd234486d996e50ce7dd7e89b091bf8"
+  },
+  "MONST.TBL:0468b": {
+    "en": "Lindworm",
+    "sha": "b1c4280df3d26e201533c9c3aae12a3d7cd10180cc5de5cb906212bc9f77d355"
+  },
+  "MONST.TBL:0473c": {
+    "en": "Bahamut",
+    "sha": "058dbfd11b42670d12816b9f2f3103f10ad2ca673c8f3f4aed251c758edec41a"
+  },
+  "MONST.TBL:047ed": {
+    "en": "Naga",
+    "sha": "4fd6767f45f1f57b6dcd1516b63daba6af339c19d7a52be5fe2d1d538a8a3b40"
+  },
+  "MONST.TBL:0489e": {
+    "en": "Kirin",
+    "sha": "61d2a6d5528ae0965a7fc425e1096d87b5eb9dea1ae1997e08aa60ebcd7961b5"
+  },
+  "MONST.TBL:0494f": {
+    "en": "Tianlong",
+    "sha": "adb9ec2836d8d43d4d86e642538eff1cfda524f99adfc8b9001139ba1eccb128"
+  },
+  "MONST.TBL:04a00": {
+    "en": "Lizardman",
+    "sha": "ad27f9103664d86b8ec825f6f39a52014ebe6eea063d1a3fc2b1cc632c787a94",
+    "short": "Lizard"
+  },
+  "MONST.TBL:04ab1": {
+    "en": "King Dragon",
+    "sha": "1fd40d4142ee01cc38a859af6034f2c45437930ef3517289c402f3e1b589592c",
+    "short": "KingDrg"
+  },
+  "MONST.TBL:04b62": {
+    "en": "Serpent",
+    "sha": "2e309d40f6a84828fbb37254b0ebc1805b2276fe2456ffe50f5f44b8966eb8c3"
+  },
+  "MONST.TBL:04c13": {
+    "en": "Sea Dragon",
+    "sha": "cc5212a5101cc25427bba01187314994f5da57043c3aeb239b0b52986c72cb49",
+    "short": "SeaDrg"
+  },
+  "MONST.TBL:04cc4": {
+    "en": "Hydra",
+    "sha": "017b835ef1395696333b35d9d858fbce60d9cccfc27cf0b4459c5bcf0fb0d327"
+  },
+  "MONST.TBL:04d75": {
+    "en": "Leviathan",
+    "sha": "f3fcbbf9e4b93ceb3449b67cdbcbc700211ac65e9aeaf5e0fc2827450bdf23e7",
+    "short": "Leviathn"
+  },
+  "MONST.TBL:04e26": {
+    "en": "Yamata no Orochi",
+    "sha": "d1208b34e0211ce08ebe7a82817699642c5e1cb2606e1496a8b426dc26f13c32",
+    "short": "Orochi"
+  },
+  "MONST.TBL:04ed7": {
+    "en": "Octopus",
+    "sha": "c1cf670dd3c04b8dd06b508d7b4384cde9ca3d85b5312c327841bd84a35a1b4b"
+  },
+  "MONST.TBL:04f88": {
+    "en": "Tentacles",
+    "sha": "83078ad003e1247c327abe61560edd9118c6b22fa5cebfcb780e73e14a36b612",
+    "short": "Tentacle"
+  },
+  "MONST.TBL:05039": {
+    "en": "Lusca",
+    "sha": "31b8779af1a0c2d8ee6ec88dcd470e89b35e76c8345ad2574996976b0ff739b3"
+  },
+  "MONST.TBL:050ea": {
+    "en": "Kraken",
+    "sha": "b43b361f170b1b55e3d710b4730950553120ddfdf3109faa9f694855e7a4c19b"
+  },
+  "MONST.TBL:0519b": {
+    "en": "Mermaid",
+    "sha": "bf112afc2947da7bc19fe51570b78c617979521b6c44e0c9eab9387fe6d9d24a"
+  },
+  "MONST.TBL:0524c": {
+    "en": "Nereid",
+    "sha": "68ba5eabd810098dbdba39f2ee87b15def5dfc816cfcb97223731fe15eda7a45"
+  },
+  "MONST.TBL:052fd": {
+    "en": "Siren",
+    "sha": "8a71f302337366c151de7aaa19ac10c67ffe1dcfdb1a7a234ce02e0bb64afe04"
+  },
+  "MONST.TBL:053ae": {
+    "en": "Harpy",
+    "sha": "2eaeffc451cde74aa8cc333c51bd3b2f2370a5064aa5d24758e55cea8614e675"
+  },
+  "MONST.TBL:0545f": {
+    "en": "Peryton",
+    "sha": "7f3a67477a5ed71502058d14d790179d34d620743099dc44be8ce4d6c3700942"
+  },
+  "MONST.TBL:05510": {
+    "en": "Chimera",
+    "sha": "1a07cf3df61f4756a8d2530e4526a64e5b975871c314503edb0b5f0721e65527"
+  },
+  "MONST.TBL:055c1": {
+    "en": "Manticore",
+    "sha": "7b10fe6301b766777e41d8f7405f0024912a235d429b704908d98dbd5f2e4fd8",
+    "short": "Manticor"
+  },
+  "MONST.TBL:05672": {
+    "en": "Sphinx",
+    "sha": "03b135a1ddaec19c004acf056216694ccf25bd383ff91742a7a7f637e37123f0"
+  },
+  "MONST.TBL:05723": {
+    "en": "Minotaur",
+    "sha": "8b1a506e6a5ec598d615161c89501d98145af0bdb98530e33846c680c5f5f961"
+  },
+  "MONST.TBL:057d4": {
+    "en": "Kobold",
+    "sha": "4fd619e3f034c11985f4242841b3dacd2666d34775d6b8ab196a2eb43e1c3976"
+  },
+  "MONST.TBL:05885": {
+    "en": "Goblin",
+    "sha": "4a67160f0604a460cc2806d0a3d460a917282c7f49141387f2e74e3df13b79ce"
+  },
+  "MONST.TBL:05936": {
+    "en": "Orc",
+    "sha": "0428837d919eafcc1fd43eabc109a27ee372a368c63c406012aef293a42e1b4c"
+  },
+  "MONST.TBL:059e7": {
+    "en": "Yasha",
+    "sha": "1c5adebbc421acac3529977a7257198d884be5d3d951e3c2b0af805481bfede4"
+  },
+  "MONST.TBL:05a98": {
+    "en": "Golem",
+    "sha": "220baff39735b3e69674fa621bf433c596afc8f43944b61d7b70d6c304c90ff2"
+  },
+  "MONST.TBL:05b49": {
+    "en": "Asura",
+    "sha": "d49eda49b08637d7ee5b11a5ed444e0bd9a633b7c3e66b24c8a5c1ef34bf61de"
+  },
+  "MONST.TBL:05bfa": {
+    "en": "Buster Crab",
+    "sha": "9c3803339f978def2331fd32c8d1e13968fd33fd75f03f35ac24f30b7d81d64f",
+    "short": "BstCrab"
+  },
+  "MONST.TBL:05cab": {
+    "en": "Megalodon",
+    "sha": "6126fc3278e4f3fd4bee18e9db026f324219ddc744ab9a675bb958a5ea98e749",
+    "short": "Megalodn"
+  },
+  "MONST.TBL:05d5c": {
+    "en": "Slime",
+    "sha": "7cd377ce47da12ddbd4db6199e42bff858d2fefeeca01d4b5fe51a58438e7e07"
+  },
+  "MONST.TBL:05e0d": {
+    "en": "Manta",
+    "sha": "0afd022d200986c2532c7f30fbc45cd7ef9cdb0ae76a5808a7c51e6064f92903"
+  },
+  "MONST.TBL:05ebe": {
+    "en": "Justice",
+    "sha": "f97ec6285256e34517bae7749d0a0f3248403b583bea516ddf0eabfdd496359a"
+  },
+  "MONST.TBL:05f6f": {
+    "en": "Shadow Master",
+    "sha": "a773a46f3b8bdd946f486c913ec1932d264c2822afc2d0f7abbf291f0cdcbe27",
+    "short": "ShadeMst"
+  },
+  "MONST.TBL:06020": {
+    "en": "Fortuner",
+    "sha": "8423720ceb4549122467a854649d0a97a6d0427d42dd914fa0258d1f5103a749"
+  },
+  "MONST.TBL:060d1": {
+    "en": "Gaia",
+    "sha": "56bcbdc7c12a3934f76ff44eed2800af2973930350c09e5ab6615fd1157a7366"
+  },
+  "UNTIKU.TBL:00000": {
+    "en": "This young mage went to war to learn who he was. Only battle after battle would reveal the immense talent hidden even from him.",
+    "sha": "013f449d11c813ac25e248712a4248dfd2343a05adf35c3ae5d846aac37921b4"
+  },
+  "UNTIKU.TBL:000ef": {
+    "en": "Born in darkness, this sorcerer knows only one way to prove he exists. His lust for battle never fades. He even takes delight in it.",
+    "sha": "02979e5cd0ef2ed44480b4f3423392c388429cacee703fb7f4d572b26c849840"
+  },
+  "UNTIKU.TBL:001a7": {
+    "en": "Raised by Gaia, this gifted mage won the people's reverence with her many inventions. War with her teacher would stain her legacy with blood.",
+    "sha": "c20dd1a0c44e09ccab2b19d2fc97043cfba8f1f73e3ac8cd5acba3ab22b0bf04"
+  },
+  "UNTIKU.TBL:00266": {
+    "en": "Few who seek fame and fortune earn this title. It takes extraordinary strength to kill a dragon, and that strength serves them well in battle.",
+    "sha": "7c54f1e5378031aa21f590e46226f939273961660ede366f923c2682e972b211"
+  },
+  "UNTIKU.TBL:0035d": {
+    "en": "These warriors devote their lives to mastering the sword. Their only concern is how to kill an opponent as swiftly and efficiently as possible.",
+    "sha": "f054085ffb0da04eae5f2543344d50063cd09f740273b7c3144a8a45e3ced2b2"
+  },
+  "UNTIKU.TBL:00408": {
+    "en": "From the distant East come swordsmen who shun heavy plate. Their long, curved, single-edged swords can reportedly cleave steel in one stroke.",
+    "sha": "a0fd7299d54bb4725f60c08ccef6ccf0a850e8d0676f5235986dc05297181dd4"
+  },
+  "UNTIKU.TBL:004dd": {
+    "en": "Once a knight and master swordsman, he lost the princess he served to war. He willingly returns to battle to carry out her last wish.",
+    "sha": "b27320cc8dafc623c8a7a98fca540b0ab4bd325d6e493deaf2bb2e4efb774bf7"
+  },
+  "UNTIKU.TBL:0059c": {
+    "en": "A being beyond all others, with a perfect body and unrivaled magic. No one knows why he acquired such power or what he fights for.",
+    "sha": "d5be00c076e9cf7bb9f789847713b16a29cf0b5537caf755ba3f473238cf6f04"
+  },
+  "UNTIKU.TBL:00643": {
+    "en": "Trained for every contingency, soldiers excel at fighting in formation. Discipline lets them respond swiftly as the battle turns.",
+    "sha": "6ec6dd9080e8b69bf68bba47236f3637645f2e0e52d56043d57dc5dccbd8310d"
+  },
+  "UNTIKU.TBL:0070a": {
+    "en": "Veterans of brutal wars, these fighters follow no school of swordplay. All are undefeated. In their trade, defeat means death.",
+    "sha": "5374b1d9b597c924f138a4cf6663e2104b96f378019f37ca6028274886a545ad"
+  },
+  "UNTIKU.TBL:007e9": {
+    "en": "Skilled with the lance, knights pledge their lives to their lord. They prize honor above all and fight bravely for what is right.",
+    "sha": "e867deb2ea308c1cb4f0dca3322d717054e0a20965ab75b20e5ca6c702117f8c"
+  },
+  "UNTIKU.TBL:008b4": {
+    "en": "These knights belong to a blessed order devoted to truth and justice. Across countless battlefields they strive to guide others down the right path.",
+    "sha": "b7330356df5cb3d08bd89b74777708a0c7a105e27001fde750670bb490d86860"
+  },
+  "UNTIKU.TBL:00979": {
+    "en": "The great guilds beneath the cities employ thieves to steal and gather information. In wartime they sometimes serve as spies.",
+    "sha": "682aff08864fae94b44d6a20cea51addacb8678f917f3dbfd7bb3911045df72f"
+  },
+  "UNTIKU.TBL:00a50": {
+    "en": "Ruthless assassins who stop at nothing to complete a mission. They strike from the shadows with terrifying speed and precision.",
+    "sha": "217cab0e44257269e2845833810f27e5115b8338ec2d27981b22cc47833d6528"
+  },
+  "UNTIKU.TBL:00b0f": {
+    "en": "Dragon and rider share a bond of absolute trust. A dragon judges its rider, they say, and only those it chooses can become Dragon Knights.",
+    "sha": "de17ba73b3f2a5b4734b874411d1e334d04ac87357387737ed6f2333ba26f879"
+  },
+  "UNTIKU.TBL:00bde": {
+    "en": "These scantily clad people live in the wilds. Their fierce appearance belies a gift for cunning tactics that few foes can anticipate.",
+    "sha": "20e13c1867da63267b22f579e89d5bf89c903d2705270cd054272cea4330042d"
+  },
+  "UNTIKU.TBL:00cdd": {
+    "en": "They seem ordinary until battle begins. Then they fight with strength and endurance beyond human limits, their fury lasting for hours.",
+    "sha": "ffefc85a621b8d48e18b1ba6c4b63b42e4713df3b32e83d703e8ed4f166d22ac"
+  },
+  "UNTIKU.TBL:00db6": {
+    "en": "Utterly loyal to their duty, these knights suppress every feeling to fight without mercy. One misstep could cost them their humanity.",
+    "sha": "8420d46423662eee50ea723a332fe04f362943231590823e69575e3e1af217dd"
+  },
+  "UNTIKU.TBL:00e77": {
+    "en": "Once knights of honor, they lost sight of their cause in endless wars. Now they seek only strength, and destruction has become an end in itself.",
+    "sha": "92664bc915f1902d76ab625a068025c4c8aa512e133434556bc23c7e39b9f001"
+  },
+  "UNTIKU.TBL:00f70": {
+    "en": "New to the study of magic, these apprentices are captivated by its mysterious power. They work tirelessly to make it their own.",
+    "sha": "034fac5da6c9aae68ae8a57ca35f74d5bd092cb041a0bb3b37deb50b0c1861af"
+  },
+  "UNTIKU.TBL:0101b": {
+    "en": "Shamans command spirits through the magic of the four elements. Gentle by nature, they live in the wilds and avoid conflict.",
+    "sha": "c34e3d9358bd83abc2b2da0b15d9b11ae6646ad3d53c4e85cc8a246d42554b4b"
+  },
+  "UNTIKU.TBL:010d0": {
+    "en": "These brilliant mages study countless schools of magic. Their search for knowledge beyond human reach leaves little time for physical training.",
+    "sha": "b62a35206931acd3b0c9724d0e30b26cde61c8b23ea770f34bd1c8a52c1399b3"
+  },
+  "UNTIKU.TBL:01193": {
+    "en": "With vast learning and exquisite technique, High Wizards draw out the full measure of human magic and wield powers from beyond this world.",
+    "sha": "c2899afb9c0285f4f30af3e1fbc8352c1ad3b62137b4760082b8a67fac24ec20"
+  },
+  "UNTIKU.TBL:01264": {
+    "en": "Perhaps the mightiest of the undead. An eerie light burns in its hollow sockets. Few dare approach this skeletal master of magic, a true undead king.",
+    "sha": "e100197cc295398ddff42fbe33b8000e56d2db3fc0949ad8fa3af89892c467b0"
+  },
+  "UNTIKU.TBL:01351": {
+    "en": "These fervent believers serve God. Most trust that prayer will bring happiness. They spend their days in strict observance and training.",
+    "sha": "306f35a29cc311cd8a58058613f3bf8c894b54feb4ec2b8ed45298b34f60741d"
+  },
+  "UNTIKU.TBL:01406": {
+    "en": "Chosen by God, priests may learn the sacred spells left behind on earth. They train to wield that power for the salvation of others.",
+    "sha": "65b3c6ca7db27a7670bd4a756b02325c6983bee73efc97d780fb4a1db1e59b2a"
+  },
+  "UNTIKU.TBL:014b7": {
+    "en": "Warrior monks guard temples and towns. They train their bodies as weapons to protect the innocent caught up in war.",
+    "sha": "dd97fdd20a0c27f762747bb2ab3e6422772a94ad09c7fd9cd0df85d07a5e4e43"
+  },
+  "UNTIKU.TBL:01564": {
+    "en": "Accomplished knights and commanders, lords excel in single combat. They calmly read the battlefield and direct their troops with tactical skill.",
+    "sha": "31d3cb202e06e10ff451d088d2bb873eb0131e539338b934002a96cebcb4e2cc"
+  },
+  "UNTIKU.TBL:0162f": {
+    "en": "Part lizard, rooster and bat, this hybrid now breeds in the wild. A touch of its beak turns living creatures to stone.",
+    "sha": "e4b15214f8ff3dc2ce8d5106a37d95ab783d9889cc132ef94458a47f897596c1"
+  },
+  "UNTIKU.TBL:01708": {
+    "en": "With a lion's body, an eagle's head and vast wings, it soars from mountain cliffs. Its hunting grounds can extend to villages and roads.",
+    "sha": "0263927a2030ababc2efdb15317df57c6840c9c252d822e4ef71ca4d4f193650"
+  },
+  "UNTIKU.TBL:017d7": {
+    "en": "A lion's body, bat wings, a man's face and a tail bristling with steely spines. It claims territory near villages to hunt its favorite prey, humans.",
+    "sha": "39bcf3a988e2fdc956aaf9ea29f6adcd4133291a31ae7fc99c04947c06abbc1a"
+  },
+  "UNTIKU.TBL:01892": {
+    "en": "A mage is said to have made this horror. It has a goat's forequarters, a lion's hindquarters, dragon wings and three heads, lion, goat and dragon.",
+    "sha": "8b948fa7a1599eace31d310862ac9131d082f2d3e56da8dc3e3df77021ad2f0f"
+  },
+  "UNTIKU.TBL:01967": {
+    "en": "A giant eagle with a wingspan of over ten meters. It swoops down on large prey, sometimes carrying off livestock in its sharp talons.",
+    "sha": "a5bc00b4617ff9f5c05083539bd0f37ec2792ea97ae319baa402c5e624d145c4"
+  },
+  "UNTIKU.TBL:01a4e": {
+    "en": "A superb flier cloaked in fire. It lacks the power of the phoenix it resembles, though legend says it may simply be a young phoenix.",
+    "sha": "cd985bbf428baeee9ea2d6b4b0c18027292f6be56b10e8173342f749662cc932"
+  },
+  "UNTIKU.TBL:01b33": {
+    "en": "Wreathed in eternal fire, this immortal bird rules rebirth and destruction. It dances through the air wielding flame. Little beyond legend is known of it.",
+    "sha": "5c8486f555d6192e10ccf3df9b6425905a89ae47fed334abf45165631f8c843d"
+  },
+  "UNTIKU.TBL:01c0e": {
+    "en": "It appears with the thunderclouds. Some say a firebird takes this form by giving up its chance at immortality. No one knows for certain.",
+    "sha": "b98d25bb2470da2a765a5f3d04c095090b4c02b8621dadeacbf7eb982573e688"
+  },
+  "UNTIKU.TBL:01cdb": {
+    "en": "Dark mages and priests animate bones to serve as guards. They obey only simple orders, but a battlefield offers no shortage of raw material.",
+    "sha": "3a38c1e1b84c573cb0235e0e253d6ae36ca18e2d4e41cb3854bf534b554087d3"
+  },
+  "UNTIKU.TBL:01de8": {
+    "en": "Like skeletons, these walking corpses are the work of evil mages. Raised on the battlefield, many lack limbs or bear terrible wounds, hence their lurching gait.",
+    "sha": "ab20186f18a7cdc46f1555790b5c75aac5acfba2ab353d6d2cf134472963c1d6"
+  },
+  "UNTIKU.TBL:01ec3": {
+    "en": "Beautiful and pale, they could pass for human. By night these merciless predators stalk their victims in utter silence.",
+    "sha": "177931bd6bdd23146b3c1eac584eb9eeff10f0f643012292523c8cf9c7511ff2"
+  },
+  "UNTIKU.TBL:01f6e": {
+    "en": "Those too attached to life may linger after death as these hideous, translucent apparitions. Physical blows barely touch their insubstantial forms.",
+    "sha": "8626e22d4a0b4c915da2ace88129e20d654d6dd7ab8cbf2b4fbd1b80a2735fa2"
+  },
+  "UNTIKU.TBL:02053": {
+    "en": "The spirit of a woman who died of grief. Some say her cries bring misfortune to all who hear them. A potent curse certainly haunts her lament.",
+    "sha": "0388fa2324352e2386988e325847b0ce1c165d815ad865887b5c98075454932f"
+  },
+  "UNTIKU.TBL:02134": {
+    "en": "A powerful memory left behind by the dead can take shape. Some phantoms develop wills of their own and are said to devour living souls.",
+    "sha": "269e674cab7828a816e8a4269033b53f0d098448a1d8d5e2c08e34e9af62da26"
+  },
+  "UNTIKU.TBL:021e5": {
+    "en": "Haunting remote ruins, specters drain life by touch. Direct sunlight weakens their bond to the negative plane and renders them helpless.",
+    "sha": "696565b1de18aa8ecd1426f34e54e16b86225f5be5c5dd8ed2103005e7374d86"
+  },
+  "UNTIKU.TBL:022b4": {
+    "en": "These shadowy spirits have no substance. Ancient magic created them, unlike the ghosts that linger through hatred or sheer force of will.",
+    "sha": "c5efde94ab8bd4dc9f2b4bde573558905a8d8aac8e37d4e3d33e53014bf11ec3"
+  },
+  "UNTIKU.TBL:02379": {
+    "en": "A strong will clings to life even in death. Vaguely human in outline, the poor wraith has neither a fixed form nor a place in the natural world.",
+    "sha": "bd2f2196fb064057dbb123eb6398968b6676728079cc8a21b6b5c3b8fa192c5a"
+  },
+  "UNTIKU.TBL:02452": {
+    "en": "It roams freely and needs no food. Most of its essence lies in the negative plane, beyond the reach of ordinary weapons.",
+    "sha": "511e1fcd92de8a67b5f81a25d093d79c2a1deb9cc1bb528aa07ac5429ae27bc7"
+  },
+  "UNTIKU.TBL:0252f": {
+    "en": "Buried by ancient desert rites, they rise to vent their hatred on the living. Their devastating attacks more than make up for a weakness to fire.",
+    "sha": "9a7e5fe11d8170e9b1391daf0199afe9259d28d8b1c2fed06b6ef16542d21b2e"
+  },
+  "UNTIKU.TBL:0260e": {
+    "en": "A swift, jet-black hound with madness in its eyes. The supernatural fire it breathes springs from magic and is almost impossible to ward off.",
+    "sha": "a9e249052d7ce2d2a1628d8e8bb6b9a1fd14ec4a30b6d3883050f3fc98fab575"
+  },
+  "UNTIKU.TBL:026d7": {
+    "en": "As big as a bear, with three great canine heads, it terrifies all life with its piercing howl. Watch it hunt and the name Hound of Hell rings true.",
+    "sha": "4b74958edc942797968412bcbd0febc5d57c4c1ea550986f199970499663ac07"
+  },
+  "UNTIKU.TBL:02798": {
+    "en": "A humanoid able to take wolf form, combining human cunning with bestial strength. Werewolves live in packs but seem to hunt alone.",
+    "sha": "62cd1235dc5a58c8e7618699fd6c2e3cc5cf4105675df67334c28e33de3efceb"
+  },
+  "UNTIKU.TBL:0285d": {
+    "en": "Mages once gave fleeting life to stone statues of bat-winged devils. So perfect was their work that the statues became a race of their own.",
+    "sha": "a2ef000a6ed63a348015b2b2e3cf3fe275b24830f1cf45c0a705788dc64c0358"
+  },
+  "UNTIKU.TBL:02942": {
+    "en": "A colony of cells that thrives in damp caves and underground mazes. It lurks in the shadows and traps passing creatures.",
+    "sha": "2a4780c7aaace015f58ea6d1a51a1cb5f3b097006508271bca3a1ac9fb3fe3ff"
+  },
+  "UNTIKU.TBL:02a01": {
+    "en": "Born of a horse and a griffin, it has the hindquarters of a horse. Despite its slender build, it inherits a horse's stamina and flies superbly.",
+    "sha": "62869d13df3f9abe4bc4398b77310a72a293b96f6e4a110b748ddef430979517"
+  },
+  "UNTIKU.TBL:02afa": {
+    "en": "Loners of the deep woods, unicorns live for centuries thanks to the magic in their horns. A pure heart can sometimes win one's trust.",
+    "sha": "cd2dfdce9fbeecfe9f69fdcb2ad0088cdb724d8dc3cfd3646fa939361558b2a1"
+  },
+  "UNTIKU.TBL:02be9": {
+    "en": "A noble horse with snow-white wings. Smart and fierce, it is hard to tame but makes a splendid warhorse for anyone who succeeds.",
+    "sha": "caf5decb183167aca4c88d2e05a246e3aba3810e4f0cf2c1f29c4fff75aeaf7f"
+  },
+  "UNTIKU.TBL:02caa": {
+    "en": "Ruler of the wind spirits, the Djinn can create something from nothing. On the rare occasions a great mage summons it, it travels in a whirlwind.",
+    "sha": "323126c41b12f2f11c43c0ca625e9efb96a22550ec2494bd8e4a9fdf6eab7be8"
+  },
+  "UNTIKU.TBL:02d79": {
+    "en": "A blazing god of destruction guarding the realm of fire. An eternal foe of the Djinn, the Ifrit can be summoned but is almost impossible to control.",
+    "sha": "2426286b320ea760839b118afb6273a1608ec64cc3d51db9242448af4bef02fe"
+  },
+  "UNTIKU.TBL:02e3c": {
+    "en": "A giant octopus that catches prey with eight long, supple arms. Fishermen dread it, for it sometimes attacks even merchant ships.",
+    "sha": "2aa91e9eb49a6715fc0fcd54bece062964650184f0afa73284bcd8f9bf5bb56b"
+  },
+  "UNTIKU.TBL:02ef9": {
+    "en": "No one has ever seen more than its enormous tentacles, hence the name. All we know of this sea creature is that it is ferocious and deadly.",
+    "sha": "3295a6b43ae12d68d9408afdbd4165176c3d7ac30781b78f98788e8b4f97fc07"
+  },
+  "UNTIKU.TBL:02fd0": {
+    "en": "A devil of the deep that none see and live. Blamed for tidal waves and whirlpools, it is both feared and worshiped as a wrathful sea god in some lands.",
+    "sha": "e4bfcfa35937091a828c1343bc0cda7c157abf6468a01a171667e9dea63f39d5"
+  },
+  "UNTIKU.TBL:0309d": {
+    "en": "Guardian of wind, one of the four elements. The wind itself forms her beautiful, unclad, translucent figure. A shift in the air can make her shine.",
+    "sha": "596bece48fb4ea9a93f014537d10bb9bf6da3f28800499f643ca4eacdf889be3"
+  },
+  "UNTIKU.TBL:0316e": {
+    "en": "Kind wind spirits who understand human speech and guide lost travelers. Beware their anger. With air itself at their command, they can end a life in an instant.",
+    "sha": "7d0f3f8624ffec60b4c31d8680594b37b655b97661c25ee3112bc55fa0cd3249"
+  },
+  "UNTIKU.TBL:03279": {
+    "en": "These noble battle maidens are a sight to behold. Their presence alone is said to lift the spirits of their allies and break the enemy's will.",
+    "sha": "cb8c7d37390f47a38002e9cfa85dfad94c490988b7e7bf83a20eecbcdc64d6be"
+  },
+  "UNTIKU.TBL:0335a": {
+    "en": "A voluptuous demon in human form who charms men to their deaths. Some believe she was once a sorceress who made a pact with a devil.",
+    "sha": "4f6649cef622739e8bba02b0819a1949046fda77aa5e4510f3b91ee3ff6440b5"
+  },
+  "UNTIKU.TBL:03415": {
+    "en": "A bull-headed humanoid born of a curse or the union of a human and a minotaur. It lurks in underground mazes and eats those who stray inside.",
+    "sha": "f2e4641118298c3322dcee4ad01465e708645a05a10505cd0d1ef024ad6e0c9b"
+  },
+  "UNTIKU.TBL:034f6": {
+    "en": "Small, hairless folk with doglike faces. Cowardly and cruel, they lack brute strength but match humans in intelligence and handle tools deftly.",
+    "sha": "707f3997c20c7b3e2229df7410754a0497967f40948c5a04e7e140c80c757b6e"
+  },
+  "UNTIKU.TBL:035b1": {
+    "en": "With a lion's body and a human face, it wields immense magic and intellect. It tests trespassers with riddles. A wrong answer means death.",
+    "sha": "1c573854f36dc3ff8d67a3eafb22783551914c99c32e79a2a99ef25ca822fc01"
+  },
+  "UNTIKU.TBL:036c0": {
+    "en": "Small folk of caves and underground dwellings. They use crude tactics to raid towns and villages. Their hatred of sunlight keeps them indoors by day.",
+    "sha": "836fb0c039ecf475f3a70bf49e9b0966b70ea7034df31b64d2b991183052a586"
+  },
+  "UNTIKU.TBL:0378b": {
+    "en": "Boar-faced carnivores who live in tribes and survive by hunting and plunder. They wage constant war to expand their territory.",
+    "sha": "07d5ce986e35c3effda3506291a584b166139665e4fdedaf1742e2ff78c2edd5"
+  },
+  "UNTIKU.TBL:03844": {
+    "en": "A huge statue made of natural materials and animated by a spirit. Few mages know the secret. Rumor says they slay an earth spirit and bind its soul within.",
+    "sha": "52c0da07a88726cbd228d4084a6a807ff84a70a5242f7d774f1fd80808715114"
+  },
+  "UNTIKU.TBL:03921": {
+    "en": "A huge dragon with four legs and two arms, Tiamat rules the river of the underworld. The deadly poison of its waters runs in the dragon's blood and kills its foes.",
+    "sha": "06d2319143b553f2fe44329f2b0063e6b8bf340266621c73918b812181677473"
+  },
+  "UNTIKU.TBL:03a08": {
+    "en": "This great dragon glides across the sky on four leathery wings like those of a bat. Seen mostly at night, it is said to shine in the dark.",
+    "sha": "72fe9f0de57796c0a67d3fdd485979755cd2aa2d07909bc40c3880094c3ed4fe"
+  },
+  "UNTIKU.TBL:03ac9": {
+    "en": "True to their name, these cruel dragons bring death. They tolerate only their own kind and slaughter other races without mercy.",
+    "sha": "29b0a8af2a82950ffd9aed8dfaed3e4762147cfdbf225262cb8d7d7e92d2765d"
+  },
+  "UNTIKU.TBL:03b8a": {
+    "en": "Dragons grow stronger with age. Bahamut has amassed great power over the years, with a mighty body, formidable magic and wit enough to understand human speech.",
+    "sha": "dd48feec72faa101bb48ed8ae70ab7e055a6bc2c57a69d848deabe7cb2b1079b"
+  },
+  "UNTIKU.TBL:03c4f": {
+    "en": "These tiny, charming winged folk are thought to bring happiness. Many people try to catch them in hopes of fetching a high price.",
+    "sha": "be212c2399a13c67df7ff97db71b986994db1063dc971dac6f713824eb3b1569"
+  },
+  "UNTIKU.TBL:03d10": {
+    "en": "Slender and shorter than humans, these beautiful forest folk speak in singsong voices. Skilled archers, they hate those who defile the woods.",
+    "sha": "4a614a39911356b08dcf799e088f5c1655b10894ac6deccab47aa21cb8fd5750"
+  },
+  "UNTIKU.TBL:03dd3": {
+    "en": "Their lives span many human generations. They spend much of that time studying magic and swordplay, making them formidable in war.",
+    "sha": "6de0f93272cc46da12adeb9f4ef7e1bb839c86495d4ee8d1526bab1050bac11f"
+  },
+  "UNTIKU.TBL:03e96": {
+    "en": "These elves prize intellect. They compose poetry and music, loathe conflict and seek quiet lives deep in the forest, far from human settlements.",
+    "sha": "896d1065e53873b29f3c9dfea6f1fd5ed37e5af8b48c0c1b86e4fa4e1b538cfa"
+  },
+  "UNTIKU.TBL:03f55": {
+    "en": "Rulers of all elves, they surpass their kin in intellect and every other art. Few can match their mastery of magic and arms.",
+    "sha": "93ae613e4fb2e2a565c06d578f0719a82d79981e1ff0d3386f97a9e4d5b15d42"
+  },
+  "UNTIKU.TBL:04012": {
+    "en": "Once lovers of the forest, these elves are said to have changed as evil took root in their hearts. Now they hunger for battle.",
+    "sha": "78460c91d64d5201a82ac3c42af6d0eee8023e573022d2ca79fb1d31ed2a321c"
+  },
+  "UNTIKU.TBL:040db": {
+    "en": "Dark elves who use forbidden arts to draw still more darkness into themselves. These evil forest dwellers wield tremendous magic.",
+    "sha": "71bc2b214a939e6db253fc928100a48a9c539837fd9161e40ce42a33e5f28a51"
+  },
+  "UNTIKU.TBL:0419e": {
+    "en": "Few women take up magic. Witches ignore the curious stares of their neighbors and devote themselves to their studies.",
+    "sha": "a05cdc9e8986cc5eeb0ae8125dd4ea3459ee152fb45b752cdfe643e0c938bbf2"
+  },
+  "UNTIKU.TBL:04287": {
+    "en": "She has earned the title of mage. Some men pity her for finding purpose in magic alone, a judgment born of their own prejudice.",
+    "sha": "11e829196b87159e71581bfaf5dc1a01c75d28ffadb8261bfece60e0fa6b7df9"
+  },
+  "UNTIKU.TBL:04342": {
+    "en": "These accomplished women wield advanced magic and are said to have techniques all their own. Their spells are formidable weapons.",
+    "sha": "e10c3269954dbff9596784c5cef9b5ddae6c1ade705eda3209bf6c8ebd7e7062"
+  },
+  "UNTIKU.TBL:04425": {
+    "en": "The strongest of dragons and ruler of them all. Thousands of years old, its scales are hard as steel and its wings said to blanket the sky.",
+    "sha": "2334cb7d18735fdc01de2ee70b93e910969c9c0cf699a62e6daea694928c354c"
+  },
+  "UNTIKU.TBL:044e6": {
+    "en": "These women dedicate everything to God. Though their powers are modest, they strive to guide others by faith and example.",
+    "sha": "75c785c2e890832657b3cbdb571588380d9bc1eba01f73dad0d62f53a9047edd"
+  },
+  "UNTIKU.TBL:045a3": {
+    "en": "Known as divine guides, priestesses work miracles to bring peace and happiness. Their power sometimes draws them into war.",
+    "sha": "52ab17a8ec38322f0e2d504a65bafafe7025db297678f80f67e20780b938159a"
+  },
+  "UNTIKU.TBL:04678": {
+    "en": "Clerics serve God and cherish every living thing. Often called God's emissaries, they can perform miracles of astonishing power.",
+    "sha": "b92c0c3e3894f0cca2a372bc96027dfb5b859dca9fe762cf0f8c00fa4b817271"
+  },
+  "UNTIKU.TBL:0473f": {
+    "en": "Fierce reptilian folk who live by the water. They fight alone with little regard for order, yet a clever commander can make good use of them.",
+    "sha": "3946efef8f8ed68e0286c6a11617a807bcbf4d7b8905216d53586e56e8dfe524"
+  },
+  "UNTIKU.TBL:047f4": {
+    "en": "A woman of priestly rank who also commands magic. Her education and deep knowledge of spells make her a powerful force in battle.",
+    "sha": "eaede9cb0b86d181d1fe683256b8807cdbf74b990208ab1175846dfde2aeae6a"
+  },
+  "UNTIKU.TBL:048b5": {
+    "en": "This crimson dragon attacks before travelers even enter its territory. A sudden blaze takes their lives before they know what struck them.",
+    "sha": "2547cc52e4e6fd112740561b3e99e1d4c25fabe457f4f400c6e3521641d48562"
+  },
+  "UNTIKU.TBL:0496c": {
+    "en": "These highly intelligent wind spirits of the upper ranks seldom appear before humans. Only a mage with great power over spirits can summon one.",
+    "sha": "ee5489a3c10c6445f77c34acb5cb9a689e27c77409fce564248b5373188dad61"
+  },
+  "UNTIKU.TBL:04a37": {
+    "en": "Heavenly warriors and divine messengers, they bridge the gulf between God and humanity. Priests often feel closer to them than to God.",
+    "sha": "f6e76493620d689db8bc8d79d125cda043865e1af452b788af4b26f205ff29ee"
+  },
+  "UNTIKU.TBL:04b02": {
+    "en": "This giant fish has vacant eyes. It sucks in prey with enough seawater to start a whirlpool. Its sharp dorsal fin can sink ships.",
+    "sha": "10eb851a1343c81708a4c517107f19544db6d3442ed3bf29956d383d3e43c897"
+  },
+  "UNTIKU.TBL:04bd5": {
+    "en": "Perhaps a mutant Octopus or Tentacles. This ravenous predator is so huge and fierce it seems impossible that nature could have produced it.",
+    "sha": "ebd322d0f6f8a61da7c78b5d1def78cb23983a6d6d667f8af8c7cc76c0bc3c28"
+  },
+  "UNTIKU.TBL:04c7e": {
+    "en": "Two to three meters tall, muscular and thick-skinned, trolls survive in any climate. A hungry troll knows no fear and fights until its prey is dead.",
+    "sha": "0bffea6ae789fc2266c46ad3679f49b0517083108df83c49e3c27b0b3f2dca04"
+  },
+  "UNTIKU.TBL:04d39": {
+    "en": "Twice a troll's height and shaped like a human, a giant can crush rock. Giants have their own tongue but little wit. In combat they rely on clubs and brute force.",
+    "sha": "7ae21ac7dd42a580798eec19be51dfa346f782f8c8df5ad04411b10fce2ab1a0"
+  },
+  "UNTIKU.TBL:04e14": {
+    "en": "Only a single eye sets these giants apart from their kin. They live deep in the woods, where their foul temper strikes fear into nearby villages.",
+    "sha": "4334c953a8d43080eea242b05e0c8e1e33017352881ff7b632c616d844a1a0bc"
+  },
+  "UNTIKU.TBL:04f0f": {
+    "en": "Though they resemble giants, these hunters are a distinct race. They live in villages and sometimes raid travelers and merchants for food.",
+    "sha": "034abc71a86a4842fa52a3049838fb6301ce5aa4904af93e15b48fd2343675ae"
+  },
+  "UNTIKU.TBL:04ff4": {
+    "en": "These huge humanoids withstand bitter cold. They hide in snow to seize unwary prey but leave those outside their territory alone.",
+    "sha": "b3a6ed8b9ed9adb963aec398a0670e9fa45b79e246c73fa7a25a168a48610938"
+  },
+  "UNTIKU.TBL:050d5": {
+    "en": "Gentle nomads of the ice fields. For all their size and strength, they avoid conflict and rarely show themselves to humans.",
+    "sha": "bcf5ac5ed68d08d261ff87b101bd2d6d17530b390c9cdb9a05ff14a85b0d77c2"
+  },
+  "UNTIKU.TBL:051b8": {
+    "en": "A sea monster cursed by the gods, it haunts the dark depths in the shape of a water dragon. Legend traces its birth to an ancient war among gods.",
+    "sha": "260f8ec964cd315ac758199ad45d513a1ea41aa8d47ffcb70edab264eab91a9a"
+  },
+  "UNTIKU.TBL:05277": {
+    "en": "Like angels, these tiny humanoid devils defy any definition of life. They love to possess tools. If one breaks, a gremlin may be to blame.",
+    "sha": "0b0e32ed17fc87b5603c3d22d53798610aa2102a50a49691062a9bb5e49b4ff3"
+  },
+  "UNTIKU.TBL:0536e": {
+    "en": "Spirits of trees and flowers, pixies resemble tiny girls with butterfly wings. They dart about so quickly they often pass for butterflies.",
+    "sha": "b9fe7726a1fa292c409f2a1f0761ba70c71ce6b40b1dbcc9ad2dc0128e6c471f"
+  },
+  "UNTIKU.TBL:05429": {
+    "en": "A crustacean with two massive pincers. It hides in marsh mud with only its eyes showing and seizes creatures that pass overhead.",
+    "sha": "61b225b3e33cb2f779d84530f7500b77a2b77edfbc85e50d763395f65c0eb421"
+  },
+  "UNTIKU.TBL:054fc": {
+    "en": "A huge, carpet-shaped fish with a skeleton of cartilage. A dangerous predator, yet a glorious sight as it glides on great wings beneath the waves.",
+    "sha": "d767097cbc5ece6fcda1cee23c41e214c76dd7b7af084679ffb411a69d87aa01"
+  },
+  "UNTIKU.TBL:055b5": {
+    "en": "Summoned by mages or drawn through rifts in space, these spellcasters from the demon realm delight in slaughter. Angels are their sworn enemies.",
+    "sha": "2c9f20f179283cf26198761e7e67ff3ac9251b4b73a3994ce4557e99353dba91"
+  },
+  "UNTIKU.TBL:05670": {
+    "en": "These near-divine spirits feed on greed, envy and other dark emotions. Through sheer force of will they can duplicate the effects of magic.",
+    "sha": "d7991da60aa962cbf1cf95b846caa21581cb6ae8b1099ce45b3d3bd445206b6e"
+  },
+  "UNTIKU.TBL:0574f": {
+    "en": "The king of demons sustains his own existence in this world. His power rivals that of the gods. Some say he can even create life.",
+    "sha": "44b6cecd6b80145a5eca0f9da18e2059cd2106abfbce89a9d7c7f95235dbf19a"
+  },
+  "UNTIKU.TBL:0580e": {
+    "en": "It grants the wishes of the wicked in exchange for their souls. When the bond between flesh and spirit weakens, it takes its due to the demon realm.",
+    "sha": "6a452e5de7401fd9b5ddbc77c1b882aca1be49146533bf959a9f4584e81b66e2"
+  },
+  "UNTIKU.TBL:058cf": {
+    "en": "Wise, thoughtful and merciful, these dragons rank among the finest fighters of their kind. They shun displays of strength and seek peace in nature.",
+    "sha": "969bb7dccd923527c50de38c7b589986c0ab0a5e64b1e42cd4cd364ee9eb31c9"
+  },
+  "UNTIKU.TBL:0598a": {
+    "en": "Angels have human forms and great white wings. All agree on their beauty, yet no two observers see quite the same figure.",
+    "sha": "3782ba6dd6e2ea23060b94baa759302edd32b393fd06824e281439a837260f7f"
+  },
+  "UNTIKU.TBL:05a4b": {
+    "en": "Armored sentinels of heaven. On rare occasions a mage summons one and binds it to fight on the battlefield.",
+    "sha": "3e6c5b90d312164ef15d6f8ec62b82913a51ea19b6924d002db8911aef2f826a"
+  },
+  "UNTIKU.TBL:05afa": {
+    "en": "Guardian of law and order in heaven, Michael stands closest to God in power. Few mortals could ever hope to see him.",
+    "sha": "ab2de16a35812ddd40c5f4c203c2726beff7c15b17b7828dc0aa3ae9fc0d4e9e"
+  },
+  "UNTIKU.TBL:05ba7": {
+    "en": "Angels of intellect, cherubs embody harmony and balance. When strife breaks out on earth, heaven may send one down.",
+    "sha": "e0f1caf9dbcc79f05577e46ad526a6a8daebe6f210df07137036130275f59fea"
+  },
+  "UNTIKU.TBL:05c58": {
+    "en": "These high angels tend Sephiroth, the World Tree hidden somewhere on earth. They command the forces of nature and smite evil with lightning.",
+    "sha": "ad5dd14827746d2a5886da5602f1cd710d1dc56614d22eeb07d5bee4c9e8ecf8"
+  },
+  "UNTIKU.TBL:05d1b": {
+    "en": "A huge, vicious, many-headed serpent of the East. Perhaps due to its keen nose, it cannot tolerate alcohol. Locals use sake to bring it down.",
+    "sha": "730fbe5149f396b2f369441eb17d6c3741c48112ad8d2a31bba1bb6957bb5616"
+  },
+  "UNTIKU.TBL:05e04": {
+    "en": "Fire spirits give this rare dragon great resistance to heat. It lives near active volcanoes and can control flame by instinct.",
+    "sha": "d22bad09bd5571ce98c29a41d4a8b8ef05b9bbab65fb8183b626525e678ff419"
+  },
+  "UNTIKU.TBL:05ee7": {
+    "en": "Cautious aerial hunters of jungles and mountains. They swoop down without casting a shadow on their prey until the moment they strike.",
+    "sha": "b3959bbbcb04631591a358d840b6fdb64497bdb0bbf53a86f2ba5d3346a72067"
+  },
+  "UNTIKU.TBL:05fc0": {
+    "en": "Over half a wyvern's length is its whiplike tail. It hunts with the deadly venom in the scorpion-like sting at the tip.",
+    "sha": "fd97d8760c613757e91c0e5a88eeebcab41874d9b837893bd66aea1170d22052"
+  },
+  "UNTIKU.TBL:06087": {
+    "en": "Called by magic from the spirit realm, this being has eight arms and three faces representing good, evil and neutrality.",
+    "sha": "0c0ccab4d47344548279269fee024b20ebfe1d1f933b750b6cdbdb867b57b1b2"
+  },
+  "UNTIKU.TBL:0615e": {
+    "en": "These savage predators resemble wolves in both looks and habits. Eager for a fight, they live and hunt in packs.",
+    "sha": "75e2929f808306ab8c5d29e36ebdd2bbe5eeffdd186c991f603512e793faf312"
+  },
+  "UNTIKU.TBL:06213": {
+    "en": "With a woman's face and body and the wings and talons of a bird, the harpy is always hungry. Anything alive is fair game.",
+    "sha": "f1415e9d86a8aeec6d0a471634da02ec54645df61f2251cc2bb54138fc621ad4"
+  },
+  "UNTIKU.TBL:062de": {
+    "en": "These warriors excel both at close combat and at casting spells. A welcome sight to allies, they inspire terror in their enemies.",
+    "sha": "18602458f532859cb615a706dc56e4fef96f5c070b7a9f6577c6fdc3f1d288d4"
+  },
+  "UNTIKU.TBL:06385": {
+    "en": "A huge sea snake that coils around ships and squeezes until the hull cracks. It sucks the sailors through the gap like the contents of an egg.",
+    "sha": "58b367195f8463fa606a5db1c8c37948d4da3ae4100635c3013f51cf64024cf7"
+  },
+  "UNTIKU.TBL:0647c": {
+    "en": "This marine dragon lacks limbs and wings. A long body crowned by a dorsal fin lets it swim through the sea at incredible speed.",
+    "sha": "4112f571771b8f132c5172f4722f3d3fa31ace8ab8970034531f0fc0a0ea0f43"
+  },
+  "UNTIKU.TBL:06539": {
+    "en": "Dragons of modest intelligence found in forests, on plains and along the water. They live simply, hunting by primitive means.",
+    "sha": "450ab44b29db8ca67fb9d6247c4eb9f49232ba629f4ff4ade5f53012bb3fb5fe"
+  },
+  "UNTIKU.TBL:065f2": {
+    "en": "A many-headed beast of lakes and marshes. So great is its vitality that it lives until the last head falls. Many fear it as an immortal monster.",
+    "sha": "e91a223a308887b406d4228d3e7c8e8e82778fdd2d42c91d1a35079a62d11d45"
+  },
+  "UNTIKU.TBL:066bf": {
+    "en": "A river spirit with a maiden's lovely face and voice. Below the waist she has a scaly fish tail, which she loathes to let anyone see.",
+    "sha": "8359dbbdbc26d0644da4b58f267bd90b674ce3663ac381f20fc0734ae0d12b7b"
+  },
+  "UNTIKU.TBL:06788": {
+    "en": "Daughters of the sea who sing in storms and weep in fair weather. Though they mean no harm, their enchanted songs bewilder sailors and run ships aground.",
+    "sha": "930ab42a833f551083be8909cd2ebc1c168224f729e4b6fecbec3d36afa1c65f"
+  },
+  "UNTIKU.TBL:06859": {
+    "en": "Half woman and half fish, this sea dweller has graceful curves, pointed ears and silver eyes. Her strange beauty is unlike that of any human.",
+    "sha": "bd3c05698feaa482a9b71f012ef71d54d80032cc10f99d4b04b67aeb43b88841"
+  },
+  "UNTIKU.TBL:06918": {
+    "en": "Proud warriors of the forest, many earn their living as mercenaries. Their fees are steep, but their skill in battle is worth every coin.",
+    "sha": "5bf0876aa3404f8994a54a7199f28e08ce945f26392a15a03228bd5a5b8ae662"
+  },
+  "UNTIKU.TBL:069e5": {
+    "en": "With a deer's body, an ox's tail, horse hooves and a short fleshy horn, this sacred forest beast treads so gently it spares even the tiniest creature.",
+    "sha": "9a5899bf588b35a7a3e848bf530ffa00fbeb80871e65d0349a304af21532b599"
+  },
+  "UNTIKU.TBL:06ab2": {
+    "en": "Restless spirits that delight in killing, they attack ships and towns in flocks. In sunlight they cast human shadows, a clue to their true nature.",
+    "sha": "773a3fcfbbcc2080a03505a949f42ef6b7edf3c621c289c99b2ce3b5549d40fc"
+  },
+  "UNTIKU.TBL:06b95": {
+    "en": "A people of huntresses living apart in the northern wilds. Though content in their peaceful community, they relish a fight and always go armed.",
+    "sha": "e261546d9adc196b0c0e19ab78f36f9ef668af7af4fc14cd7b6cf251e77fedd2"
+  },
+  "UNTIKU.TBL:06c68": {
+    "en": "Love of peace draws her into war. Courage, nobility and skill at arms have earned her a distinction few women hold, the title of knight.",
+    "sha": "8e37b8b3449da688463a54dc12300b96cf1e689b8a42b3235784ff465a4ba22d"
+  },
+  "UNTIKU.TBL:06d39": {
+    "en": "This giant serpent dragon has a taste for humans. It rears up and strikes with open jaws. Few dragons can match the killing power of its venomous fangs.",
+    "sha": "19671cd534fbce8ebbe838a2ea6cf55c03083f159827ec5f66a7786467e51e59"
+  },
+  "UNTIKU.TBL:06e0c": {
+    "en": "A cursed mask forces this man to destroy nation after nation. The mask and its puppet still wheel through the war like a great black bird.",
+    "sha": "95905300d5b072efb43698ca810a26a66924bd66c8be536cd0245dcfc843612f"
+  },
+  "UNTIKU.TBL:06ee1": {
+    "en": "She sees into the distant future. Unbidden visions of life and death reveal the laws of fate to her. No one knows what she sees now or why she fights.",
+    "sha": "d0fb96a69505cc699dc96638ccb142d2e0d685986858cbf70f6680f2cea5e23c"
+  },
+  "UNTIKU.TBL:06fa2": {
+    "en": "Sorcerers study every branch of magic. The sheer variety of spells at their command speaks to a rare and versatile talent.",
+    "sha": "cc16ec23af4dba8ec1db092befd5294c558196c914f3806328aba7880dc49f79"
+  },
+  "A.BIN:5fb3c": {
+    "en": "CURSOR",
+    "sha": "06228b985709669bea71be4a1aaceb9849107dc0c938a37ad1888d674516dd46"
+  }
+}

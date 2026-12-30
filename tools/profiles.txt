@@ -1,0 +1,145 @@
+step 750
+step 400
+step 5 Start
+step 15
+step 600
+step 90
+step 5 Start
+step 15
+step 200
+step 5 A
+step 15
+step 160
+step 5 C
+step 15
+step 180
+step 5 C
+step 15
+step 200
+step 150
+step 5 C
+step 15
+step 320
+step 5 C
+step 15
+step 430
+step 5 Start
+step 15
+step 450
+step 5 C
+step 15
+step 360
+step 5 C
+step 395
+step 5 C
+step 395
+step 5 C
+step 395
+step 5 C
+step 395
+step 5 C
+step 395
+step 680
+step 5 C
+step 15
+step 850
+step 5 C
+step 15
+step 800
+step 5 C
+step 15
+step 350
+step 550
+step 5 A
+step 15
+step 20
+step 5 Down
+step 15
+step 20
+step 5 C
+step 15
+step 80
+step 5 C
+step 15
+step 220
+step 5 C
+step 15
+step 240
+step 5 A
+step 15
+step 20
+step 5 Down
+step 15
+step 20
+step 5 C
+step 15
+step 35
+step 5 Right
+step 15
+step 20
+step 5 C
+step 15
+step 260
+step 5 C
+step 15
+step 430
+step 5 A
+step 15
+step 20
+step 5 Up
+step 15
+step 20
+step 5 C
+step 15
+step 110
+step 5 C
+step 15
+step 140
+step 5 Y
+step 15
+step 70
+step 5 Z
+step 15
+step 100
+step 5 X
+step 15
+step 90
+step 5 A
+step 15
+step 110
+step 5 B
+step 15
+step 40
+step 5 A
+step 15
+step 20
+step 5 Left
+step 15
+step 20
+step 5 C
+step 15
+step 40
+step 5 Down
+step 15
+step 20
+step 5 C
+step 15
+step 120
+step 5 A
+step 15
+step 20
+step 5 Left
+step 15
+step 20
+step 5 C
+step 15
+step 40
+step 5 Down
+step 15
+step 20
+step 5 C
+step 15
+step 140
+step 5 C
+step 15
+step 160

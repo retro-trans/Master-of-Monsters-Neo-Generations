@@ -1,0 +1,25 @@
+step 750
+step 400
+step 5 Start
+step 15
+step 600
+step 90
+step 5 Start
+step 15
+step 200
+step 5 A
+step 15
+step 160
+step 5 C
+step 15
+step 180
+step 5 C
+step 15
+step 200
+step 150
+step 5 C
+step 15
+step 320
+step 5 C
+step 15
+step 430

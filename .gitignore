@@ -1,0 +1,16 @@
+*.bin
+*.cue
+work/source/
+work/output/
+work/playtests/
+work/translation/*
+!work/translation/en/
+work/translation/en/*
+!work/translation/en/*.en.json
+__pycache__/
+incoming/
+.ruff_cache/
+*.iso
+*.xdelta
+*.ymh
+work/ui/*.png

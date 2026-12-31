@@ -310,7 +310,7 @@ for i in range(0, len(data), 2048):
     sec[16:2064] = data[i : i + 2048]
     raw[a : a + 2352] = fix(sec)
     changed.append(i // 2048)
-name = "Monsters-0.1.2"
+name = "Monsters-0.8.0"
 track = out / (name + ".bin")
 track.write_bytes(raw)
 cue = next(Path().glob("*.cue")).read_text().replace(src.name, track.name)
@@ -328,7 +328,7 @@ for k, b in expected.items():
 dump(
     "docs/build.json",
     dict(
-        version="0.1.2",
+        version="0.8.0",
         sha256=hashlib.sha256(check).hexdigest(),
         sectors=changed,
         tiles=len(tiles),

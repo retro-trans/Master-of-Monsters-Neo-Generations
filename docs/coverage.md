@@ -1,4 +1,4 @@
-# English test build 0.1.2
+# English release 0.8.0
 
 ## Source and scope
 
@@ -46,4 +46,4 @@ Build 0.1.0 passed a fresh, silent Ymir headless boot with a Japanese 1.01 IPL. 
 
 The local playtest covers the next two builds. VS 00 and 18 ended in victory on 0.1.1. VS 12 ended in victory on 0.1.2. All seven charts, the editor, settings and both map and battle storage were exercised across the run. The final build corrected all four tracked text and layout defects.
 
-Five other openings, endings, staff roll, most profiles, later campaign events, cartridge RAM and low-space prompts remain unverified in play. No full campaign or physical Saturn test was completed. No patch has been released.
+Five other openings, endings, staff roll, most profiles, later campaign events, cartridge RAM and low-space prompts remain unverified in play. No full campaign or physical Saturn test was completed. The v0.8.0 track matches the tested 0.1.2 track byte for byte. A VS save briefly showed SCENARIO while writing. The completed slot showed VERSUS and loaded correctly.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0
+
+- First English release for Japanese Sega Saturn T-6301G V1.003. Apply the full delta to the original raw Track 01. The CUE and 13 audio tracks stay unchanged.
+- Rebuilt and verified the same English track as 0.1.2. Added Retro Trans Automatic registration for the original BIN.
+- Known issue. During a VS save, the preview briefly showed SCENARIO. The completed VERSUS slot loaded correctly. Campaign completion and physical hardware testing remain open.
+
 ## 0.1.2
 
 - Translated all 15 terrain headers in the shared Movement and Terrain DEF strip. Preserved the icons and the original 16-bit image dimensions.

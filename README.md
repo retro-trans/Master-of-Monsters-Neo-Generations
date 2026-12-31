@@ -10,24 +10,26 @@ Share feedback on [Retro Trans Discord](https://discord.gg/nZBZfTDfCP). Include 
 
 ## Play it
 
-**No patch has been published yet.** Test build **0.1.2** covers the six openings and endings, unit profiles, combat text, menus and storage prompts. You can build it locally from your own disc using the instructions below.
+[English v0.8.0](https://github.com/retro-trans/Master-of-Monsters-Neo-Generations/releases/tag/v0.8.0) covers the six openings and endings, unit profiles, combat text, menus and storage prompts. You can build it locally from your own disc using the instructions below.
 
 ### Apply
 
-| Supported input | Locally generated patch |
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog and choose **Automatic**. Select the original Track 01 BIN, choose **Latest** and write to a new folder under the original track name. Copy the CUE and audio tracks 02–14 there and open the copied CUE.
+
+| Supported input | Full patch |
 | --- | --- |
-| Japanese Saturn T-6301G V1.003, original raw Track 01, 63,346,416 bytes | `Monsters-0.1.2.xdelta` |
+| Japanese Saturn T-6301G V1.003, original raw Track 01, 63,346,416 bytes | [`Monsters-0.8.0.xdelta`](https://github.com/retro-trans/Master-of-Monsters-Neo-Generations/releases/download/v0.8.0/Monsters-0.8.0.xdelta) |
 
-If you built the game locally, load `work/output/Monsters-0.1.2.cue`. It already points to the English track and 13 unchanged audio tracks.
+If you built the game locally, load `work/output/Monsters-0.8.0.cue`. It already points to the English track and 13 unchanged audio tracks.
 
-To apply a locally generated delta separately, run the following in PowerShell from the project root. Use an empty destination and the original split BIN/CUE set named in [the source manifest](docs/source.json).
+For manual installation, put the downloaded delta in `work/output` and run the following in PowerShell from the project root. Use an empty destination and the original split BIN/CUE set named in [the source manifest](docs/source.json).
 
 ```powershell
 $track = 'Master of Monsters - Neo Generations (Japan) (Track 01).bin'
 New-Item -ItemType Directory -Path work/output/play
 Copy-Item *.cue work/output/play/
 Get-ChildItem *.bin -Exclude $track | Copy-Item -Destination work/output/play/
-xdelta3 -d -s $track work/output/Monsters-0.1.2.xdelta "work/output/play/$track"
+xdelta3 -d -s $track work/output/Monsters-0.8.0.xdelta "work/output/play/$track"
 Get-FileHash "work/output/play/$track" -Algorithm SHA256
 ```
 
@@ -37,7 +39,7 @@ Check the result below, then open the copied CUE. Merged images and 2,048-byte I
 | --- | --- |
 | Original Track 01 | `4f77526b1da7ba01816f1d1e0792926b9e82ecc03d6fbd4ea9f189ab29589fed` |
 | English Track 01 | `7872bff67e6451c5fc98838b076d58c382ab5af8e800939f1be7525c32129c35` |
-| Test delta 0.1.2 | `9862394af2e2adfecfb24d8a3384063703ba53ccb7d544019a78547de4829adb` |
+| Release delta 0.8.0 | `079d4a2981e32612320fe408214a92eabd1fec22fa949eaaa9f766dae7e10534` |
 
 ## Check the translation
 
@@ -95,6 +97,6 @@ This is a fan translation. Please do not sell the patch or bundle it with a game
 
 ## Status
 
-Build 0.1.2 has English entries for 1,132 identified records and 52 graphic labels. The other 20 records are existing English messages or spacing. Staff names retain their original Japanese spelling. All 68 story pages received an editorial pass. Human proofreading remains open.
+Build 0.8.0 has English entries for 1,132 identified records and 52 graphic labels. The other 20 records are existing English messages or spacing. Staff names retain their original Japanese spelling. All 68 story pages received an editorial pass. Human proofreading remains open. The release track is byte-identical to the 0.1.2 playtest track.
 
 Testing reached the Summoner's first campaign battle and cleared VS maps 00, 18 and 12 across two builds. All seven charts, the map editor and internal save/load were exercised. Full campaigns, endings and physical hardware still need testing. See the [changelog](docs/CHANGELOG.md).

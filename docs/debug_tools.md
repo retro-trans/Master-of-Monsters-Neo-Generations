@@ -1,6 +1,6 @@
 # Debugging the Saturn translation
 
-Use the Japanese T-6301G V1.003 source, English build 0.1.2 and the Japanese 1.01 IPL. Ymir headless runs muted, with temporary backup RAM. The controller uses standard input for this process only. It pauses between commands. No desktop input or changes to another emulator are necessary.
+Use the Japanese T-6301G V1.003 source, English build 0.8.0 and the Japanese 1.01 IPL. Ymir headless runs muted, with temporary backup RAM. The controller uses standard input for this process only. It pauses between commands. No desktop input or changes to another emulator are necessary.
 
 ## Reproduce
 
@@ -9,7 +9,7 @@ Run from the project root with the installed ymir-ai controller.
 ```powershell
 $play = Join-Path $HOME '.codex\skills\ymir-ai\scripts\play.py'
 $bios = Join-Path $env:APPDATA 'StrikerX3\Ymir\roms\ipl\Bios Saturn 1.01 (J) [!].bin'
-$image = (Get-Item work/output/Monsters-0.1.2.cue).FullName
+$image = (Get-Item work/output/Monsters-0.8.0.cue).FullName
 py -3.11 -B -u $play --bios $bios --replay tools/battle.txt $image
 ```
 
